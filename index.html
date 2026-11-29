@@ -933,7 +933,45 @@ nav.nvt-glass{background:color-mix(in srgb,var(--surface) 55%,transparent)!impor
 .pro-seg button.on,.pro-pal .pcs.on{box-shadow:0 0 0 2px var(--accent)}
 .pro-row{padding:12px 6px}
 </style>
-</head>
+<style id="mi-v13">
+.hub-t.wide{grid-column:1/-1;min-height:76px;flex-direction:row;gap:12px}
+.sx-cu{position:relative;width:28px;height:28px;border-radius:50%;flex:none;overflow:hidden;display:block}
+.sx-cu input{position:absolute;inset:-6px;width:40px;height:40px;opacity:0;cursor:pointer}
+.sx-pal{flex-wrap:wrap;gap:9px}
+#setGrid{gap:16px!important;padding:14px 12px 24px!important}
+#setGrid>.srow,#setGrid>.edgeBig{min-height:56px}
+#setGrid .apdd{margin:-6px 0 0;display:flex;flex-direction:column;gap:10px;padding:0 4px}
+.jcard{padding:9px 12px 8px;margin:8px 0;border-radius:14px}
+.jcard .jmeta{font-size:10.5px;color:var(--muted);margin-top:4px;letter-spacing:.2px}
+.jcard .jffs{margin-left:8px;color:var(--muted)}
+#tdFull{position:fixed;inset:0;z-index:95;background:var(--bg);display:flex;flex-direction:column;color:var(--text);animation:tdIn .18s ease-out}
+@keyframes tdIn{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+.tdh{display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 12px 10px;border-bottom:1px solid var(--border);background:var(--surface)}
+.tdt{flex:1;display:flex;align-items:center;gap:10px;justify-content:center}.tdt b{font-size:18px;font-weight:600}
+.tdside{font-size:10.5px;letter-spacing:1px;font-weight:700;padding:3px 8px;border-radius:6px;background:color-mix(in srgb,var(--text) 8%,transparent)}.tdside.up{color:var(--up)}.tdside.dn{color:var(--down)}
+.tdb{width:40px;height:40px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--text);display:flex;align-items:center;justify-content:center}.tdb svg{width:20px;height:20px}
+.tdbody{flex:1;overflow-y:auto;padding:14px 14px calc(24px + env(safe-area-inset-bottom))}
+.tdhero{text-align:center;padding:18px 10px 20px;margin-bottom:12px;border:1px solid var(--border);border-radius:18px;background:var(--surface);display:flex;flex-direction:column;gap:4px;align-items:center}
+.tdhero small{font-size:10.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted)}.tdhero b{font-size:34px;font-weight:600}.tdhero span{font-size:15px}.tdhero em{font-style:normal;font-size:12px;color:var(--muted);margin-top:6px;padding:3px 10px;border:1px solid var(--border);border-radius:999px}
+.tds{border:1px solid var(--border);border-radius:16px;background:var(--surface);padding:12px 14px 6px;margin-bottom:12px}
+.tds h4{margin:0 0 8px;font-size:10.5px;letter-spacing:1.4px;text-transform:uppercase;color:var(--muted);font-weight:700}
+.tdg{display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
+.tdk{padding:9px 0;border-top:1px solid color-mix(in srgb,var(--text) 8%,transparent);display:flex;flex-direction:column;gap:3px}.tdk:nth-child(-n+2){border-top:0}
+.tdk small{font-size:11px;color:var(--muted)}.tdk b{font-size:15px;font-weight:500;word-break:break-word}
+.tdff{font-size:16px;padding:4px 0 10px;font-weight:600}.tdff.yes{color:var(--up)}.tdff.no{color:var(--down)}
+.tds .jnote{margin:0 0 10px;line-height:1.5;font-size:14px}.tds .jshots{padding-bottom:10px}
+</style>
+<style id="mi-v13">
+#setGrid{gap:24px!important;padding:18px 12px 30px!important}
+#setGrid>.srow,#setGrid>.edgeBig{min-height:60px}
+#setGrid .apdd{gap:14px;margin:-8px 0 0}
+.jcard{padding:8px 12px 7px;margin:7px 0}
+.jcard .jmeta{font-size:10px;margin-top:3px}
+.tds{border-radius:14px;padding:14px 16px 8px;margin-bottom:14px}
+.tdk{padding:11px 0}
+.tdk b{font-size:15.5px}
+.tdbody{padding:16px 16px calc(28px + env(safe-area-inset-bottom))}
+</style></head>
 <body><div id="miSplash"><svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8d94a0"/><stop offset="1" stop-color="#b9bfc9"/></linearGradient><linearGradient id="sc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fafbfd"/><stop offset="1" stop-color="#d2d7df"/></linearGradient></defs><rect width="512" height="512" fill="url(#sg)"/><path d="M150 150V380" stroke="#2a2e36" stroke-width="16" fill="none"/><path d="M150 150V380" stroke="#f4f6f9" stroke-width="8" fill="none"/><rect x="122" y="190" width="56" height="150" rx="9" fill="#2a2e36"/><rect x="128" y="196" width="44" height="138" rx="6" fill="url(#sc)"/><path d="M256 110V340" stroke="#2a2e36" stroke-width="16" fill="none"/><path d="M256 110V340" stroke="#f4f6f9" stroke-width="8" fill="none"/><rect x="228" y="140" width="56" height="160" rx="9" fill="#2a2e36"/><rect x="234" y="146" width="44" height="148" rx="6" fill="url(#sc)"/><path d="M362 70V300" stroke="#2a2e36" stroke-width="16" fill="none"/><path d="M362 70V300" stroke="#f4f6f9" stroke-width="8" fill="none"/><rect x="334" y="100" width="56" height="160" rx="9" fill="#2a2e36"/><rect x="340" y="106" width="44" height="148" rx="6" fill="url(#sc)"/></svg><b>Mi-Charts</b><i></i></div>
 <script id="mi-auth">
 (function(){
@@ -1739,7 +1777,7 @@ function popMenu(anchor,items){
   el.addEventListener('contextmenu',e=>e.preventDefault());
   el.addEventListener('click',e=>{ e.stopImmediatePropagation(); e.preventDefault(); const now=Date.now();
     if(tapT&&now-tapT<320){ tapT=0; clearTimeout(one); popMenu(el,[{l:'Rename',ic:IC.pencil,fn:()=>askText(t('listName'),curList().name).then(v=>{ if(v){ curList().name=v; save(); renderMarkets(); } })}]); return; }
-    tapT=now; clearTimeout(one); one=setTimeout(()=>{ tapT=0; const o=S.lists.filter(l=>l.id!==S.active); popMenu(el,o.map(l=>({l:l.name,ic:l.red?'<span style="color:#e5484d;display:flex">'+IC.flag+'</span>':IC.list,fn:()=>{ S.active=l.id; save(); renderMarkets(); }}))); },320); },true);
+    tapT=now; clearTimeout(one); one=setTimeout(()=>{ tapT=0; const o=S.lists.find(l=>l.id!==S.active); if(o){ S.active=o.id; save(); renderMarkets(); } },320); },true);
 })();
 
 /* ---------------- SETTINGS tab ---------------- */
@@ -2263,12 +2301,19 @@ const toPx = p => ({x:xOf(t2i(p.t),LY), y:SC.y(p.p)});
 const fromPx = q => ({t:i2t(idxOf(q.x,LY)), p:SC.p(q.y)});
 
 function niceStep(rg,target){ const raw=rg/target, mag=Math.pow(10,Math.floor(Math.log10(raw))), f=raw/mag; return (f<1.5?1:f<3?2:f<7?5:10)*mag; }
+const TZS=[['local','Device time',null],['lon','London','Europe/London'],['ny','New York','America/New_York'],['cn','China','Asia/Shanghai']];
+const _tzF={}, _tzC=new Map();
+function tzOff(ts){ const z=(TZS.find(x=>x[0]===S.tz)||TZS[0])[2]; if(!z) return -new Date(ts*1000).getTimezoneOffset()*60;
+  const k=z+Math.floor(ts/900); if(_tzC.has(k)) return _tzC.get(k);
+  const f=_tzF[z]||(_tzF[z]=new Intl.DateTimeFormat('en-US',{timeZone:z,hourCycle:'h23',year:'numeric',month:'numeric',day:'numeric',hour:'numeric',minute:'numeric',second:'numeric'}));
+  const o={}; f.formatToParts(new Date(ts*1000)).forEach(q=>o[q.type]=+q.value); const off=Math.round(Date.UTC(o.year,o.month-1,o.day,o.hour%24,o.minute,o.second)/1000-ts); if(_tzC.size>4000) _tzC.clear(); _tzC.set(k,off); return off; }
+const zdate=ts=>new Date((ts+tzOff(ts))*1000);
 function fmtTime(ts, mode){
-  const d=new Date(ts*1000), p=n=>String(n).padStart(2,'0'), M=d.toLocaleString('en',{month:'short'});
-  if(mode==='time') return p(d.getHours())+':'+p(d.getMinutes())+(TFSEC[S.chart.tf]<60?':'+p(d.getSeconds()):'');
-  if(mode==='day') return d.getDate()+' '+M;
-  if(mode==='month') return M+" '"+String(d.getFullYear()).slice(2);
-  return d.getDate()+' '+M+' '+p(d.getHours())+':'+p(d.getMinutes());
+  const d=zdate(ts), p=n=>String(n).padStart(2,'0'), M=d.toLocaleString('en',{month:'short',timeZone:'UTC'});
+  if(mode==='time') return p(d.getUTCHours())+':'+p(d.getUTCMinutes())+(TFSEC[S.chart.tf]<60?':'+p(d.getUTCSeconds()):'');
+  if(mode==='day') return d.getUTCDate()+' '+M;
+  if(mode==='month') return M+" '"+String(d.getUTCFullYear()).slice(2);
+  return d.getUTCDate()+' '+M+' '+p(d.getUTCHours())+':'+p(d.getUTCMinutes());
 }
 
 /* ---- main draw ---- */
@@ -2417,8 +2462,8 @@ function drawPanel(){
   axisTags(L,i0,i1,sym);
   /* time labels */
   ctx.textAlign='center'; ctx.fillStyle=T.muted; let prevDay=-1;
-  tl.forEach(([x,i])=>{ const c=candles[i]; if(!c) return; const d=new Date(c.t*1000); let mode;
-    if(TFSEC[tfm]>=604800) mode='month'; else if(TFSEC[tfm]>=86400) mode=(d.getDate()<=7&&false)?'month':'day'; else mode=(d.getDate()!==prevDay)?'day':'time'; prevDay=d.getDate();
+  tl.forEach(([x,i])=>{ const c=candles[i]; if(!c) return; const d=zdate(c.t); let mode;
+    if(TFSEC[tfm]>=604800) mode='month'; else if(TFSEC[tfm]>=86400) mode='day'; else mode=(d.getUTCDate()!==prevDay)?'day':'time'; prevDay=d.getUTCDate();
     if(TFSEC[tfm]<86400&&mode==='day'){ ctx.fillStyle=T.text; } ctx.fillText(fmtTime(c.t,mode),x,L.timeY+TIMEH/2+1); ctx.fillStyle=T.muted; });
   timeTags.forEach(o=>{ const x=xOf(t2i(o.t),L); if(x<0||x>L.plotW) return; const lb=fmtTime(o.t,'full'); ctx.font=F(11); const tw=ctx.measureText(lb).width+10; ctx.fillStyle=o.col; ctx.fillRect(clamp(x-tw/2,0,L.plotW-tw),L.timeY+2,tw,TIMEH-4); ctx.fillStyle=tagFg(o.col); ctx.textAlign='center'; ctx.textBaseline='middle'; ctx.fillText(lb,clamp(x,tw/2,L.plotW-tw/2),L.timeY+TIMEH/2+1); });
   /* crosshair */
@@ -3277,9 +3322,7 @@ function openStyleMenu(){
     
     '<div class="lb2">Manual</div>'+sw('up','Up candles')+sw('down','Down candles')+
     tlHTML()+'<div class="lb2">Candle size</div><div class="crow"><span>Width</span><span id="cwv" class="sv">'+cw+'%</span></div><input type="range" class="rng" id="cwr" min="40" max="140" value="'+cw+'">', b=>{
-    b.addEventListener('click',e=>{ const m=e.target.closest('[data-tlm]'), x=e.target.closest('[data-tl]'); if(!m&&!x) return; const C=sessCfg(); C.tl=C.tl||{lon:true,ny:true,cn:true};
-      if(m){ C.strip=!C.strip; } else { C.tl[x.dataset.tl]=C.tl[x.dataset.tl]===false; if(!C.strip&&C.tl[x.dataset.tl]) C.strip=true; }
-      save(); requestDraw(); const sc=b.scrollTop, h=b.querySelector('#tlSec'); if(h){ h.outerHTML=tlHTML(); } b.scrollTop=sc; });
+    b.addEventListener('click',e=>{ const x=e.target.closest('[data-tz]'); if(!x) return; S.tz=x.dataset.tz; _tzC.clear(); save(); legSig=''; requestDraw(); const sc=b.scrollTop, h=b.querySelector('#tlSec'); if(h){ h.outerHTML=tlHTML(); } b.scrollTop=sc; });
     b.addEventListener('click',e=>{ const dc=e.target.closest('[data-dc]'); if(!dc) return; const v=dc.dataset.dc, sy=sym0(); S.decOv=S.decOv||{}; if(v==='auto') delete S.decOv[sy]; else S.decOv[sy]=+v; save();
       b.querySelectorAll('[data-dc]').forEach(x=>x.classList.toggle('on',x===dc)); b.querySelector('#dcPrev').innerHTML='Preview &nbsp;'+fmtP(sy,lastPx); legSig=''; requestDraw(); if(curTab==='markets') renderMarkets(); });
     b.addEventListener('click',e=>{
@@ -3302,19 +3345,18 @@ let _lq=null,_lqK='';
 function liqProfile(){ const n=candles.length, k=sym0()+tf0()+(n>>4); if(_lqK===k&&_lq) return _lq; const s=new Array(24).fill(0), c=new Array(24).fill(0); for(let i=Math.max(0,n-5000);i<n;i++){ const x=candles[i], h=new Date(x.t*1000).getUTCHours(); s[h]+=((x.h-x.l)/(x.c||1))*(x.v>0?Math.sqrt(x.v):1); c[h]++; } const a=s.map((v,i)=>c[i]?v/c[i]:0), m=Math.max(...a)||1; _lq=a.map(v=>v/m); _lqK=k; return _lq; }
 function peakWin(s,hw){ let best=-1,bh=s.s; const len=(s.e>s.s?s.e-s.s:s.e+24-s.s); for(let o=0;o<=len-2;o++){ const h0=(s.s+o)%24, v=hw[h0]+hw[(h0+1)%24]; if(v>best){ best=v; bh=h0; } } return {h:bh,v:best/2}; }
 const TL_DEF=[{id:'lon',n:'London',tag:'LDN',s:7,e:16,c:'#3b82f6',hrs:'07:00-16:00'},{id:'ny',n:'New York',tag:'NY',s:12,e:21,c:'#22c55e',hrs:'12:00-21:00'},{id:'cn',n:'China',tag:'CN',s:1.5,e:9,c:'#ef4444',hrs:'01:30-09:00'}];
-function tlHTML(){ const C=sessCfg(); C.tl=C.tl||{lon:true,ny:true,cn:true};
-  return '<div class="sx-sec" id="tlSec"><div class="sx-row"><span class="sx-ic">'+IC.clock+'</span><span><b>Session timeline</b><small style="display:block;margin:2px 0 0">Coloured bars above the time axis</small></span><button class="tg'+(C.strip?' on':'')+'" data-tlm="1"><i></i></button></div>'+
-    TL_DEF.map(s=>'<div class="sx-row'+(C.strip?'':' dim')+'"><span class="sx-dot" style="background:'+(C.cols[s.id]||s.c)+'"></span><span>'+s.n+'<small>'+s.hrs+' UTC</small></span><button class="tg'+(C.tl[s.id]!==false?' on':'')+'" data-tl="'+s.id+'"><i></i></button></div>').join('')+'</div>'; }
+function tlHTML(){ const cur=S.tz||'local', z=(TZS.find(x=>x[0]===cur)||TZS[0]), now=Date.now()/1000, d=zdate(now), p=n=>String(n).padStart(2,'0');
+  return '<div class="sx-sec" id="tlSec"><div class="lb2" style="margin:2px 0 8px">Chart time</div><div class="seg">'+TZS.map(x=>'<button data-tz="'+x[0]+'" class="'+(x[0]===cur?'on':'')+'">'+x[1]+'</button>').join('')+'</div><div class="note" style="margin-top:8px">Time axis and crosshair show '+z[1]+' time · now '+p(d.getUTCHours())+':'+p(d.getUTCMinutes())+'</div></div>'; }
 function drawSessions(L,i0,i1){
-  const C=sessCfg(), sh=on('sess'), tl=C.strip; if(!(sh||tl)||!candles.length) return; const tf=TFSEC[tf0()]||3600; if(tf>14400) return;
+  const C=sessCfg(), sh=on('sess'), tl=false; if(!(sh||tl)||!candles.length) return; const tf=TFSEC[tf0()]||3600; if(tf>14400) return;
   const n=candles.length, last=candles[n-1].t, tA=candles[Math.max(0,i0)].t-86400, tB=last+Math.ceil((L.plotW-xOf(n-1,L))/view.bs+2)*tf;
   const hw=liqProfile(), day0=Math.floor(tA/86400)*86400-86400, H=L.main.y1, ff=getComputedStyle(document.body).fontFamily||'sans-serif';
   ctx.save(); ctx.beginPath(); ctx.rect(0,0,L.plotW,L.timeY); ctx.clip();
-  if(sh){ SESS_DEF.filter(s=>C.sel[s.id]!==false).forEach((s,si)=>{ const col=C.cols[s.id]||s.c, pk=peakWin(s,hw);
+  if(sh){ SESS_DEF.filter(s=>C.sel[s.id]!==false).forEach((s,si)=>{ const col=C.cols[s.id]||s.c, hcol=(C.hcols&&C.hcols[s.id])||col, pk=peakWin(s,hw);
     for(let d=day0; d<tB; d+=86400){ const a=d+s.s*3600, b=d+(s.e>s.s?s.e:s.e+24)*3600; if(b<tA||a>tB) continue; const xa=tToX(a,L), xb=tToX(b,L), he=Math.min(b,last);
       if(he>a){ ctx.fillStyle=hexA(col,C.op); ctx.fillRect(xa,0,tToX(he,L)-xa,H); }
-      if(b>last){ const st=Math.max(a,Math.ceil(last/3600)*3600); for(let h=st;h<b;h+=3600){ const hr=new Date(h*1000).getUTCHours(), w=C.heat?(0.25+1.75*hw[hr]):1, x0=tToX(h,L), x1=tToX(h+3600,L); ctx.fillStyle=hexA(col,Math.min(.6,C.op*w)); ctx.fillRect(x0,0,x1-x0+.5,H); }
-        if(C.heat){ const ps=d+pk.h*3600, pa=ps<a?ps+86400:ps; if(pa+7200<=b+1&&pa+7200>last){ const x0=tToX(pa,L), x1=tToX(pa+7200,L); ctx.strokeStyle=hexA(col,.9); ctx.lineWidth=1.2; ctx.setLineDash([5,4]); ctx.strokeRect(x0+.5,18.5,x1-x0,H-40); ctx.setLineDash([]); ctx.fillStyle=col; ctx.font='600 10px '+ff; ctx.textAlign='left'; ctx.textBaseline='middle'; ctx.fillText(s.tag+' PEAK',x0+4,H-14-si*11); } } }
+      if(b>last){ const st=Math.max(a,Math.ceil(last/3600)*3600); for(let h=st;h<b;h+=3600){ const hr=new Date(h*1000).getUTCHours(), w=C.heat?(0.25+1.75*hw[hr]):1, x0=tToX(h,L), x1=tToX(h+3600,L); ctx.fillStyle=hexA(hcol,Math.min(.6,C.op*w)); ctx.fillRect(x0,0,x1-x0+.5,H); }
+        if(C.heat){ const ps=d+pk.h*3600, pa=ps<a?ps+86400:ps; if(pa+7200<=b+1&&pa+7200>last){ const x0=tToX(pa,L), x1=tToX(pa+7200,L); ctx.strokeStyle=hexA(hcol,.9); ctx.lineWidth=1.2; ctx.setLineDash([5,4]); ctx.strokeRect(x0+.5,18.5,x1-x0,H-40); ctx.setLineDash([]); } } }
       if(xb-xa>34&&xa<L.plotW-20){ ctx.fillStyle=hexA(col,.9); ctx.font='600 10px '+ff; ctx.textAlign='left'; ctx.textBaseline='middle'; ctx.fillText(s.tag,Math.max(3,xa+4),12); } } }); }
   if(tl){ const act=TL_DEF.filter(s=>C.tl&&C.tl[s.id]!==false); act.forEach((s,si)=>{ const col=C.cols[s.id]||s.c; for(let d=day0; d<tB; d+=86400){ const a=d+s.s*3600, b=d+(s.e>s.s?s.e:s.e+24)*3600; if(b<tA||a>tB) continue; const xa=tToX(a,L), xb=tToX(b,L), y=L.timeY-6-(act.length-si)*7;
       ctx.fillStyle=hexA(col,.9); ctx.beginPath(); if(ctx.roundRect) ctx.roundRect(xa,y,Math.max(1,xb-xa-1),5,2.5); else ctx.rect(xa,y,Math.max(1,xb-xa-1),5); ctx.fill();
@@ -3328,12 +3370,14 @@ function sessBrief(){ const C=sessCfg(); if(!candles.length) return null; const 
 function openSessions(){
   const C=sessCfg(), pal=['#f59e0b','#a855f7','#3b82f6','#22c55e','#ef4444','#06b6d4','#ec4899','#9aa3b0'];
   const html=()=>'<div class="sx-sec"><div class="sx-row"><span>Future heat map</span><button class="tg'+(C.heat?' on':'')+'" data-k="heat"><i></i></button></div><div class="sx-row"><span>Opacity</span><input type="range" class="rng" id="sxOp" min="3" max="40" value="'+Math.round(C.op*100)+'" style="width:150px"><b id="sxOv">'+Math.round(C.op*100)+'%</b></div></div>'+
-   SESS_DEF.map(s=>{ const col=C.cols[s.id]||s.c; return '<div class="sx-sec"><div class="sx-row"><span class="sx-dot" style="background:'+col+'"></span><span>'+s.n+' <small>'+String(s.s).padStart(2,'0')+':00-'+String(s.e).padStart(2,'0')+':00 UTC</small></span><button class="tg'+(C.sel[s.id]!==false?' on':'')+'" data-s="'+s.id+'"><i></i></button></div><div class="sx-pal">'+pal.map(p=>'<button data-c="'+p+'" data-s="'+s.id+'" class="'+(p===col?'on':'')+'" style="background:'+p+'"></button>').join('')+'</div></div>'; }).join('')+
+   SESS_DEF.map(s=>{ const col=C.cols[s.id]||s.c, hc=(C.hcols&&C.hcols[s.id])||col, row=(key,cur)=>'<div class="sx-pal">'+pal.map(p=>'<button data-'+key+'="'+p+'" data-s="'+s.id+'" class="'+(p.toLowerCase()===String(cur).toLowerCase()?'on':'')+'" style="background:'+p+'"></button>').join('')+'<label class="sx-cu" style="background:conic-gradient(#f43f5e,#f59e0b,#22c55e,#3b82f6,#a855f7,#f43f5e)"><input type="color" data-'+key+'i="1" data-s="'+s.id+'" value="'+(/^#[0-9a-f]{6}$/i.test(cur)?cur:'#3b82f6')+'"></label></div>';
+     return '<div class="sx-sec"><div class="sx-row"><span class="sx-dot" style="background:'+col+'"></span><span>'+s.n+' <small>'+String(s.s).padStart(2,'0')+':00-'+String(s.e).padStart(2,'0')+':00 UTC</small></span><button class="tg'+(C.sel[s.id]!==false?' on':'')+'" data-s="'+s.id+'"><i></i></button></div><div class="lb2">Session colour</div>'+row('c',col)+'<div class="lb2">Heat map colour</div>'+row('h',hc)+'</div>'; }).join('')+
    '<div class="sx-row" style="margin-top:6px"><span style="color:#d64545">Remove indicator</span><button class="sbtn" id="sxRm">Remove</button></div><div class="note">Hours are UTC and do not shift for daylight saving. Heat is built from this chart\'s own candles: the brighter the future block, the more liquid that hour has been. Dashed boxes mark each session\'s peak two-hour window. Works on timeframes of 4h and below.</div>';
   sheet('Sessions indicator',html(),b=>{
     const wire=()=>{ const op=b.querySelector('#sxOp'); op.oninput=()=>{ C.op=op.value/100; b.querySelector('#sxOv').textContent=op.value+'%'; save(); requestDraw(); }; b.querySelector('#sxRm').onclick=()=>{ delete S.chart.inds.sess; legSig=''; calcInd(); save(); requestDraw(); closeSheet(); }; };
     const re=()=>{ b.innerHTML=html(); wire(); };
-    b.addEventListener('click',e=>{ const k=e.target.closest('[data-k]'); if(k){ C[k.dataset.k]=!C[k.dataset.k]; save(); requestDraw(); re(); return; } const c=e.target.closest('[data-c]'); if(c){ C.cols[c.dataset.s]=c.dataset.c; save(); requestDraw(); re(); return; } const s=e.target.closest('.tg[data-s]'); if(s){ C.sel[s.dataset.s]=C.sel[s.dataset.s]===false; save(); requestDraw(); re(); } });
+    b.addEventListener('click',e=>{ const k=e.target.closest('[data-k]'); if(k){ C[k.dataset.k]=!C[k.dataset.k]; save(); requestDraw(); re(); return; } const c=e.target.closest('button[data-c]'); if(c){ C.cols[c.dataset.s]=c.dataset.c; save(); requestDraw(); re(); return; } const hh=e.target.closest('button[data-h]'); if(hh){ C.hcols=C.hcols||{}; C.hcols[hh.dataset.s]=hh.dataset.h; save(); requestDraw(); re(); return; } const s=e.target.closest('.tg[data-s]'); if(s){ C.sel[s.dataset.s]=C.sel[s.dataset.s]===false; save(); requestDraw(); re(); } });
+    b.addEventListener('change',e=>{ const t=e.target; if(t.dataset.ci!==undefined){ C.cols[t.dataset.s]=t.value; save(); requestDraw(); re(); } else if(t.dataset.hi!==undefined){ C.hcols=C.hcols||{}; C.hcols[t.dataset.s]=t.value; save(); requestDraw(); re(); } });
     wire();
   });
 }
@@ -3999,9 +4043,9 @@ let VW=null, VWR=null;
 $('#refreshBtn').onclick=()=>{ VW={snap:{...view},hp,len:hist.length}; VWR=null; resetView(); requestDraw(); updBtns(); };
 $('#moreBtn').onclick=()=>{
   const tile=([id,l,ic],cls)=>'<button class="hub-t '+(cls||'')+'" data-act="'+id+'">'+ic+'<span>'+l+'</span></button>';
-  const T1=[['indBtn','Indicators',IC.ind],['alerts','Alerts',IC.bell],['replay',repOf(BOUND).on?'Exit replay':'Bar replay',IC.replay],['mgrBtn','Library',IC.list],['notes','Notepad',IC.notes]];
+  const T1=[['indBtn','Indicators',IC.ind],['alerts','Alerts',IC.bell],['replay',repOf(BOUND).on?'Exit replay':'Bar replay',IC.replay],['notes','Notepad',IC.notes],['mgrBtn','Library',IC.list]];
   const T2=[['layout','Layout',IC.grid],['hidechart',S.chart.hideC?'Show chart':'Hide chart',(IC.eye||IC.list)],['saved','Saved charts',IC.disk]];
-  sheet('Chart hub','<div class="hub"><div class="hub-h">Tools</div><div class="hub-g">'+T1.map(x=>tile(x)).join('')+'</div><div class="hub-h">Chart</div><div class="hub-g3">'+T2.map(x=>tile(x,'s')).join('')+'</div></div>', b=>{
+  sheet('Chart hub','<div class="hub"><div class="hub-h">Tools</div><div class="hub-g">'+T1.map(x=>tile(x,x[0]==='mgrBtn'?'wide':'')).join('')+'</div><div class="hub-h">Chart</div><div class="hub-g3">'+T2.map(x=>tile(x,'s')).join('')+'</div></div>', b=>{
     b.addEventListener('click',e=>{ const g=e.target.closest('[data-act]'); if(!g) return; const id=g.dataset.act; closeSheet(); if(id==='notes') openNotes(); else if(id==='saved') openSaved(); else if(id==='layout') openLayout(); else if(id==='hidechart'){ S.chart.hideC=!S.chart.hideC; save(); requestDraw(); toast(S.chart.hideC?'Chart hidden':'Chart shown'); } else if(id==='replay'){ const R=repOf(BOUND); if(R.on) exitReplay(); else openReplayDates(); } else if(id==='alerts') openAlerts(); else $('#'+id).click(); });
   });
 };
@@ -4156,7 +4200,7 @@ function jCardHTML(t){
   const ff=t.ff==='yes'?'<span class="jff yes"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.6l3.1 3.1L13 4.6"/></svg>Factual finesse</span>':(t.ff==='no'?'<span class="jff no"><svg viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M4 4l8 8M12 4l-8 8"/></svg>Factual finesse</span>':'');
   const cell=(l,v)=>'<div class="jcell"><small>'+l+'</small><b>'+v+'</b></div>';
   return '<div class="jcard" data-tr="'+t.id+'"><div class="jr1"><span class="jdir '+(up?'up':'dn')+'">'+(up?IC.up:IC.dn)+'</span><span class="jsym">'+esc(t.sym)+'</span><span class="jsetup">'+esc(t.setup||'')+'</span><span class="jpct '+jCls(p)+'">'+(p==null?'open':jSigned(p)+'%')+'</span><button class="jpen" data-ed="'+t.id+'" aria-label="edit">'+IC.pencil+'</button><button class="jpen jdelb" data-jdel="'+t.id+'" aria-label="delete"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4.5h6V7M6.5 7l.9 12.5h9.2L17.5 7M10 11v5M14 11v5"/></svg></button></div>'+
-    '<div class="jgrid">'+cell('Entry',jN(t.entry,5))+cell('Exit',(t.exit==null||t.exit==='')?'-':jN(t.exit,5))+cell('Opened',jFmt(t.date))+cell('Closed',jFmt(t.closeDate))+'</div>'+(ff?'<div class="jffw">'+ff+'</div>':'')+'</div>';
+    '<div class="jmeta">'+jFmt(t.date)+'</div></div>';
 }
 function jTradesHTML(a){
   if(!a) return '<div class="jempty">Add an account to start your journal.</div>';
@@ -4272,14 +4316,23 @@ function reverseDrawTrade(){}
 function jLightbox(src){ const o=document.createElement('div'); o.style.cssText='position:fixed;inset:0;z-index:300;background:rgba(0,0,0,.92);display:flex;align-items:center;justify-content:center;padding:10px'; o.innerHTML='<img src="'+src+'" style="max-width:100%;max-height:100%;border-radius:8px">'; o.onclick=()=>o.remove(); document.body.appendChild(o); }
 function openTradeDetails(id){
   const a=jAcc(), t=a&&a.trades.find(x=>x.id===id); if(!t) return;
-  const p=jPnl(t), pc=jPctOf(p,a);
-  const rowsArr=[['Symbol',t.sym],['Side',t.side==='long'?'Long':'Short'],['Trade date',jFmt(t.date)],['Setup',t.setup||'-'],['Entry level',jN(t.entry,5)],['Lots',jN(t.lots,4)],
-    ['Stoploss',t.sl!=null?jN(t.sl,5):'-'],['Take profit',t.tp!=null?jN(t.tp,5):'-'],['Close level',(t.exit==null||t.exit==='')?'-':jN(t.exit,5)],['Close date',jFmt(t.closeDate)],
-    ['P&L',p==null?'-':jSigned(p)],['Return',pc==null?'-':jSigned(pc)+'%'],['Risk',t.sl!=null?jN(Math.abs(t.entry-t.sl)*t.lots):'-'],['Reward',t.tp!=null?jN(Math.abs(t.tp-t.entry)*t.lots):'-']];
-  sheet(esc(t.sym)+' · trade','<div class="jdl">'+rowsArr.map(r=>'<div class="jdr"><span>'+r[0]+'</span><b>'+esc(String(r[1]))+'</b></div>').join('')+'</div>'+
-    (t.notes?'<div class="jbh">Notes</div><p class="jnote">'+esc(t.notes)+'</p>':'')+(t.emo?'<div class="jbh">Emotions</div><p class="jnote">'+esc(t.emo)+'</p>':'')+(t.mis?'<div class="jbh">Mistakes</div><p class="jnote">'+esc(t.mis)+'</p>':'')+(t.ff?'<div class="jbh">Factual finesse</div><p class="jnote">'+(t.ff==='yes'?'Yes':'No')+'</p>':'')+
-    (t.shots&&t.shots.length?'<div class="jbh">Screenshots</div><div class="jshots">'+t.shots.map(s=>'<img class="jthumb" src="'+s+'">').join('')+'</div>':'')+
-    '<button class="pbtn" id="jdEd">Edit trade</button>', b=>{ b.querySelector('#jdEd').onclick=()=>{ closeSheet(); openTradeForm(id); }; b.addEventListener('click',e=>{ const im=e.target.closest('.jthumb'); if(im) jLightbox(im.src); }); });
+  const p=jPnl(t), pc=jPctOf(p,a), up=t.side==='long', old=$('#tdFull'); if(old) old.remove();
+  const kv=(l,v)=>'<div class="tdk"><small>'+l+'</small><b>'+esc(String(v))+'</b></div>';
+  const sec=(h,body)=>'<section class="tds"><h4>'+h+'</h4>'+body+'</section>';
+  const f=(x,d)=>(x==null||x==='')?'-':jN(x,d||5);
+  const el=document.createElement('div'); el.id='tdFull';
+  el.innerHTML='<header class="tdh"><button class="tdb" id="tdBack" aria-label="back"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><div class="tdt"><b>'+esc(t.sym)+'</b><span class="tdside '+(up?'up':'dn')+'">'+(up?'LONG':'SHORT')+'</span></div><button class="tdb" id="tdEd" aria-label="edit">'+IC.pencil+'</button></header>'+
+    '<div class="tdbody"><div class="tdhero"><small>Result</small><b class="'+jCls(p)+'">'+(p==null?'Open':jSigned(p))+'</b><span class="'+jCls(pc)+'">'+(pc==null?'':jSigned(pc)+'%')+'</span>'+(t.setup?'<em>'+esc(t.setup)+'</em>':'')+'</div>'+
+    sec('Trade','<div class="tdg">'+kv('Symbol',t.sym)+kv('Side',up?'Long':'Short')+kv('Trade date',jFmt(t.date))+kv('Close date',jFmt(t.closeDate))+kv('Lots',f(t.lots,4))+kv('Setup',t.setup||'-')+'</div>')+
+    sec('Levels','<div class="tdg">'+kv('Entry',f(t.entry))+kv('Close',f(t.exit))+kv('Stoploss',f(t.sl))+kv('Take profit',f(t.tp))+'</div>')+
+    sec('Risk &amp; reward','<div class="tdg">'+kv('Risk',t.sl!=null?jN(Math.abs(t.entry-t.sl)*t.lots):'-')+kv('Reward',t.tp!=null?jN(Math.abs(t.tp-t.entry)*t.lots):'-')+kv('P&amp;L',p==null?'-':jSigned(p))+kv('Return',pc==null?'-':jSigned(pc)+'%')+'</div>')+
+    (t.ff?sec('Factual finesse','<div class="tdff '+(t.ff==='yes'?'yes':'no')+'">'+(t.ff==='yes'?'Yes':'No')+'</div>'):'')+
+    (t.notes?sec('Notes','<p class="jnote">'+esc(t.notes)+'</p>'):'')+(t.emo?sec('Emotions','<p class="jnote">'+esc(t.emo)+'</p>'):'')+(t.mis?sec('Mistakes','<p class="jnote">'+esc(t.mis)+'</p>'):'')+
+    (t.shots&&t.shots.length?sec('Screenshots','<div class="jshots">'+t.shots.map(s=>'<img class="jthumb" src="'+s+'">').join('')+'</div>'):'')+'</div>';
+  document.body.appendChild(el);
+  const close=()=>el.remove();
+  el.querySelector('#tdBack').onclick=close; el.querySelector('#tdEd').onclick=()=>{ close(); openTradeForm(id); };
+  el.addEventListener('click',e=>{ const im=e.target.closest('.jthumb'); if(im) jLightbox(im.src); });
 }
 function openTradeForm(id){
   const a=jAcc(); if(!a){ openAccount(); return; }
