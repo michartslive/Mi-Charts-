@@ -921,7 +921,7 @@ nav.nvt-glass{background:color-mix(in srgb,var(--surface) 55%,transparent)!impor
 #popm{position:fixed;z-index:400;min-width:170px;background:var(--surface);border:1px solid var(--border);border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.22);padding:6px;animation:spp .12s ease-out}
 #popm button{display:flex;align-items:center;gap:12px;width:100%;height:46px;padding:0 12px;border:0;background:none;color:var(--text);font-size:16px;border-radius:10px;text-align:left}
 #popm button:active{background:color-mix(in srgb,var(--text) 8%,transparent)}#popm svg{width:20px;height:20px}
-.wlname:after{content:"";display:inline-block;margin-left:8px;border:5px solid transparent;border-top-color:currentColor;border-bottom:0;vertical-align:middle;opacity:.6}
+.wlname:after{content:none!important}
 </style>
 <style id="mi-v12">
 #selbar .sbg{position:relative;height:16px;min-width:100%;display:flex;align-items:center;justify-content:center;font-size:0;cursor:grab;touch-action:none;opacity:1;margin:-2px 0 0}
@@ -971,6 +971,18 @@ nav.nvt-glass{background:color-mix(in srgb,var(--surface) 55%,transparent)!impor
 .tdk{padding:11px 0}
 .tdk b{font-size:15.5px}
 .tdbody{padding:16px 16px calc(28px + env(safe-area-inset-bottom))}
+</style><style id="mi-v14">
+.addq{width:100%;box-sizing:border-box;margin:0 0 12px;padding:12px 14px;border-radius:12px;border:1px solid var(--border);background:var(--surface);color:var(--text);font-size:15px}
+#setGrid{gap:34px!important;padding:22px 12px 36px!important}
+#setGrid>.srow,#setGrid>.edgeBig{min-height:64px}
+#setGrid .apdd{gap:16px;margin:-12px 0 0}
+</style><style id="mi-v14">
+#undoT{background:var(--text)!important;color:var(--bg)!important;box-shadow:0 6px 22px rgba(0,0,0,.28)}
+#undoT button{color:var(--accent)!important;filter:none}
+#undoT i{background:var(--accent)!important;opacity:.85}
+#setGrid{gap:30px!important;padding:22px 12px 36px!important}
+#setGrid>.srow,#setGrid>.edgeBig{min-height:64px}
+#setGrid .apdd{gap:18px;margin:-10px 0 0}
 </style></head>
 <body><div id="miSplash"><svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8d94a0"/><stop offset="1" stop-color="#b9bfc9"/></linearGradient><linearGradient id="sc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fafbfd"/><stop offset="1" stop-color="#d2d7df"/></linearGradient></defs><rect width="512" height="512" fill="url(#sg)"/><path d="M150 150V380" stroke="#2a2e36" stroke-width="16" fill="none"/><path d="M150 150V380" stroke="#f4f6f9" stroke-width="8" fill="none"/><rect x="122" y="190" width="56" height="150" rx="9" fill="#2a2e36"/><rect x="128" y="196" width="44" height="138" rx="6" fill="url(#sc)"/><path d="M256 110V340" stroke="#2a2e36" stroke-width="16" fill="none"/><path d="M256 110V340" stroke="#f4f6f9" stroke-width="8" fill="none"/><rect x="228" y="140" width="56" height="160" rx="9" fill="#2a2e36"/><rect x="234" y="146" width="44" height="148" rx="6" fill="url(#sc)"/><path d="M362 70V300" stroke="#2a2e36" stroke-width="16" fill="none"/><path d="M362 70V300" stroke="#f4f6f9" stroke-width="8" fill="none"/><rect x="334" y="100" width="56" height="160" rx="9" fill="#2a2e36"/><rect x="340" y="106" width="44" height="148" rx="6" fill="url(#sc)"/></svg><b>Mi-Charts</b><i></i></div>
 <script id="mi-auth">
@@ -1697,8 +1709,7 @@ function renderMarkets(){
   $('#wlName').textContent=L.name; $('#wlName').style.color=L.red?'#e5484d':'';
   const demo = neededSyms().some(s=>prov(s)==='demo');
   const errs = L.syms.map(s=>Q[s]&&Q[s].err).filter(Boolean);
-  $('#strip').innerHTML = (demo?'<span class="badge">'+t('demoBadge')+'</span>':'<span class="badge live">'+t('liveBadge')+'</span>') +
-    '<span>'+L.syms.length+'/'+maxOf(L)+'</span>' + (editMode?'<button class="sbtn" id="shapeBtn" style="padding:3px 8px;font-size:11px">'+(S.tileShape==='list'?'List':'Tiles')+'</button>':'') + (errs.length?'<span style="color:var(--down)">'+esc(errs[0])+'</span>':'');
+  $('#strip').innerHTML = errs.length?'<span style="color:var(--down)">'+esc(errs[0])+'</span>':''; $('#strip').style.display=errs.length?'':'none';
   { let w=$('#addWrap'); if(!w){ w=document.createElement('div'); w.id='addWrap'; $('#rows').after(w); w.addEventListener('click',()=>openAdd()); } w.innerHTML=L.syms.length<maxOf(L)?'<button class="addTxt">+ Add instruments</button>':''; }
   if(!L.syms.length){ $('#rows').innerHTML='<div class="empty">'+t('empty')+'</div>'; return; }
   const tiles=S.tileShape!=='list';
@@ -1723,13 +1734,16 @@ $('#rows').addEventListener('click',e=>{
   const row=e.target.closest('.row, .tile'); if(row && !editMode){ openChart(row.dataset.sym); }
 });
 $('#strip').addEventListener('click',e=>{ if(e.target.closest('#shapeBtn')){ S.tileShape=S.tileShape==='list'?'tile':'list'; save(); renderMarkets(); } });
+function addRows(q){ const L=curList(), Q=q.trim().toLowerCase().replace('/',''); const keys=Q?Object.keys(INSTR).filter(k=>(k+' '+(INSTR[k].n||'')).toLowerCase().replace('/','').includes(Q)):CORE;
+  return keys.length?keys.map(s=>'<button class="li" data-s="'+s+'"><span class="ck">'+(L.syms.includes(s)?'✓':'')+'</span>'+symIcon(s)+'<b>'+s+'</b><span class="r">'+esc(INSTR[s].n)+'</span></button>').join(''):'<div class="note" style="padding:14px 4px">No match. Use the box below to add a custom symbol.</div>'; }
 function openAdd(){
   const L=curList();
   sheet(t('addInst')+' ('+L.syms.length+'/'+maxOf(L)+')',
-    CORE.map(s=>'<button class="li" data-s="'+s+'"><span class="ck">'+(L.syms.includes(s)?'✓':'')+'</span>'+symIcon(s)+'<b>'+s+'</b><span class="r">'+esc(INSTR[s].n)+'</span></button>').join('') +
+    '<input type="search" id="addQ" class="addq" placeholder="Search instruments" autocomplete="off" autocapitalize="characters"><div id="addList">'+addRows('')+'</div>'+
     '<input type="text" id="cust" placeholder="'+esc(t('custom'))+'" autocapitalize="characters"><button class="pbtn" id="custOk">'+t('add')+'</button>', b=>{
     const toggle=(s)=>{ const L=curList(); if(L.syms.includes(s)){ L.syms=L.syms.filter(x=>x!==s);} else { if(L.syms.length>=maxOf(L)){ toast(L.red?'Max 10 instruments in the Red list':t('maxList')); return false; } L.syms.push(s); } save(); renderMarkets(); return true; };
-    b.addEventListener('click',e=>{ const li=e.target.closest('.li'); if(li){ if(toggle(li.dataset.s)){ closeSheet(); openAdd(); } } });
+    const aq=b.querySelector('#addQ'); aq.addEventListener('input',()=>{ b.querySelector('#addList').innerHTML=addRows(aq.value); });
+    b.addEventListener('click',e=>{ const li=e.target.closest('.li'); if(li){ const qv=aq.value; if(toggle(li.dataset.s)){ b.querySelector('#addList').innerHTML=addRows(qv); } } });
     b.querySelector('#custOk').onclick=()=>{ const v=b.querySelector('#cust').value.trim().toUpperCase(); if(!v) return; if(REMOVED.includes(v.replace('/',''))){ toast(v+' has been removed from this app'); return; } const L=curList(); if(L.syms.includes(v)) return; if(toggle(v)){ closeSheet(); } };
   });
 }
@@ -1741,7 +1755,7 @@ function openDotsMenu(){
     '<button class="srow msub msub-del" data-d="clear" style="margin-top:12px"><span class="sic">'+IC.trash+'</span><span class="sl">Clear this list</span></button>', b=>{
     b.addEventListener('click',e=>{ const s=e.target.closest('[data-sh]'); if(s){ S.tileShape=s.dataset.sh; save(); renderMarkets(); b.querySelectorAll('[data-sh]').forEach(x=>x.classList.toggle('on',x===s)); return; }
       const x=e.target.closest('[data-d]'); if(!x) return; closeSheet();
-      if(x.dataset.d==='clear'){ curList().syms=[]; save(); renderMarkets(); toast('List cleared'); } else { editMode=!editMode; renderMarkets(); } });
+      if(x.dataset.d==='clear'){ clearListUndo(); } else { editMode=!editMode; renderMarkets(); } });
   });
 }
 function openListSub(){
@@ -1752,9 +1766,10 @@ function openListSub(){
     '<button class="srow msub msub-del" data-l="del"><span class="sic">'+IC.trash+'</span><span class="sl">Clear this list</span></button><div class="note">One watchlist plus a Red list. Tap Edit, then the flag on an instrument to add it to the Red list.</div>', b=>{
     b.addEventListener('click',e=>{ const w=e.target.closest('[data-w]'); if(w){ closeSheet(); S.active=w.dataset.w; save(); renderMarkets(); return; } const x=e.target.closest('[data-l]'); if(!x) return; closeSheet();
       if(x.dataset.l==='edit'){ askText(t('listName'),curList().name).then(v=>{ if(v){ curList().name=v; save(); renderMarkets(); } }); }
-      else { curList().syms=[]; save(); renderMarkets(); toast('List cleared'); } });
+      else { clearListUndo(); } });
   });
 }
+function clearListUndo(){ const L=curList(), old=L.syms.slice(), id=L.id; if(!old.length){ toast('List is already empty'); return; } L.syms=[]; save(); renderMarkets(); undoToast('List cleared',()=>{ const l=S.lists.find(x=>x.id===id); if(l){ l.syms=old; save(); renderMarkets(); } }); }
 function newWatchlist(){ toast('One watchlist plus the Red list'); }
 function deleteWatchlist(){
   { curList().syms=[]; toast('List cleared'); }
@@ -1776,8 +1791,8 @@ function popMenu(anchor,items){
 (function(){ const el=$('#wlName'); let tapT=0, one=0;
   el.addEventListener('contextmenu',e=>e.preventDefault());
   el.addEventListener('click',e=>{ e.stopImmediatePropagation(); e.preventDefault(); const now=Date.now();
-    if(tapT&&now-tapT<320){ tapT=0; clearTimeout(one); popMenu(el,[{l:'Rename',ic:IC.pencil,fn:()=>askText(t('listName'),curList().name).then(v=>{ if(v){ curList().name=v; save(); renderMarkets(); } })}]); return; }
-    tapT=now; clearTimeout(one); one=setTimeout(()=>{ tapT=0; const o=S.lists.find(l=>l.id!==S.active); if(o){ S.active=o.id; save(); renderMarkets(); } },320); },true);
+    if(tapT&&now-tapT<320){ tapT=0; clearTimeout(one); const o=S.lists.find(l=>l.id!==S.active); if(o){ S.active=o.id; save(); renderMarkets(); } return; }
+    tapT=now; clearTimeout(one); one=setTimeout(()=>{ tapT=0; if(curList().red){ toast('Red list cannot be renamed'); return; } askText(t('listName'),curList().name).then(v=>{ if(v){ curList().name=v; save(); renderMarkets(); } }); },320); },true);
 })();
 
 /* ---------------- SETTINGS tab ---------------- */
@@ -1898,7 +1913,7 @@ function renderSettings(){
 const GUIDE=[
  {tab:'markets',sel:'#rows',name:'Watchlist',fn:'Shows the instruments you chose, with live price and % change.',how:'Tap an instrument to open its chart.'},
  {tab:'markets',sel:'#dotsBtn',name:'Watchlist menu',fn:'Edits the order and style of your instruments.',how:'Tap the dots to edit the order and style. Add instruments with the link under your list.'},
- {tab:'markets',sel:'#wlName',name:'Watchlist name',fn:'Shows your watchlist.',how:'Double-tap the name to edit or clear the watchlist. A single tap switches lists.'},
+ {tab:'markets',sel:'#wlName',name:'Watchlist name',fn:'Shows your watchlist.',how:'Tap the name to rename the list. Double-tap it to switch between your watchlist and the Red list.'},
  {tab:'charts',sel:'#symBtn',name:'Instrument',fn:'Shows the instrument on this chart.',how:'Tap to switch to another instrument.'},
  {tab:'charts',sel:'#tfs',name:'Timeframe',fn:'Sets the candle size.',how:'Tap to pick a timeframe, or Custom for your own.'},
  {tab:'charts',sel:'#drawBtn',name:'Drawing tools',fn:'Places trend lines, Fibonacci, positions and more.',how:'Tap a tool, then tap the chart. Pin favourites with the star.'},
