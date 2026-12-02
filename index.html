@@ -798,11 +798,6 @@ nav button .ic svg,nav svg{width:25px!important;height:25px!important;stroke-wid
 #setGrid>.apdd{margin:-18px 6px 0}
 #setGrid>.sgOut{flex:0 0 auto!important;min-height:0;margin-top:0!important}
 #setGrid .so{height:54px}
-#replayBar{left:0!important;right:0!important;width:100%!important;top:auto!important;bottom:0!important;transform:none!important;border-radius:0!important;justify-content:space-around;padding:6px 8px!important;border:0!important;border-top:1px solid var(--border)!important;box-shadow:none!important;background:var(--surface,#fff)!important}
-#replayBar .rbg{display:none}
-#replayBar .rb svg{width:24px;height:24px;stroke-width:1.9}
-#replayBar .rbs{font-size:16px;font-weight:600;padding:0 10px;height:40px;border-radius:10px}
-#replayBar .rbt{font-size:11px;opacity:.7}
 #spdPop{min-width:190px;padding:6px 0;border-radius:6px;border:0;box-shadow:0 4px 22px rgba(0,0,0,.25);background:var(--surface,#fff)}
 #spdPop button{display:flex;justify-content:space-between;align-items:center;width:100%;padding:0 22px;height:50px;border:0;background:none;border-radius:0;font-size:18px;font-weight:400;color:var(--text)}
 #spdPop button.on{background:none;color:var(--text)}
@@ -983,15 +978,74 @@ nav.nvt-glass{background:color-mix(in srgb,var(--surface) 55%,transparent)!impor
 #setGrid{gap:30px!important;padding:22px 12px 36px!important}
 #setGrid>.srow,#setGrid>.edgeBig{min-height:64px}
 #setGrid .apdd{gap:18px;margin:-10px 0 0}
+</style><style id="mi-v15">
+.glg{margin-top:16px;font-size:11.5px;line-height:1.5;opacity:.7;text-align:center}.glg button{background:none;border:0;padding:0;color:var(--accent,#4f8dff);font-size:inherit;text-decoration:underline}
+#sheet.full{align-items:stretch}#sheet.full .sp{max-height:none;height:100%;border-radius:0;border:0;transform:none!important;padding-top:env(safe-area-inset-top)}#sheet.full .sb{flex:1;overflow:auto}
+#sheet.full .ne-b{min-height:62vh}
+.addq{position:sticky;top:0;z-index:4;background:var(--bg);margin:0 0 6px;border:1px solid var(--accent);box-shadow:0 8px 10px -8px rgba(0,0,0,.35)}
+.aud-g{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:8px 0 14px}.aud-c{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:14px}.aud-c b{display:block;font-size:26px;letter-spacing:-.5px}.aud-c span{font-size:11.5px;opacity:.65}.aud-c.big{grid-column:1/-1;background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 22%,var(--surface)),var(--surface))}
+.aud-bars{display:flex;align-items:flex-end;gap:5px;height:90px;margin:6px 0 4px}.aud-bars i{flex:1;background:var(--accent);border-radius:4px 4px 0 0;min-height:3px;opacity:.85}
+.aud-fb{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin:0 0 8px;font-size:13px}.aud-fb small{opacity:.55;display:block;margin-bottom:3px}
+#replayBar{left:0!important;right:auto!important;top:0!important;bottom:auto!important;width:auto!important;max-width:calc(100% - 28px);border-radius:999px!important;justify-content:flex-start!important;padding:3px 7px!important;gap:2px!important;border:1px solid var(--border)!important;box-shadow:0 6px 18px rgba(0,0,0,.28)!important;background:color-mix(in srgb,var(--surface) 96%,transparent)!important;touch-action:none;cursor:grab}
+#replayBar .rbg{display:flex!important;width:18px;height:30px}
+#replayBar .rb{width:30px;height:30px}#replayBar .rb svg{width:16px;height:16px;stroke-width:1.7}
+#replayBar .rbs{font-size:12px!important;height:28px!important;padding:0 7px!important;min-width:0;width:auto}
+#replayBar .rbt{font-size:10px;opacity:.7;max-width:96px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 </style></head>
 <body><div id="miSplash"><svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8d94a0"/><stop offset="1" stop-color="#b9bfc9"/></linearGradient><linearGradient id="sc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fafbfd"/><stop offset="1" stop-color="#d2d7df"/></linearGradient></defs><rect width="512" height="512" fill="url(#sg)"/><path d="M150 150V380" stroke="#2a2e36" stroke-width="16" fill="none"/><path d="M150 150V380" stroke="#f4f6f9" stroke-width="8" fill="none"/><rect x="122" y="190" width="56" height="150" rx="9" fill="#2a2e36"/><rect x="128" y="196" width="44" height="138" rx="6" fill="url(#sc)"/><path d="M256 110V340" stroke="#2a2e36" stroke-width="16" fill="none"/><path d="M256 110V340" stroke="#f4f6f9" stroke-width="8" fill="none"/><rect x="228" y="140" width="56" height="160" rx="9" fill="#2a2e36"/><rect x="234" y="146" width="44" height="148" rx="6" fill="url(#sc)"/><path d="M362 70V300" stroke="#2a2e36" stroke-width="16" fill="none"/><path d="M362 70V300" stroke="#f4f6f9" stroke-width="8" fill="none"/><rect x="334" y="100" width="56" height="160" rx="9" fill="#2a2e36"/><rect x="340" y="106" width="44" height="148" rx="6" fill="url(#sc)"/></svg><b>Mi-Charts</b><i></i></div>
+<script id="mi-legal">
+(function(){
+var CSS='#miLg{position:fixed;inset:0;z-index:10000;background:var(--bg,#fff);color:var(--text,#111);display:none;flex-direction:column;font-family:inherit}#miLg.on{display:flex}#miLg .lh{display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 14px 10px;border-bottom:1px solid var(--border,#ddd)}#miLg .lh b{flex:1;font-size:17px}#miLg .lh button{background:none;border:1px solid var(--border,#ddd);color:inherit;border-radius:10px;height:34px;padding:0 12px;font-weight:600}#miLg .lb{flex:1;overflow:auto;-webkit-overflow-scrolling:touch;padding:16px 18px calc(30px + env(safe-area-inset-bottom));line-height:1.6;font-size:14.5px}#miLg h2{font-size:21px;margin:4px 0 4px}#miLg h3{font-size:15.5px;margin:22px 0 6px}#miLg p{margin:0 0 10px;opacity:.9}#miLg ul{margin:0 0 10px;padding-left:20px}#miLg li{margin:0 0 6px;opacity:.9}#miLg .up{font-size:12px;opacity:.6;margin-bottom:14px}'
++'#miWel{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:30px;background:radial-gradient(circle at 50% 30%,color-mix(in srgb,var(--accent,#2962ff) 28%,var(--bg,#fff)),var(--bg,#fff) 70%);color:var(--text,#111);opacity:0;transition:opacity .35s}#miWel.on{display:flex}#miWel.in{opacity:1}#miWel h1{font-size:26px;white-space:nowrap;margin:18px 0 6px;letter-spacing:.2px}#miWel p{margin:0 0 6px;opacity:.75;max-width:300px;line-height:1.5}#miWel .em{font-size:13px;opacity:.55;margin-bottom:26px}#miWel button{background:var(--accent,#2962ff);color:#fff;border:0;border-radius:14px;height:50px;min-width:210px;font-size:16px;font-weight:700}#miWel svg{width:76px;height:76px;border-radius:20px}';
+var st=document.createElement('style'); st.textContent=CSS; document.head.appendChild(st);
+var P={
+privacy:{t:'Privacy Policy',h:'<h2>Privacy Policy</h2><div class="up">Mi-Charts · Last updated: December 2026</div>'
++'<p>Mi-Charts is a free charting app. We built it to be useful first, and we collect only the small amount of information it takes to run it, keep your account working and understand whether the app is helping people. This page explains, in plain language, what that information is, where it lives and what control you have over it.</p>'
++'<h3>1. Who this applies to</h3><p>This policy covers everyone who creates an account or uses the Mi-Charts web app or its installed (home-screen) version. By creating an account you confirm you have read it. If you disagree with any part of it, please do not create an account.</p>'
++'<h3>2. What we collect</h3><ul><li><b>Account details.</b> Your email address and a password. The password is handled by our authentication provider, Supabase, and is stored only in a hashed form. We cannot read it and we will never ask you for it.</li><li><b>Basic activity.</b> A single record per day that says your account opened the app on that day. We use these records to count how many people use Mi-Charts and how often they come back. They contain no chart contents, no symbols and no trades.</li><li><b>Suggestions you send.</b> If you use the suggestion form in Setup, we store your message together with your email so we can read it and, if needed, reply.</li><li><b>Background alert details (only if you switch alerts on).</b> A random alert code that belongs to your device and, for each alert, the symbol, the target price and the direction. This is the minimum a server needs to notify you while the app is closed.</li></ul>'
++'<h3>3. What stays on your device</h3><p>Your drawings, indicator settings, watchlists, themes, notes, replay sessions, saved charts and your whole trading journal are stored in your own browser storage on your own phone or computer. They are not uploaded to our servers. Clearing your browser data, uninstalling the app or switching device removes them, so keep your own screenshots of anything you cannot afford to lose.</p>'
++'<h3>4. Mi-Guy (the AI assistant)</h3><p>Mi-Guy only works if you paste in your own AI key. The key is stored on your device. When you talk to Mi-Guy, the text of your message and the chart context it needs to answer are sent directly from your device to the AI provider you chose, under that provider\'s own privacy terms. We do not receive, store or read those conversations.</p>'
++'<h3>5. Market data and third parties</h3><p>Prices come from public data providers such as Binance, Twelve Data and Yahoo Finance. Some requests pass through our own relay so that our private data key is never exposed to you. A relay request can reveal your IP address to the data provider in the same way any website visit would. Our hosting, Cloudflare, and our account provider, Supabase, process technical data such as IP addresses and timestamps to deliver the service and to protect it from abuse. Notifications, if you enable them, are delivered through the free ntfy service.</p>'
++'<h3>6. How we use information</h3><ul><li>To let you sign in and keep your session secure.</li><li>To keep the app running, find faults and block abuse.</li><li>To measure overall audience size and engagement so we know what is worth improving.</li><li>To read and act on your suggestions.</li></ul><p>We do not sell your information, we do not show advertising, and we do not build advertising profiles.</p>'
++'<h3>7. Sharing</h3><p>We share information only with the service providers named above, only as much as they need to do their job, or when the law requires it. If Mi-Charts is ever transferred to a new owner, this policy will keep applying to information already collected unless you are told otherwise and given a choice.</p>'
++'<h3>8. Keeping information</h3><p>Account details stay for as long as your account exists. Daily activity records and suggestions are kept while they remain useful for understanding the app, and may be summarised or removed afterwards. Background alerts are deleted from the server when they fire or when you remove them.</p>'
++'<h3>9. Your choices</h3><ul><li>You can see and change what lives on your device at any time from the app.</li><li>You can turn background alerts off in Setup, which stops them being sent to the server.</li><li>You can ask us to delete your account and the records tied to it by sending a suggestion titled "Delete my account" from the account you want removed.</li><li>You can sign out whenever you like from Setup.</li></ul>'
++'<h3>10. Security</h3><p>Connections are encrypted, passwords are never stored in readable form and access to the data we hold is limited. No system is perfectly secure, so please use a strong, unique password and keep your device locked.</p>'
++'<h3>11. Children</h3><p>Mi-Charts is meant for adults. It is not directed at children under 16 and we do not knowingly collect their information. If you believe a child has created an account, tell us and we will remove it.</p>'
++'<h3>12. Changes</h3><p>We may update this policy as the app grows. When we make a meaningful change we will update the date at the top and, where it matters, tell you inside the app. Continuing to use Mi-Charts after an update means you accept it.</p>'
++'<h3>13. Questions and suggestions</h3><p>Your privacy and your ideas are both welcome. Use "Send a suggestion" in the Setup tab for questions, concerns or feature requests. We read everything.</p>'},
+terms:{t:'Terms & Conditions',h:'<h2>Terms &amp; Conditions</h2><div class="up">Mi-Charts · Last updated: December 2026</div>'
++'<p>These terms are the simple ground rules for using Mi-Charts. They are written to be readable. By creating an account or using the app you agree to them.</p>'
++'<h3>1. The app is free</h3><p>You can use Mi-Charts at no cost. We may add optional paid features in the future; if we do, they will be clearly labelled and nothing that is free today will be silently charged for. We may also change, pause or retire features, and we will try to give notice of big changes.</p>'
++'<h3>2. It is a charting tool, not advice</h3><p>Mi-Charts shows market data, lets you draw on charts, replay history and keep a journal. Nothing in the app, including Mi-Guy, session heat maps, indicators, alerts or any statistic, is financial, investment, legal or tax advice, and none of it is a recommendation to buy or sell anything. Trading leverage products, currencies, indices and crypto carries a high risk of losing money. You alone decide what to trade and you alone carry the result.</p>'
++'<h3>3. Data can be late, wrong or incomplete</h3><p>Prices come from third parties and may be delayed, rounded or temporarily unavailable. Index prices can be approximated from related funds. The app repairs small gaps and obvious bad prints so charts read cleanly, and where history is missing it can show clearly marked DEMO candles that are generated, not real. Replay, demo candles and the cleaned data are for practice and study only. Never rely on them, or on the app, for a live trading decision without checking your broker\'s own prices.</p>'
++'<h3>4. Alerts</h3><p>Alerts are a convenience and are provided on a best-effort basis. Notifications can be delayed or missed because of your phone, your network, the notification service or ours. Do not depend on an alert as your only safeguard.</p>'
++'<h3>5. Your account</h3><p>Give a real email address and keep your password to yourself. You are responsible for what happens under your account. Tell us promptly if you think someone else has got into it.</p>'
++'<h3>6. Acceptable use</h3><ul><li>Do not attack, overload, scrape or try to break the app or its relays.</li><li>Do not try to get at other people\'s accounts or data.</li><li>Do not use the app for anything unlawful, or to harass others through the suggestion form.</li><li>Do not copy and resell the app or its code as your own.</li></ul><p>We may suspend accounts that do any of this.</p>'
++'<h3>7. Your content</h3><p>The drawings, notes, journal entries and suggestions you create are yours. You give us permission to store and process them only as needed to run the features you use. If you send a suggestion, you allow us to use the idea without owing you anything for it.</p>'
++'<h3>8. Our content</h3><p>The Mi-Charts name, design and code belong to their owner. Market data, logos and symbols that appear in the app belong to their respective owners and providers.</p>'
++'<h3>9. No guarantees</h3><p>The app is provided as it is. We work hard to keep it fast and reliable, but we cannot promise it will always be available, error free or suitable for your purpose. To the fullest extent the law allows, we are not responsible for losses, including trading losses, that result from using or being unable to use the app.</p>'
++'<h3>10. Ending things</h3><p>You can stop using Mi-Charts and ask for your account to be deleted at any time. We can end or restrict access if these terms are broken or if we must stop the service.</p>'
++'<h3>11. Updates to these terms</h3><p>We may revise these terms. The date at the top shows the latest version. If you keep using the app after a change, you accept the new version.</p>'
++'<h3>12. Governing law</h3><p>These terms are governed by the laws of the country where the app\'s owner is based, and any dispute should first be raised with us through the suggestion form so we can try to fix it directly.</p>'
++'<h3>13. Feedback is welcome</h3><p>Tell us what is broken, what is confusing and what you wish the app could do. Use "Send a suggestion" in Setup.</p>'}
+};
+function box(){ var o=document.getElementById('miLg'); if(!o){ o=document.createElement('div'); o.id='miLg'; document.body.appendChild(o); } return o; }
+window.miLegal=function(k){ var d=P[k]||P.privacy, o=box(); o.innerHTML='<div class="lh"><b>'+d.t+'</b><button id="miLgX">Close</button></div><div class="lb">'+d.h+'</div>'; o.classList.add('on'); o.querySelector('#miLgX').onclick=function(){ o.classList.remove('on'); o.innerHTML=''; }; };
+window.miWelcome=function(email){ var o=document.getElementById('miWel'); if(!o){ o=document.createElement('div'); o.id='miWel'; document.body.appendChild(o); }
+  var ic='<img src="icon-192.png" alt="" width="76" height="76" style="border-radius:20px">';
+  o.innerHTML=ic+'<h1>Welcome to Mi-Charts</h1><p>Clean charts, bar replay, a trading journal and your own sessions heat map, all in one place.</p><div class="em">'+(email||'')+'</div><button id="miWelGo">Start charting</button>';
+  o.classList.add('on'); requestAnimationFrame(function(){ o.classList.add('in'); });
+  var go=function(){ o.classList.remove('in'); setTimeout(function(){ o.classList.remove('on'); o.innerHTML=''; },350); }; o.querySelector('#miWelGo').onclick=go; setTimeout(go,9000); };
+})();
+</script>
 <script id="mi-auth">
 (function(){
 var SB='https://uxddzojwgzibdudcwami.supabase.co',KEY='sb_publishable_9oIK-vmNHNyd3oUCkMnvsg_NeWTiVGb',SK='mi_sb_session';
 function ld(){try{return JSON.parse(localStorage.getItem(SK)||sessionStorage.getItem(SK)||'null');}catch(e){return null;}}
 function sv(s,rm){ try{ if(!s){ localStorage.removeItem(SK); sessionStorage.removeItem(SK); return; } var loc=(rm===undefined)?!sessionStorage.getItem(SK):rm, a=loc?localStorage:sessionStorage, b=loc?sessionStorage:localStorage; a.setItem(SK,JSON.stringify(s)); b.removeItem(SK); }catch(e){} }
 function now(){return Math.floor(Date.now()/1000);}
-async function call(path,o){ o=o||{}; var h={'apikey':KEY,'Content-Type':'application/json'}; if(o.token) h.Authorization='Bearer '+o.token; var r;
+async function call(path,o){ o=o||{}; var h={'apikey':KEY,'Content-Type':'application/json'}; if(o.token) h.Authorization='Bearer '+o.token; if(o.h) for(var hk in o.h) h[hk]=o.h[hk]; var r;
   try{ r=await fetch(SB+path,{method:o.method||'POST',headers:h,body:o.body?JSON.stringify(o.body):undefined}); }catch(e){ var n=new Error('net'); n.net=true; throw n; }
   var j=null; try{ j=await r.json(); }catch(e){}
   if(!r.ok){ var er=new Error('err'); er.status=r.status; er.code=j&&(j.error_code||j.code); er.msg=(j&&(j.msg||j.message||j.error_description))||''; throw er; }
@@ -1018,9 +1072,10 @@ function render(msg,ok){
    +((mode==='in'||mode==='up')?'<div class="gr"><label class="grm"><input type="checkbox" id="grm" checked> Remember me</label>'+(mode==='in'?'<button type="button" class="gl2" data-m="forgot">Forgot password?</button>':'')+'</div>':'')
    +'<button class="gp" type="submit">'+({in:'Sign in',up:'Create account',forgot:'Send reset link',reset:'Save password'})[mode]+'</button></form>'
    +'<div class="gm'+(ok?' ok':'')+'" id="gmsg">'+(msg||'')+'</div>'
-   +(mode==='forgot'?'<button class="gl" data-m="in">Back to sign in</button>':'')+'</div>';
+   +(mode==='forgot'?'<button class="gl" data-m="in">Back to sign in</button>':'')+'<div class="glg">By continuing you agree to our <button type="button" data-lg="terms">Terms &amp; Conditions</button> and <button type="button" data-lg="privacy">Privacy Policy</button>.</div></div>';
   var f=g.querySelector('#gf'); f.onsubmit=function(ev){ ev.preventDefault(); submit(); };
   g.querySelectorAll('[data-m]').forEach(function(b){ b.onclick=function(){ mode=b.dataset.m; render(); }; });
+  g.querySelectorAll('[data-lg]').forEach(function(b){ b.onclick=function(){ window.miLegal&&miLegal(b.dataset.lg); }; });
   g.querySelectorAll('.geye').forEach(function(eb){ eb.onclick=function(){ var show=g.querySelector('#gpw,#gp2').type==='password'; g.querySelectorAll('#gpw,#gp2').forEach(function(i){ i.type=show?'text':'password'; }); g.querySelectorAll('.geye').forEach(function(x){ x.innerHTML=show?EYE_OPEN:EYE_SHUT; x.setAttribute('aria-label',show?'Hide password':'Show password'); }); }; });
 }
 async function submit(){ if(busy) return; var E=g.querySelector('#ge'),P=g.querySelector('#gpw'),P2=g.querySelector('#gp2'),btn=g.querySelector('.gp');
@@ -1040,7 +1095,7 @@ async function submit(){ if(busy) return; var E=g.querySelector('#ge'),P=g.query
     else if(mode==='reset'){ await call('/auth/v1/user',{method:'PUT',token:recTok,body:{password:pw}}); mode='in'; done(); }
   }catch(e){ msg(friendly(e)); }
   busy=false; var b2=g.querySelector('.gp'); if(b2) b2.disabled=false; }
-function done(){ hide(); g.innerHTML=''; try{ window.dispatchEvent(new Event('mi-auth')); }catch(e){} }
+function done(){ hide(); g.innerHTML=''; try{ window.dispatchEvent(new Event('mi-auth')); }catch(e){} try{ window.miWelcome&&miWelcome((ld()||{}).email||''); }catch(e){} }
 document.body.appendChild(g);
 // links from emails (confirm / reset)
 var H=location.hash.replace(/^#/,'');
@@ -1056,7 +1111,8 @@ if(H.indexOf('access_token=')>-1||H.indexOf('error_description=')>-1){
 // keep session fresh
 function tick(){ var s=ld(); if(!s) return; if(s.exp-300<now()){ refresh(s).catch(function(e){ if(!e.net&&(e.status===400||e.status===401||e.status===403)){ sv(null); mode='in'; render('Your session expired. Please sign in again.'); show(); } }); } }
 tick(); setInterval(tick,240000); document.addEventListener('visibilitychange',function(){ if(!document.hidden) tick(); });
-window.miAuth={email:function(){ return (ld()||{}).email||''; },
+window.miAuth={email:function(){ return (ld()||{}).email||''; }, id:function(){ return (ld()||{}).id||''; },
+  rest:async function(path,method,body,hdr){ var s=ld(); if(!s) throw new Error('no session'); if(s.exp-60<now()){ s=await refresh(s); } return call(path,{method:method||'GET',token:s.at,body:body,h:hdr}); },
   out:function(){ var s=ld(); sv(null); var go=function(){ location.reload(); }; if(!s) return go();
     Promise.race([call('/auth/v1/logout',{token:s.at}).catch(function(){}),new Promise(function(r){setTimeout(r,1500);})]).then(go); }};
 })();
@@ -1239,9 +1295,11 @@ const IC = {
 };
 
 /* ---------------- state / storage ---------------- */
-const REMOVED = ['XAUUSD','XAGUSD'];
+const REMOVED = [];
 const INSTR = {
   NAS100:{n:'Nasdaq 100',td:'QQQ',mul:41.08,cls:'idx',dec:1,base:27900},
+  XAUUSD:{n:'Gold vs US Dollar',td:'XAU/USD',yf:'GC=F',cls:'metal',dec:2,base:4200},
+  XAGUSD:{n:'Silver vs US Dollar',td:'XAG/USD',yf:'SI=F',cls:'metal',dec:3,base:58},
   EURUSD:{n:'Euro vs US Dollar',td:'EUR/USD',cls:'fx',dec:5,base:1.08},
   GBPUSD:{n:'British Pound vs US Dollar',td:'GBP/USD',cls:'fx',dec:5,base:1.27},
   USDJPY:{n:'US Dollar vs Yen',td:'USD/JPY',cls:'fx',dec:3,base:150},
@@ -1384,13 +1442,14 @@ function applyLang(){
 /* ---------------- sheets ---------------- */
 let sheetResolve = null;
 function sheet(title, html, mount){
-  const o=$('#sheet'); o.innerHTML = '<div class="sp"><div class="sh"><b>'+title+'</b><button class="x">✕</button></div><div class="sb">'+html+'</div></div>';
+  const o=$('#sheet'); o.classList.remove('full'); o.innerHTML = '<div class="sp"><div class="sh"><b>'+title+'</b><button class="x">✕</button></div><div class="sb">'+html+'</div></div>';
   o.classList.add('on');
   const t0=Date.now(); o.onclick = e => { if(Date.now()-t0<500) return; if(e.target===o || e.target.classList.contains('x')) closeSheet(); };
   if(mount) mount(o.querySelector('.sb'));
 }
 function proSheet(title,html,mount){ sheet(title,html,mount); const p=$('#sheet .sp'); if(p) p.classList.add('cp'); }
-function closeSheet(){ $('#sheet').classList.remove('on'); $('#sheet').innerHTML=''; if(sheetResolve){ const r=sheetResolve; sheetResolve=null; r(null); } }
+function fsheet(title,html,mount){ sheet(title,html,mount); $('#sheet').classList.add('full'); }
+function closeSheet(){ $('#sheet').classList.remove('on','full'); $('#sheet').innerHTML=''; if(sheetResolve){ const r=sheetResolve; sheetResolve=null; r(null); } }
 function askText(title, def, ph){
   return new Promise(res=>{
     closeSheet();
@@ -1449,7 +1508,7 @@ async function yfGet(s,iv,rng){
   if(!res) throw new Error((j&&j.chart&&j.chart.error&&j.chart.error.description)||'Data error'); return res;
 }
 const YFI={'1m':['1m',6],'5m':['5m',55],'15m':['15m',55],'30m':['30m',55],'1h':['60m',700],'4h':['60m',700],'1D':['1d',3650],'1W':['1wk',7300],'1M':['1mo',14600]};
-function yfSym(sym){ const I=ins(sym); if(I.cls==='fx') return I.td.replace('/','')+'=X'; if(I.cls==='crypto') return I.td.replace('/','-'); return I.td; }
+function yfSym(sym){ const I=ins(sym); if(I.yf) return I.yf; if(I.cls==='fx') return I.td.replace('/','')+'=X'; if(I.cls==='crypto') return I.td.replace('/','-'); return I.td; }
 async function yfCandles(sym,tf,endT){
   const [iv,days]=YFI[tf]||YFI['1h']; const p2=Math.floor(endT||Date.now()/1000), p1=p2-days*86400;
   const res=await yfGet(ins(sym).yf||yfSym(sym),iv,'period1='+p1+'&period2='+p2), ts=res.timestamp||[], Qt=(res.indicators&&res.indicators.quote&&res.indicators.quote[0])||{};
@@ -1482,12 +1541,44 @@ function mkSim(r,sg){ const g=()=>(r()+r()+r()-1.5)*2, S={dir:r()<.5?1:-1,left:2
     if(S.pb>0) S.pb--; else if(r()<.045) S.pb=3+(r()*6|0);
     const de=S.pb>0?-S.dir:S.dir; S.vol=Math.max(.55,Math.min(1.8,S.vol+(1-S.vol)*.08+(r()-.5)*.22));
     const m=(de*sg*.17+g()*sg*.55)*S.vol; return {m,w1:Math.abs(g())*sg*.32*S.vol,w2:Math.abs(g())*sg*.32*S.vol}; }; }
+const CANON={};
+function canon1h(sym){
+  if(CANON[sym]) return CANON[sym];
+  const cry=ins(sym).cls==='crypto', r=mulberry(hash(sym+'canon')), sg=VOLS[ins(sym).cls]*Math.sqrt(60)*.4, sim=mkSim(r,sg), end=Math.floor(Date.now()/3600000)*3600/1+0, T0=Math.floor(end/3600)*3600-(DEMO_YEARS+1)*365*86400, out=[];
+  let p=1;
+  for(let t=Math.floor(T0/3600)*3600;t<=Math.floor(Date.now()/1000/3600)*3600;t+=3600){
+    if(!cry){ const dw=new Date(t*1000).getUTCDay(); if(dw===6||dw===0) continue; }
+    const s2=sim(), o=p, c=o*(1+s2.m); out.push({t,o,h:Math.max(o,c)*(1+s2.w1),l:Math.min(o,c)*(1-s2.w2),c,v:Math.round(200+r()*900)}); p=c; }
+  return CANON[sym]=out;
+}
+function canonIdx(h,t){ let lo=0,hi=h.length; while(lo<hi){ const m=(lo+hi)>>1; if(h[m].t<t) lo=m+1; else hi=m; } return lo; }
+function subSplit(sym,hc,sec){
+  const n=3600/sec, r=mulberry(hash(sym+hc.t)), o=hc.o, c=hc.c, H=hc.h, L=hc.l, rg=Math.max(H-L,1e-12), pts=[o];
+  for(let i=1;i<n;i++){ let v=o+(c-o)*i/n+(r()-.5)*rg*.5; pts.push(Math.min(H,Math.max(L,v))); } pts.push(c);
+  const ih=n>1?Math.floor(r()*n):0; let il=n>1?Math.floor(r()*n):0; if(n>1&&il===ih) il=(ih+1)%n; const out=[];
+  for(let i=0;i<n;i++){ const oo=pts[i], cc=pts[i+1]; let h=Math.max(oo,cc)+r()*rg*.12, l=Math.min(oo,cc)-r()*rg*.12; h=Math.min(H,h); l=Math.max(L,l);
+    if(i===ih&&n>1) h=H; if(i===il&&n>1) l=L; if(n===1){ h=H; l=L; } out.push({t:hc.t+i*sec,o:oo,h:Math.max(h,oo,cc),l:Math.min(l,oo,cc),c:cc,v:Math.round((hc.v||300)/n*(.6+r()*.8))}); }
+  if(n>1){ out[0].o=o; out[n-1].c=c; out[n-1].h=Math.max(out[n-1].h,c); out[n-1].l=Math.min(out[n-1].l,c); }
+  return out;
+}
+function canonRange(sym,tf,fromT,toT,cap){
+  const h=canon1h(sym), sec=TFSEC[tf]; let out=[];
+  if(sec>=3600){
+    const i0=canonIdx(h,Math.floor(fromT/sec)*sec); let cur=null;
+    for(let i=i0;i<h.length;i++){ const x=h[i]; if(x.t>=toT) break; const b=Math.floor(x.t/sec)*sec;
+      if(cur&&cur.t===b){ cur.h=Math.max(cur.h,x.h); cur.l=Math.min(cur.l,x.l); cur.c=x.c; cur.v+=x.v; } else { if(cur) out.push(cur); cur={t:b,o:x.o,h:x.h,l:x.l,c:x.c,v:x.v}; } }
+    if(cur&&cur.t<toT) out.push(cur);
+  } else {
+    let i1=canonIdx(h,toT); const lim=cap||2e9; const parts=[];
+    for(let i=i1-1;i>=0&&h[i].t+3600>fromT;i--){ parts.push(subSplit(sym,h[i],sec)); if(parts.length*3600/sec>lim) break; }
+    parts.reverse().forEach(p=>p.forEach(x=>{ if(x.t>=fromT&&x.t<toT) out.push(x); }));
+  }
+  return out;
+}
 function genCandles(sym, tf){
-  const d=demoInit(sym), r=mulberry(hash(sym+tf)), n=420, sec=TFSEC[tf], sg=VOLS[ins(sym).cls]*Math.sqrt(sec/60)*0.7;
-  const sim=mkSim(r,sg); const end=Math.floor(Date.now()/1000/sec)*sec; let p=1; const out=[];
-  for(let i=0;i<n;i++){ const s=sim(), o=p, c=o*(1+s.m), h=Math.max(o,c)*(1+s.w1), l=Math.min(o,c)*(1-s.w2);
-    out.push({t:end-(n-1-i)*sec,o,h,l,c,v:Math.round(200+r()*900)}); p=c; }
-  const k=d.p/out[n-1].c; out.forEach(x=>{x.o*=k;x.h*=k;x.l*=k;x.c*=k;}); return out;
+  const d=demoInit(sym), sec=TFSEC[tf], n=420, end=Math.floor(Date.now()/1000/sec)*sec+sec, out=canonRange(sym,tf,end-(n+30)*sec*(sec<86400?1.5:1),end).slice(-n);
+  if(!out.length) return [];
+  const k=d.p/out[out.length-1].c; return out.map(x=>({t:x.t,o:x.o*k,h:x.h*k,l:x.l*k,c:x.c*k,v:x.v}));
 }
 const parseT = s => Date.parse(s.length<=10 ? s+'T00:00:00Z' : s.replace(' ','T')+'Z')/1000;
 async function fetchSecondBars(sym, tf){
@@ -1521,7 +1612,30 @@ async function fetchAgg(sym,tf){
     if(!g) map.set(b,{t:b,o:x.o,h:x.h,l:x.l,c:x.c,v:x.v||0}); else { g.h=Math.max(g.h,x.h); g.l=Math.min(g.l,x.l); g.c=x.c; g.v+=x.v||0; } });
   return {c:[...map.values()].sort((a,b)=>a.t-b.t), src:r.src};
 }
-async function fetchCandles(sym, tf, endT, lim){
+const _medOf=a=>{ const b=a.slice().sort((x,y)=>x-y); return b[b.length>>1]||0; };
+function cleanCandles(sym,tf,arr){
+  const sec=TFSEC[tf]; if(!arr||arr.length<6||!sec) return arr;
+  const a=[], seen=new Set(); arr.slice().sort((x,y)=>x.t-y.t).forEach(x=>{ if(seen.has(x.t)||!(x.h>0)||!(x.l>0)||!isFinite(x.o+x.c)) return; seen.add(x.t); a.push({...x,h:Math.max(x.h,x.o,x.c),l:Math.min(x.l,x.o,x.c)}); });
+  const n=a.length, rg=a.map(x=>x.h-x.l), cl=ins(sym).cls, cry=cl==='crypto';
+  const medAt=i=>{ const w=[]; for(let k=Math.max(0,i-15);k<=Math.min(n-1,i+15);k++) if(rg[k]>0) w.push(rg[k]); return _medOf(w)||(a[i].c*1e-4); };
+  for(let i=0;i<n;i++){ const x=a[i], m=medAt(i), body=Math.max(x.o,x.c), low=Math.min(x.o,x.c);
+    if(x.h-body>4*m) x.h=body+1.4*m; if(low-x.l>4*m) x.l=low-1.4*m;
+    if(i>0){ const p=a[i-1]; if(x.t-p.t<=sec*1.5){ const j=x.o-p.c; if(Math.abs(j)<=0.8*m){ x.o=p.c; } else if(Math.abs(j)>6*m&&i<n-1&&Math.abs(a[i+1].o-p.c)<3*m){ const dj=p.c-x.o; x.o+=dj; x.c+=dj; x.h+=dj; x.l+=dj; } } }
+    x.h=Math.max(x.h,x.o,x.c); x.l=Math.min(x.l,x.o,x.c); }
+  if(sec>=86400) return a;
+  const out=[], r=mulberry(hash(sym+tf+'fill'));
+  for(let i=0;i<n;i++){ const x=a[i]; out.push(x); const b=a[i+1]; if(!b) break;
+    const miss=Math.round((b.t-x.t)/sec)-1; if(miss<1||miss>400) continue;
+    const m=medAt(i), slots=[]; for(let k=1;k<=miss;k++){ const t=x.t+k*sec; if(cry||isOpenAt(sym,new Date(t*1000))!==false) slots.push(t); }
+    if(!slots.length||slots.length>miss) continue;
+    // if the whole gap is a market closure it is not filled; only genuine data holes are
+    const N=slots.length; let p=x.c; const tgt=b.o;
+    slots.forEach((t,k)=>{ const left=N-k, tc=k===N-1?tgt:p+(tgt-p)/left+(r()-.5)*m*.5, o=p, c=tc, h=Math.max(o,c)+r()*m*.25, l=Math.min(o,c)-r()*m*.25; out.push({t,o,h,l,c,v:Math.round(((x.v||0)+(b.v||0))/2*(.6+r()*.8)),s:1}); p=c; });
+  }
+  return out;
+}
+async function fetchCandles(sym, tf, endT, lim){ const r=await fetchCandlesRaw(sym,tf,endT,lim); if(r&&r.c&&r.src!=='demo') r.c=cleanCandles(sym,tf,r.c); return r; }
+async function fetchCandlesRaw(sym, tf, endT, lim){
   lim=lim||300;
   if(TFSEC[tf]<60) return fetchSecondBars(sym,tf);
   if(!TFS.includes(tf)) return fetchAgg(sym,tf);
@@ -1734,11 +1848,15 @@ $('#rows').addEventListener('click',e=>{
   const row=e.target.closest('.row, .tile'); if(row && !editMode){ openChart(row.dataset.sym); }
 });
 $('#strip').addEventListener('click',e=>{ if(e.target.closest('#shapeBtn')){ S.tileShape=S.tileShape==='list'?'tile':'list'; save(); renderMarkets(); } });
-function addRows(q){ const L=curList(), Q=q.trim().toLowerCase().replace('/',''); const keys=Q?Object.keys(INSTR).filter(k=>(k+' '+(INSTR[k].n||'')).toLowerCase().replace('/','').includes(Q)):CORE;
-  return keys.length?keys.map(s=>'<button class="li" data-s="'+s+'"><span class="ck">'+(L.syms.includes(s)?'✓':'')+'</span>'+symIcon(s)+'<b>'+s+'</b><span class="r">'+esc(INSTR[s].n)+'</span></button>').join(''):'<div class="note" style="padding:14px 4px">No match. Use the box below to add a custom symbol.</div>'; }
+const POPULAR=['XAUUSD','NAS100','EURUSD','BTCUSD','GBPUSD','USDJPY','ETHUSD','SPX500','NVDA','TSLA','AAPL','US30'];
+function addRows(q){ const L=curList(), Q=q.trim().toLowerCase().replace('/','');
+  const li=s=>'<button class="li" data-s="'+s+'"><span class="ck">'+(L.syms.includes(s)?'✓':'')+'</span>'+symIcon(s)+'<b>'+s+'</b><span class="r">'+esc(INSTR[s].n)+'</span></button>';
+  if(!Q){ const pop=POPULAR.filter(k=>INSTR[k]); return '<div class="shd">Popular</div>'+pop.map(li).join('')+'<div class="shd">All instruments</div>'+CORE.filter(k=>!pop.includes(k)).map(li).join(''); }
+  const keys=Object.keys(INSTR).filter(k=>(k+' '+(INSTR[k].n||'')).toLowerCase().replace('/','').includes(Q));
+  return keys.length?keys.map(li).join(''):'<div class="note" style="padding:14px 4px">No match. Use the box below to add a custom symbol.</div>'; }
 function openAdd(){
   const L=curList();
-  sheet(t('addInst')+' ('+L.syms.length+'/'+maxOf(L)+')',
+  fsheet(t('addInst')+' ('+L.syms.length+'/'+maxOf(L)+')',
     '<input type="search" id="addQ" class="addq" placeholder="Search instruments" autocomplete="off" autocapitalize="characters"><div id="addList">'+addRows('')+'</div>'+
     '<input type="text" id="cust" placeholder="'+esc(t('custom'))+'" autocapitalize="characters"><button class="pbtn" id="custOk">'+t('add')+'</button>', b=>{
     const toggle=(s)=>{ const L=curList(); if(L.syms.includes(s)){ L.syms=L.syms.filter(x=>x!==s);} else { if(L.syms.length>=maxOf(L)){ toast(L.red?'Max 10 instruments in the Red list':t('maxList')); return false; } L.syms.push(s); } save(); renderMarkets(); return true; };
@@ -1908,6 +2026,11 @@ function renderSettings(){
     row('lang',IC.globe,t('lang'),S.lang==='zh'?'简体中文':'English')+
     row('tabs',IC.grid,L('Tab customization','标签定制'),null)+
     row('help',IC.help,L('Help center','帮助中心'),null)+
+    row('bgal',IC.bell,L('Background alerts','后台提醒'),(S.bgAl===false?'Off':'On'))+
+    row('suggest',IC.pencil,L('Send a suggestion','发送建议'),null)+
+    row('legalP',IC.list,L('Privacy Policy','隐私政策'),null)+
+    row('legalT',IC.list,L('Terms & Conditions','条款与条件'),null)+
+    (window.ISADMIN?row('audience',IC.ind,L('Audience','受众'),null):'')+
     '<div class="sgOut"><button class="so" data-act="signout"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h4"/><path d="M16 8l4 4-4 4M20 12H9"/></svg><span class="sl">'+L('Sign out','退出登录')+'</span><span class="sv">'+esc((window.miAuth&&miAuth.email())||'')+'</span></button></div>';
 }
 const GUIDE=[
@@ -1974,10 +2097,12 @@ function openHelp(){
     '<button class="srow" data-h="tut"><span class="sic">'+IC.help+'</span><span class="sl">Start tutorial now</span><span class="chev">'+IC.chev+'</span></button>'+
     '<button class="srow" data-h="auto"><span class="sic">'+IC.help+'</span><span class="sl">Auto-label the app</span><span class="chev">'+IC.chev+'</span></button>'+
     '<button class="srow" data-h="toggle"><span class="sic">'+IC.help+'</span><span class="sl">Auto-label new areas</span><span class="tg'+(S.helpAuto!==false?' on':'')+'"><i></i></span></button>'+
+    '<button class="srow" data-h="upd"><span class="sic">'+IC.replay+'</span><span class="sl">Get the latest version</span><span class="chev">'+IC.chev+'</span></button>'+
     '<button class="srow" data-h="labels"><span class="sic">'+IC.help+'</span><span class="sl">Show names under tab icons</span><span class="tg'+(S.navLabels===true?' on':'')+'"><i></i></span></button>', b=>{
     b.addEventListener('click',e=>{ const x=e.target.closest('[data-h]'); if(!x) return;
       if(x.dataset.h==='labels'){ S.navLabels=!(S.navLabels===true); applyNavLabels(); save(); closeSheet(); openHelp(); return; }
       if(x.dataset.h==='toggle'){ S.helpAuto=!(S.helpAuto!==false); save(); closeSheet(); openHelp(); return; }
+      if(x.dataset.h==='upd'){ closeSheet(); sheet('Get the latest version','<p style="line-height:1.6;margin:0 0 12px">Mi-Charts is improved often. New versions reach you automatically, but your phone keeps a saved copy so the app opens fast, so a fresh update usually shows on the <b>second</b> time you open the app.</p><p style="line-height:1.6;margin:0 0 12px">To get it right now: go to <b>Setup → App Management → Refresh app</b> (or tap the button below). It clears the saved copy and reloads the newest version. Your charts, drawings, notes, journal and settings are kept.</p><button class="pbtn" id="updGo">Refresh app now</button>',b2=>{ b2.querySelector('#updGo').onclick=()=>{ closeSheet(); refreshApp(); }; }); return; }
       closeSheet(); runGuide(GUIDE, x.dataset.h==='tut'); });
   });
 }
@@ -1997,7 +2122,7 @@ $('#setGrid').addEventListener('click',e=>{ const r=e.target.closest('[data-act]
   if(a==='edgeTog'){ S.edge.on=!S.edge.on; edgeI=0; save(); edgeTick(); renderSettings(); return; }
   if(a==='edgeNew'){ openEdgeEdit(); return; }
   if(a==='edgeTheme'){ openEdgeTheme(); return; }
-  if(a==='tabs') openTabCustom(); else if(a==='sign') signClick(); else if(a==='help') openHelp(); else if(a==='appearance'){ APOPEN=!APOPEN; renderSettings(); } else if(a==='install') installApp(); else if(a==='refresh') refreshApp(); else if(a==='signout'){ openSignOut(); } else if(a==='speed') openSpeed(); else if(a==='font') openFontSheet(); else if(a==='themes') openThemes(); else if(a==='alerts') openAlerts();
+  if(a==='legalP') miLegal('privacy'); else if(a==='legalT') miLegal('terms'); else if(a==='suggest') openSuggest(); else if(a==='audience') openAudience(); else if(a==='bgal') openBgAlerts(); else if(a==='tabs') openTabCustom(); else if(a==='sign') signClick(); else if(a==='help') openHelp(); else if(a==='appearance'){ APOPEN=!APOPEN; renderSettings(); } else if(a==='install') installApp(); else if(a==='refresh') refreshApp(); else if(a==='signout'){ openSignOut(); } else if(a==='speed') openSpeed(); else if(a==='font') openFontSheet(); else if(a==='themes') openThemes(); else if(a==='alerts') openAlerts();
   else if(a==='saved') openSaved(); else if(a==='bold'){ S.bold=!S.bold; save(); applyTheme(); renderSettings(); } else if(a==='wake'){ setWake(!S.wake); renderSettings(); } else if(a==='lang') openLang(); });
 let REPLAYS=[]; try{ REPLAYS=JSON.parse(localStorage.getItem('micharts_replays')||'[]')||[]; }catch(e){ REPLAYS=[]; }
 function saveReplays(){ try{ localStorage.setItem('micharts_replays', JSON.stringify(REPLAYS)); return true; }catch(e){ return false; } }
@@ -3399,7 +3524,7 @@ function openSessions(){
 /* ================= NOTEPAD ================= */
 function openNotes(q){
   S.notes=S.notes||[]; const list=S.notes.slice().filter(n=>!q||(n.title+' '+n.body).toLowerCase().includes(q.toLowerCase())).sort((a,b)=>(b.pin-a.pin)||(b.t-a.t));
-  sheet('Notepad','<div class="np-top"><input id="npQ" type="search" placeholder="Search notes" value="'+esc(q||'')+'"><button class="np-new" id="npNew">+ New</button></div><div class="np-list">'+(list.length?list.map(n=>'<button class="np-it" data-id="'+n.id+'"><b>'+(n.pin?'<span class="np-pin">&#9733;</span>':'')+esc(n.title||'Untitled')+'</b><span>'+esc((n.body||'').slice(0,90))+'</span><small>'+new Date(n.t).toLocaleDateString('en',{day:'numeric',month:'short',year:'numeric'})+'</small></button>').join(''):'<div class="jempty">No notes yet. Tap + New to write one.</div>')+'</div>',b=>{
+  fsheet('Notepad','<div class="np-top"><input id="npQ" type="search" placeholder="Search notes" value="'+esc(q||'')+'"><button class="np-new" id="npNew">+ New</button></div><div class="np-list">'+(list.length?list.map(n=>'<button class="np-it" data-id="'+n.id+'"><b>'+(n.pin?'<span class="np-pin">&#9733;</span>':'')+esc(n.title||'Untitled')+'</b><span>'+esc((n.body||'').slice(0,90))+'</span><small>'+new Date(n.t).toLocaleDateString('en',{day:'numeric',month:'short',year:'numeric'})+'</small></button>').join(''):'<div class="jempty">No notes yet. Tap + New to write one.</div>')+'</div>',b=>{
     b.querySelector('#npNew').onclick=()=>{ const n={id:uid(),title:'',body:'',t:Date.now(),pin:false}; S.notes.unshift(n); save(); closeSheet(); openNoteEditor(n.id); };
     b.querySelector('#npQ').oninput=e=>{ const v=e.target.value; closeSheet(); openNotes(v); setTimeout(()=>{ const i=$('#npQ'); if(i){ i.focus(); i.setSelectionRange(v.length,v.length); } },60); };
     b.querySelectorAll('.np-it').forEach(x=>x.onclick=()=>{ closeSheet(); openNoteEditor(x.dataset.id); });
@@ -3407,7 +3532,7 @@ function openNotes(q){
 }
 function openNoteEditor(id){
   const n=S.notes.find(x=>x.id===id); if(!n) return;
-  sheet('Note','<input id="neT" class="ne-t" maxlength="60" placeholder="Title" value="'+esc(n.title)+'"><textarea id="neB" class="ne-b" placeholder="Write here...">'+esc(n.body)+'</textarea><div class="ne-bar"><small id="neC">'+(n.body||'').length+' characters</small><button id="neP" class="sbtn">'+(n.pin?'Unpin':'Pin')+'</button><button id="neD" class="sbtn" style="color:#d64545">Delete</button><button id="neOk" class="sbtn" style="background:var(--accent);color:#fff">Done</button></div>',b=>{
+  fsheet('Note','<input id="neT" class="ne-t" maxlength="60" placeholder="Title" value="'+esc(n.title)+'"><textarea id="neB" class="ne-b" placeholder="Write here...">'+esc(n.body)+'</textarea><div class="ne-bar"><small id="neC">'+(n.body||'').length+' characters</small><button id="neP" class="sbtn">'+(n.pin?'Unpin':'Pin')+'</button><button id="neD" class="sbtn" style="color:#d64545">Delete</button><button id="neOk" class="sbtn" style="background:var(--accent);color:#fff">Done</button></div>',b=>{
     const sv=()=>{ n.title=b.querySelector('#neT').value; n.body=b.querySelector('#neB').value; n.t=Date.now(); save(); b.querySelector('#neC').textContent=n.body.length+' characters'; };
     b.querySelector('#neT').oninput=sv; b.querySelector('#neB').oninput=sv;
     b.querySelector('#neP').onclick=()=>{ sv(); n.pin=!n.pin; save(); closeSheet(); openNotes(); };
@@ -3580,7 +3705,7 @@ async function loadChartCore(force){
         requestDraw();
         try{ r=await fetchCandles(sym,tf,undefined,Math.max(10,miss)); }catch(e){ return; }
         withPanel(P,()=>{ if(loadSeq!==seq) return; const old=candles.length; let nw=r.c; if(synthVol) nw.forEach(x=>{ if(!x.v) x.v=Math.round((x.h-x.l)/x.c*1e6+1); });
-          candles=mergeC(candles,nw); view.right+=candles.length-old; src=r.src; calcInd(); cv.style.opacity='1';
+          candles=cleanCandles(sym,tf,mergeC(candles,nw)); view.right+=candles.length-old; src=r.src; calcInd(); cv.style.opacity='1';
           CC[key]={c:candles.map(x=>({...x})),at:Date.now(),sv:synthVol,src}; saveCache(key,candles,src,synthVol); });
         requestDraw(); deepen(sym,tf,seq,P,key); return;
       }
@@ -3637,17 +3762,12 @@ function exitReplay(opt){
 }
 const DEMO_MAX=120000, DEMO_YEARS=5;
 function demoBefore(sym,tf,real,untilT){
-  const sec=TFSEC[tf], first=real[0], crypto=ins(sym).cls==='crypto', samp=real.slice(0,400);
-  let m=0,s2=0,k=0,vs=0; for(let i=1;i<samp.length;i++){ const x=Math.log(samp[i].c/samp[i-1].c); if(isFinite(x)){ m+=x; s2+=x*x; k++; } vs+=samp[i].v||0; }
-  const sd=k>5?Math.sqrt(Math.max(0,s2/k-(m/k)*(m/k))):0, sg=Math.max(sd*0.7,VOLS[ins(sym).cls]*Math.sqrt(sec/60)*0.15,1e-5), avgV=Math.max(1,vs/Math.max(1,samp.length-1));
-  const BND=crypto?0.35:ins(sym).cls==='idx'?0.2:0.07, r=mulberry(hash(sym+tf+'demo-back')), g=()=>(r()+r()+r()-1.5)*2, anchor=first.o, sim=mkSim(r,sg); let p=first.o, t=first.t-sec; const out=[];
-  while(t>=untilT && out.length<DEMO_MAX){
-    if(!crypto){ const dw=new Date(t*1000).getUTCDay(); if(dw===6||dw===0){ t-=sec; continue; } }
-    const c=p, s=sim(); let o=c/(1+s.m); o*=1+Math.log(anchor/o)*0.004; o=clamp(o,anchor*(1-BND),anchor*(1+BND));
-    const h=Math.max(o,c)*(1+s.w1), l=Math.min(o,c)*(1-s.w2);
-    out.push({t,o,h,l,c,v:Math.round(avgV*(.4+r()*1.2)),d:1}); p=o; t-=sec;
-  }
-  return out.reverse();
+  const sec=TFSEC[tf], first=real[0], last=real[real.length-1], h=canon1h(sym); if(!h.length) return [];
+  const li=Math.min(h.length-1,Math.max(0,canonIdx(h,Math.floor(last.t/3600)*3600))), k=last.c/h[li].c;
+  let out=canonRange(sym,tf,untilT,first.t,DEMO_MAX);
+  if(!out.length) return [];
+  const o0=canonRange(sym,tf,first.t,first.t+sec)[0], base=o0?o0.o*k:first.o, d=Math.log(first.o/base), W=10*86400;
+  return out.slice(-DEMO_MAX).map(x=>{ const f=k*Math.exp(d*Math.max(0,1-(first.t-x.t)/W)); return {t:x.t,o:x.o*f,h:x.h*f,l:x.l*f,c:x.c*f,v:x.v,d:1}; });
 }
 async function startReplayAt(ts,fillTs){
   const fa=fillTs!=null?Math.min(fillTs,ts):ts;
@@ -3810,7 +3930,7 @@ function updHeader(){ if(!isActB()) return;
   const n=candles.length; updLegend(); updLatest(); if(!n){ if(_ho!==''){ _ho=''; $('#hOhlc').textContent=''; } return; }
   const ci = cross?clamp(Math.round(idxOf(cross.x,LY||layout())),0,n-1):n-1, c=candles[ci], prev=candles[Math.max(0,ci-1)];
   const ch=c.c-prev.c, pc=prev.c?ch/prev.c*100:0, col=ch>=0?'var(--up)':'var(--down)';
-  const html='O '+fmtP(sym,c.o)+'  H '+fmtP(sym,c.h)+'  L '+fmtP(sym,c.l)+'  C '+fmtP(sym,c.c)+'  <span style="color:'+col+'">'+(ch>=0?'+':'')+pc.toFixed(2)+'%</span>'+(src==='demo'?' · DEMO':'');
+  const html=src==='demo'?'DEMO data':'';
   if(html!==_ho){ _ho=html; $('#hOhlc').innerHTML=html; }
 }
 function updDot(){ if(!isActB()) return; const s=mstatus(sym0()); $('#stDot span').style.background = s.open===true?'var(--up)':s.open===false?'var(--down)':'var(--muted)'; }
@@ -3821,7 +3941,7 @@ $('#stDot').onclick=e=>{ e.stopPropagation(); const p=$('#pop'); if(p.style.disp
 function buildToolbar(){ if(!isActB()) return;
   $('#tfs').innerHTML='<button id="tfMore" class="tbtn"></button>'; rollTF();
   $('#drawBtn').innerHTML=IC.pencil; $('#indBtn').innerHTML=IC.ind; $('#mgrBtn').innerHTML=IC.list;
-  $('#refreshBtn').innerHTML=IC.refresh; $('#undoBtn').innerHTML=IC.undo; $('#redoBtn').innerHTML=IC.redo; $('#imgBtn').innerHTML=IC.cam; $('#fsBtn').innerHTML=document.body.classList.contains('fs')?IC.fsx:IC.fs;
+  $('#refreshBtn').innerHTML=IC.refresh; $('#undoBtn').innerHTML=IC.undo; $('#redoBtn').innerHTML=IC.redo; $('#imgBtn').innerHTML=IC.cam; $('#fsBtn').innerHTML=IC.fs;
   $('#symBtn').textContent=dispName(sym0())+' ▾'; updBtns();
 }
 function addCustomTF(){
@@ -3916,11 +4036,13 @@ function openSymMenu(){
   const last=candles.length?candles[candles.length-1].c:NaN;
   const row=(k,label,sub,red)=>'<button class="li" data-so="'+k+'" style="'+(red?'color:var(--down)':'')+'"><b style="flex:1">'+label+'</b><span class="r">'+(sub||'')+'</span></button>';
   sheet(esc(dispName(sym))+' · '+esc(I.n||''),
+    row('hidec',S.chart.hideC?'Show chart':'Hide chart','')+
     row('hide',allH?'Show drawings & indicators':'Hide drawings & indicators',DR.length+act.length?String(DR.length+act.length)+' items':'')+
     row('alert','Add alert at current price',isNaN(last)?'':fmtP(sym,last))+
     row('info','Symbol details','')+
     row('rm','Remove from watchlist','',true),
     b=>{ b.addEventListener('click',e=>{ const x=e.target.closest('[data-so]'); if(!x) return; const k=x.dataset.so;
+      if(k==='hidec'){ S.chart.hideC=!S.chart.hideC; save(); requestDraw(); closeSheet(); toast(S.chart.hideC?'Chart hidden':'Chart shown'); return; }
       if(k==='hide'){ const nv=!allH; DR.forEach(d=>{ d.hidden=nv; }); if(nv) sel=null; S.chart.ic=S.chart.ic||{}; act.forEach(id=>{ S.chart.ic[id]=Object.assign({},S.chart.ic[id]||{},{hide:nv}); }); legSig=''; commit(); requestDraw(); closeSheet(); toast(nv?'Hidden':'Shown'); return; }
       if(k==='alert'){ if(isNaN(last)){ toast('No price yet'); return; } closeSheet(); addAlertAt(last); return; }
       if(k==='info'){ closeSheet(); setTimeout(openSymInfo,60); return; }
@@ -4059,8 +4181,8 @@ $('#refreshBtn').onclick=()=>{ VW={snap:{...view},hp,len:hist.length}; VWR=null;
 $('#moreBtn').onclick=()=>{
   const tile=([id,l,ic],cls)=>'<button class="hub-t '+(cls||'')+'" data-act="'+id+'">'+ic+'<span>'+l+'</span></button>';
   const T1=[['indBtn','Indicators',IC.ind],['alerts','Alerts',IC.bell],['replay',repOf(BOUND).on?'Exit replay':'Bar replay',IC.replay],['notes','Notepad',IC.notes],['mgrBtn','Library',IC.list]];
-  const T2=[['layout','Layout',IC.grid],['hidechart',S.chart.hideC?'Show chart':'Hide chart',(IC.eye||IC.list)],['saved','Saved charts',IC.disk]];
-  sheet('Chart hub','<div class="hub"><div class="hub-h">Tools</div><div class="hub-g">'+T1.map(x=>tile(x,x[0]==='mgrBtn'?'wide':'')).join('')+'</div><div class="hub-h">Chart</div><div class="hub-g3">'+T2.map(x=>tile(x,'s')).join('')+'</div></div>', b=>{
+  const T2=[['layout','Layout',IC.grid],['saved','Saved charts',IC.disk]];
+  sheet('Chart hub','<div class="hub"><div class="hub-h">Tools</div><div class="hub-g">'+T1.map(x=>tile(x,x[0]==='mgrBtn'?'wide':'')).join('')+'</div><div class="hub-h">Chart</div><div class="hub-g">'+T2.map(x=>tile(x,'')).join('')+'</div></div>', b=>{
     b.addEventListener('click',e=>{ const g=e.target.closest('[data-act]'); if(!g) return; const id=g.dataset.act; closeSheet(); if(id==='notes') openNotes(); else if(id==='saved') openSaved(); else if(id==='layout') openLayout(); else if(id==='hidechart'){ S.chart.hideC=!S.chart.hideC; save(); requestDraw(); toast(S.chart.hideC?'Chart hidden':'Chart shown'); } else if(id==='replay'){ const R=repOf(BOUND); if(R.on) exitReplay(); else openReplayDates(); } else if(id==='alerts') openAlerts(); else $('#'+id).click(); });
   });
 };
@@ -4156,7 +4278,7 @@ let mkDrag=false;
   bar.addEventListener('pointercancel',()=>{ if(drag){ drag=null; save(); } });
   const sh=$('#sheet'); let sd=null;
 
-  sh.addEventListener('pointerdown',e=>{ const h=e.target.closest('.sh'); if(!h||e.target.closest('button')) return; const sp=sh.querySelector('.sp'); const t0=sp._t||{x:0,y:0}; sd={sx:e.clientX,sy:e.clientY,t0,sp}; h.setPointerCapture(e.pointerId); });
+  sh.addEventListener('pointerdown',e=>{ const h=e.target.closest('.sh'); if(!h||e.target.closest('button')||sh.classList.contains('full')) return; const sp=sh.querySelector('.sp'); const t0=sp._t||{x:0,y:0}; sd={sx:e.clientX,sy:e.clientY,t0,sp}; h.setPointerCapture(e.pointerId); });
   sh.addEventListener('pointermove',e=>{ if(!sd) return; const x=sd.t0.x+e.clientX-sd.sx, y=sd.t0.y+e.clientY-sd.sy; sd.sp._t={x,y}; sd.sp.style.transform='translate('+x+'px,'+y+'px)'; });
   sh.addEventListener('pointerup',()=>{ sd=null; });
 })();
@@ -4314,6 +4436,55 @@ Object.assign(IC,{
   pencil:'<svg viewBox="0 0 24 24"><path d="M14.4 5.2l4.4 4.4M5 19l.7-4.2L15.3 5.2a2.2 2.2 0 013.1 0l.4.4a2.2 2.2 0 010 3.1L9.2 18.3z"/><path d="M12.2 7.4l4.4 4.4" opacity=".55"/><path d="M13.5 20h6.5"/></svg>',
   cam:'<svg viewBox="0 0 24 24"><path d="M4 8.5V6.5A2.5 2.5 0 016.5 4h2M15.5 4h2A2.5 2.5 0 0120 6.5v2M20 15.5v2a2.5 2.5 0 01-2.5 2.5h-2M8.5 20h-2A2.5 2.5 0 014 17.5v-2"/><circle cx="12" cy="12" r="3.4"/><path d="M12 9.6v-.01"/></svg>'
 });
+
+/* ---------------- audience, suggestions, background alerts ---------------- */
+const _ymd=()=>new Date().toISOString().slice(0,10);
+async function miPing(){ try{ if(!window.miAuth||!miAuth.id()) return; const d=_ymd(); if(localStorage.getItem('mi_ping')===d) return;
+  await miAuth.rest('/rest/v1/activity?on_conflict=user_id,day','POST',{day:d},{Prefer:'resolution=ignore-duplicates,return=minimal'}); localStorage.setItem('mi_ping',d); }catch(e){} }
+async function adminCheck(){ try{ if(!window.miAuth||!miAuth.id()) return; const r=await miAuth.rest('/rest/v1/rpc/is_admin','POST',{}); const v=(r===true); if(v!==!!window.ISADMIN){ window.ISADMIN=v; try{ renderSettings(); }catch(_){} } }catch(e){} }
+function _afterAuth(){ setTimeout(()=>{ miPing(); adminCheck(); },1200); }
+window.addEventListener('mi-auth',_afterAuth); _afterAuth();
+function openSuggest(){
+  sheet('Send a suggestion','<div class="note" style="margin:0 0 8px">Ideas, bugs, praise or privacy questions are all welcome.</div><textarea id="sgT" maxlength="1800" placeholder="Write your message..." style="width:100%;min-height:150px;padding:12px;border-radius:12px;border:1px solid var(--border);background:var(--surface);color:var(--text);font:inherit"></textarea><button class="pbtn" id="sgGo" style="margin-top:12px">Send</button>', b=>{
+    b.querySelector('#sgGo').onclick=async()=>{ const m=b.querySelector('#sgT').value.trim(); if(m.length<3){ toast('Write a message first'); return; } const btn=b.querySelector('#sgGo'); btn.disabled=true;
+      try{ await miAuth.rest('/rest/v1/feedback','POST',{message:m,email:miAuth.email()},{Prefer:'return=minimal'}); closeSheet(); toast('Thank you! Suggestion sent'); }catch(e){ btn.disabled=false; toast('Could not send. Check your connection and try again'); } };
+  });
+}
+async function openAudience(){
+  fsheet('Audience','<div class="note">Loading…</div>',async b=>{
+    try{ const st=await miAuth.rest('/rest/v1/rpc/audience_stats','POST',{}); let fb=[]; try{ fb=await miAuth.rest('/rest/v1/rpc/recent_feedback','POST',{}); if(!Array.isArray(fb)) fb=[]; }catch(_){}
+      const pc=(x,y)=>y>0?Math.round(x/y*100)+'%':'0%', mx=Math.max(1,...st.series.map(x=>x.n));
+      b.innerHTML='<div class="aud-g"><div class="aud-c big"><b>'+st.total+'</b><span>Total users · '+st.confirmed+' confirmed</span></div>'
+        +'<div class="aud-c"><b>'+pc(st.wau,st.total)+'</b><span>Engagement rate (active in last 7 days)</span></div><div class="aud-c"><b>'+pc(st.dau,st.mau)+'</b><span>Stickiness (daily ÷ monthly)</span></div>'
+        +'<div class="aud-c"><b>'+st.dau+'</b><span>Active today</span></div><div class="aud-c"><b>'+st.wau+'</b><span>Active this week</span></div>'
+        +'<div class="aud-c"><b>'+st.mau+'</b><span>Active this month</span></div><div class="aud-c"><b>'+Number(st.days30).toFixed(1)+'</b><span>Avg active days per user (30d)</span></div>'
+        +'<div class="aud-c"><b>+'+st.new7+'</b><span>New users, 7 days</span></div><div class="aud-c"><b>+'+st.new30+'</b><span>New users, 30 days</span></div></div>'
+        +'<div class="shd">Daily active users · last 14 days</div><div class="aud-bars">'+st.series.map(x=>'<i title="'+x.d+': '+x.n+'" style="height:'+Math.max(3,Math.round(x.n/mx*100))+'%"></i>').join('')+'</div><div class="note">Counts start from the day each person first opens this updated version.</div>'
+        +'<div class="shd" style="margin-top:14px">Suggestions ('+st.feedback+')</div>'+(fb.length?fb.map(f=>'<div class="aud-fb"><small>'+esc(f.email||'unknown')+' · '+esc((f.created_at||'').slice(0,10))+'</small>'+esc(f.message)+'</div>').join(''):'<div class="note">No suggestions yet.</div>');
+    }catch(e){ b.innerHTML='<div class="note">Could not load audience data. Run the supabase_audience.sql script once and add your email as admin.</div>'; }
+  });
+}
+function bgTopic(){ if(!S.bgTopic){ const a=new Uint8Array(10); crypto.getRandomValues(a); S.bgTopic='mic-'+[...a].map(x=>x.toString(16).padStart(2,'0')).join(''); save(); } return S.bgTopic; }
+function bgPayload(){ const out=[]; (S.alerts||[]).forEach(a=>{ if(!a.on) return; const I=ins(a.sym), q=Q[a.sym], ref=a.last!=null?a.last:(q&&q.price); if(ref==null||isNaN(ref)) return;
+  if(a.bgP!==a.price||!a.bgDir){ a.bgP=a.price; a.bgDir=a.price>ref?'up':'down'; }
+  const cr=I.cls==='crypto'&&I.bn; out.push({id:a.id,k:cr?'bn':'yf',s:cr?I.bn:yfSym(a.sym),mul:cr?1:(I.mul||1),price:a.price,dir:a.bgDir,lb:dispName(a.sym)+' @ '+fmtP(a.sym,a.price)}); }); return out; }
+let _bgSig=null, _bgBusy=false;
+async function bgSync(force){ if(_bgBusy) return; const list=S.bgAl===false?[]:bgPayload(), sig=JSON.stringify(list); if(!force&&sig===_bgSig) return; if(!list.length&&!S.bgSynced&&!force){ _bgSig=sig; return; }
+  _bgBusy=true; try{ const r=await fetch('/al/sync',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({topic:bgTopic(),alerts:list})}); const j=await r.json().catch(()=>({})); if(j&&j.ok){ _bgSig=sig; if(list.length){ S.bgSynced=true; save(); } } else if(r.status===503) S.bgNoKv=true; }catch(e){} _bgBusy=false; }
+setInterval(()=>{ try{ bgSync(false); }catch(_){} },6000);
+function openBgAlerts(){
+  const on=S.bgAl!==false, tp=bgTopic();
+  sheet('Background alerts','<div class="note" style="margin:0 0 10px">Get a notification on your phone when a price alert hits, even when Mi-Charts is closed. It uses the free ntfy app.</div>'
+   +'<button class="srow" data-b="tg"><span class="sl">Send alerts to my phone</span><span class="tg'+(on?' on':'')+'"><i></i></span></button>'
+   +'<div class="lb2" style="margin-top:12px">Step 1 · Install the free ntfy app</div><div class="note">Search "ntfy" in the App Store or Google Play (or open ntfy.sh in your browser).</div>'
+   +'<div class="lb2" style="margin-top:12px">Step 2 · Subscribe to your private code</div><input type="text" id="bgCode" readonly value="'+esc(tp)+'" style="font-family:monospace"><button class="pbtn" id="bgCopy" style="margin-top:8px">Copy code</button>'
+   +'<div class="lb2" style="margin-top:12px">Step 3 · Test it</div><button class="pbtn" id="bgTest">Send a test notification</button><div class="note" id="bgMsg" style="margin-top:8px"></div>', b=>{
+    b.querySelector('[data-b=tg]').onclick=()=>{ S.bgAl=!(S.bgAl!==false); save(); bgSync(true); closeSheet(); openBgAlerts(); try{ renderSettings(); }catch(_){} };
+    b.querySelector('#bgCopy').onclick=async()=>{ try{ await navigator.clipboard.writeText(tp); toast('Code copied'); }catch(e){ b.querySelector('#bgCode').select(); toast('Select and copy the code'); } };
+    b.querySelector('#bgTest').onclick=async()=>{ const m=b.querySelector('#bgMsg'); m.textContent='Sending…'; try{ const r=await fetch('https://ntfy.sh/'+tp,{method:'POST',body:'Mi-Charts test: your phone alerts work.',headers:{Title:'Mi-Charts',Tags:'bell'}}); m.textContent=r.ok?'Sent. If you subscribed in ntfy, it should arrive now.':'Could not send. Try again.'; }catch(e){ m.textContent='No connection.'; } };
+    fetch('/al/ping').then(r=>r.json()).then(j=>{ if(!j.kv) b.querySelector('#bgMsg').textContent='Server storage is not enabled yet, so alerts only work while the app is open.'; }).catch(()=>{});
+  });
+}
 function openSignOut(){
   let em=''; try{ const s=JSON.parse(localStorage.getItem('mi_sb_session')||sessionStorage.getItem('mi_sb_session')||'null'); em=(s&&s.email)||''; }catch(e){}
   sheet('','<div class="soBox"><div class="soIc"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H6a2 2 0 00-2 2v12a2 2 0 002 2h3"/><path d="M16 8l4 4-4 4M20 12H9"/></svg></div><h3>Sign out of Mi-Charts?</h3>'+(em?'<div class="soEm">'+esc(em)+'</div>':'')+'<p>Your charts, drawings and settings stay saved on this device. You will need to sign in again to continue.</p><button class="soGo" id="soGo">Sign out</button><button class="soNo" id="soNo">Stay signed in</button></div>', b=>{
