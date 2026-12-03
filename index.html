@@ -991,6 +991,11 @@ nav.nvt-glass{background:color-mix(in srgb,var(--surface) 55%,transparent)!impor
 #replayBar .rb{width:30px;height:30px}#replayBar .rb svg{width:16px;height:16px;stroke-width:1.7}
 #replayBar .rbs{font-size:12px!important;height:28px!important;padding:0 7px!important;min-width:0;width:auto}
 #replayBar .rbt{font-size:10px;opacity:.7;max-width:96px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.movers{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}.movers::-webkit-scrollbar{display:none}
+.movers .mvc{flex:1 1 0;min-width:0;width:auto;height:100px;flex-direction:column;justify-content:center;align-items:center;gap:6px;padding:8px 4px;position:relative}
+.movers .mvc .sicon{position:relative;width:46px;height:40px;display:block;flex:none;margin:0}.movers .mvc .sbadge{left:5px;top:2px}.movers .mvc .sf{transform:scale(.9)}
+.movers .mvc b{font-size:12.5px;flex:none}.mvp{font-size:11.5px;font-weight:700}.mvp.up{color:var(--up)}.mvp.dn{color:var(--down)}
 </style></head>
 <body><div id="miSplash"><svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8d94a0"/><stop offset="1" stop-color="#b9bfc9"/></linearGradient><linearGradient id="sc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fafbfd"/><stop offset="1" stop-color="#d2d7df"/></linearGradient></defs><rect width="512" height="512" fill="url(#sg)"/><path d="M150 150V380" stroke="#2a2e36" stroke-width="16" fill="none"/><path d="M150 150V380" stroke="#f4f6f9" stroke-width="8" fill="none"/><rect x="122" y="190" width="56" height="150" rx="9" fill="#2a2e36"/><rect x="128" y="196" width="44" height="138" rx="6" fill="url(#sc)"/><path d="M256 110V340" stroke="#2a2e36" stroke-width="16" fill="none"/><path d="M256 110V340" stroke="#f4f6f9" stroke-width="8" fill="none"/><rect x="228" y="140" width="56" height="160" rx="9" fill="#2a2e36"/><rect x="234" y="146" width="44" height="148" rx="6" fill="url(#sc)"/><path d="M362 70V300" stroke="#2a2e36" stroke-width="16" fill="none"/><path d="M362 70V300" stroke="#f4f6f9" stroke-width="8" fill="none"/><rect x="334" y="100" width="56" height="160" rx="9" fill="#2a2e36"/><rect x="340" y="106" width="44" height="148" rx="6" fill="url(#sc)"/></svg><b>Mi-Charts</b><i></i></div>
 <script id="mi-legal">
@@ -1014,7 +1019,7 @@ privacy:{t:'Privacy Policy',h:'<h2>Privacy Policy</h2><div class="up">Mi-Charts 
 +'<h3>11. Children</h3><p>Mi-Charts is meant for adults. It is not directed at children under 16 and we do not knowingly collect their information. If you believe a child has created an account, tell us and we will remove it.</p>'
 +'<h3>12. Changes</h3><p>We may update this policy as the app grows. When we make a meaningful change we will update the date at the top and, where it matters, tell you inside the app. Continuing to use Mi-Charts after an update means you accept it.</p>'
 +'<h3>13. Questions and feedback</h3><p>Your privacy and your ideas are both welcome. Use "Feedback" in the Setup tab for questions, concerns or feature requests. We read everything.</p>'},
-terms:{t:'Terms & Conditions',h:'<h2>Terms &amp; Conditions</h2><div class="up">Mi-Charts · Last updated: December 2026</div>'
+terms:{t:'Terms of Use',h:'<h2>Terms of Use</h2><div class="up">Mi-Charts · Last updated: December 2026</div>'
 +'<p>These terms are the simple ground rules for using Mi-Charts. They are written to be readable. By creating an account or using the app you agree to them.</p>'
 +'<h3>1. The app is free</h3><p>You can use Mi-Charts at no cost. We may add optional paid features in the future; if we do, they will be clearly labelled and nothing that is free today will be silently charged for. We may also change, pause or retire features, and we will try to give notice of big changes.</p>'
 +'<h3>2. It is a charting tool, not advice</h3><p>Mi-Charts shows market data, lets you draw on charts, replay history and keep a journal. Nothing in the app, including Mi-Guy, session heat maps, indicators, alerts or any statistic, is financial, investment, legal or tax advice, and none of it is a recommendation to buy or sell anything. Trading leverage products, currencies, indices and crypto carries a high risk of losing money. You alone decide what to trade and you alone carry the result.</p>'
@@ -1031,7 +1036,7 @@ terms:{t:'Terms & Conditions',h:'<h2>Terms &amp; Conditions</h2><div class="up">
 +'<h3>13. Feedback is welcome</h3><p>Tell us what is broken, what is confusing and what you wish the app could do. Use "Feedback" in Setup.</p>'}
 };
 function box(){ var o=document.getElementById('miLg'); if(!o){ o=document.createElement('div'); o.id='miLg'; document.body.appendChild(o); } return o; }
-window.miLegal=function(k){ var d=P[k]||P.privacy, o=box(); k=P[k]?k:'privacy'; o.innerHTML='<div class="lh"><b>Privacy &amp; Terms</b><button id="miLgX">Close</button></div><div class="ltab"><button data-k="privacy" class="'+(k==='privacy'?'on':'')+'">Privacy Policy</button><button data-k="terms" class="'+(k==='terms'?'on':'')+'">Terms &amp; Conditions</button></div><div class="lb">'+d.h+'</div>'; o.classList.add('on'); o.querySelector('#miLgX').onclick=function(){ o.classList.remove('on'); o.innerHTML=''; }; o.querySelectorAll('.ltab button').forEach(function(b){ b.onclick=function(){ miLegal(b.dataset.k); }; }); };
+window.miLegal=function(k){ var d=P[k]||P.privacy, o=box(); k=P[k]?k:'privacy'; o.innerHTML='<div class="lh"><b>Terms of Use &amp; Privacy</b><button id="miLgX">Close</button></div><div class="ltab"><button data-k="privacy" class="'+(k==='privacy'?'on':'')+'">Privacy Policy</button><button data-k="terms" class="'+(k==='terms'?'on':'')+'">Terms &amp; Conditions</button></div><div class="lb">'+d.h+'</div>'; o.classList.add('on'); o.querySelector('#miLgX').onclick=function(){ o.classList.remove('on'); o.innerHTML=''; }; o.querySelectorAll('.ltab button').forEach(function(b){ b.onclick=function(){ miLegal(b.dataset.k); }; }); };
 window.miWelcome=function(email){ var o=document.getElementById('miWel'); if(!o){ o=document.createElement('div'); o.id='miWel'; document.body.appendChild(o); }
   var ic='<img src="icon-192.png" alt="" width="76" height="76" style="border-radius:20px">';
   o.innerHTML=ic+'<h1>Welcome to Mi-Charts</h1><p>Clean charts, bar replay, a trading journal and your own sessions heat map, all in one place.</p><div class="em">'+(email||'')+'</div><button id="miWelGo">Start charting</button>';
@@ -1072,7 +1077,7 @@ function render(msg,ok){
    +((mode==='in'||mode==='up')?'<div class="gr"><label class="grm"><input type="checkbox" id="grm" checked> Remember me</label>'+(mode==='in'?'<button type="button" class="gl2" data-m="forgot">Forgot password?</button>':'')+'</div>':'')
    +'<button class="gp" type="submit">'+({in:'Sign in',up:'Create account',forgot:'Send reset link',reset:'Save password'})[mode]+'</button></form>'
    +'<div class="gm'+(ok?' ok':'')+'" id="gmsg">'+(msg||'')+'</div>'
-   +(mode==='forgot'?'<button class="gl" data-m="in">Back to sign in</button>':'')+'<div class="glg">By continuing you agree to our <button type="button" data-lg="terms">Terms &amp; Conditions</button> and <button type="button" data-lg="privacy">Privacy Policy</button>.</div></div>';
+   +(mode==='forgot'?'<button class="gl" data-m="in">Back to sign in</button>':'')+'<div class="glg">By continuing you agree to our <button type="button" data-lg="terms">Terms of Use</button> and <button type="button" data-lg="privacy">Privacy Policy</button>.</div></div>';
   var f=g.querySelector('#gf'); f.onsubmit=function(ev){ ev.preventDefault(); submit(); };
   g.querySelectorAll('[data-m]').forEach(function(b){ b.onclick=function(){ mode=b.dataset.m; render(); }; });
   g.querySelectorAll('[data-lg]').forEach(function(b){ b.onclick=function(){ window.miLegal&&miLegal(b.dataset.lg); }; });
@@ -1223,7 +1228,21 @@ const I18N = {
     hintTap:'拖动，或依次点击两点',hint1:'点击放置',hint3:'拖动后点击第三点',hintBrush:'拖动绘制',textPrompt:'文字',
     themeTitle:'主题',bgColor:'背景颜色',acColor:'强调色',presets:'预设',localSign:'本地登录（未配置云同步）',name:'名称',email:'邮箱',
     signedAs:'已登录',notSigned:'未登录',langTitle:'语言',wakeFail:'当前环境不支持常亮',synthVol:'该品种成交量为估算值',
-    del:'删除',menu:'列表选项',lists:'列表',empty:'暂无品种，点击 + 添加。',cloudOk:'已同步',cloudFail:'云端登录失败',google:'使用 Google 继续',guest:'以访客继续',username:'用户名（3–20位字母/数字）',continue:'继续',guestNote:'设置用户名，之后用同一用户名即可找回图表（保存在本设备）。',googleNote:'Google 登录需要免费的 Firebase 项目（见说明）。访客登录可直接使用。',guestBad:'请使用3–20位字母、数字或下划线',welcomeBack:'欢迎回来',acctMade:'账户已创建',rl:'请求受限，稍后重试'}
+    del:'删除',menu:'列表选项',lists:'列表',empty:'暂无品种，点击 + 添加。',cloudOk:'已同步',cloudFail:'云端登录失败',google:'使用 Google 继续',guest:'以访客继续',username:'用户名（3–20位字母/数字）',continue:'继续',guestNote:'设置用户名，之后用同一用户名即可找回图表（保存在本设备）。',googleNote:'Google 登录需要免费的 Firebase 项目（见说明）。访客登录可直接使用。',guestBad:'请使用3–20位字母、数字或下划线',welcomeBack:'欢迎回来',acctMade:'账户已创建',rl:'请求受限，稍后重试'},
+  fr: {markets:'Instruments',instT:'INSTRUMENTS',charts:'Graphiques',settings:'RÉGLAGES',add:'+ Ajouter',edit:'Modifier',done:'Terminé',newList:'Nouvelle liste',rename:'Renommer la liste',delList:'Supprimer la liste',
+    chartType:'Type de graphique',speed:'Vitesse',moveSpd:'Déplacement et zoom du graphique',drawSpd:'Pointeur de dessin',fast:'Rapide',slow:'Lent',moderate:'Modéré',favs:'Favoris',favBar:'Afficher la barre des favoris',
+    upC:'Couleur bougie haussière',downC:'Couleur bougie baissière',customC:'Couleur personnalisée',colour:'Couleur',size:'Taille',lstyle:'Style de ligne',textW:'Texte',solid:'Continue',dashed:'Tirets',dotted:'Pointillés',
+    start:'Début',middle:'Milieu',end:'Fin',above:'Au-dessus',onLine:'Sur la ligne',below:'En dessous',placement:'Position',rmText:'Supprimer le texte',
+    pt0:'Glissez pour déplacer le pointeur · touchez pour commencer',pt1:'Glissez pour déplacer le pointeur · touchez pour placer',ptN:'Déplacez le pointeur · touchez pour placer le point suivant',ptB:'Touchez pour commencer · déplacez pour dessiner · touchez pour finir',
+    speedHint:'Glissez à gauche pour rapide et facile, à droite pour lent et précis.',ct_candles:'Bougies',ct_hollow:'Creuses',ct_bars:'Barres',ct_line:'Ligne',ct_area:'Aire',signin:'Se connecter',signout:'Se déconnecter',theme:'Thème',wake:'Garder l’écran allumé',lang:'Langue',on:'ON',off:'OFF',draw:'Dessin',ind:'Indicateurs',
+    addInst:'Ajouter un instrument',custom:'Symbole personnalisé (ex. ETH/USD)',maxList:'Max 5 instruments par liste',listName:'Nom de la liste',ok:'OK',cancel:'Annuler',
+    open:'Marché ouvert',closed:'Marché fermé',opensIn:'ouvre dans',closesIn:'ferme dans',unk:'Horaires inconnus',always:'Cote 24h/24 et 7j/7',approx:'Horaires habituels (UTC) ; jours fériés non inclus.',
+    loading:'Chargement…',retry:'Réessayer',noData:'Aucune donnée',chooseInst:'Instruments',saved:'Image du graphique prête',download:'Télécharger l’image',holdSave:'Ou maintenez l’image appuyée pour l’enregistrer.',
+    demoBadge:'DONNÉES DÉMO',liveBadge:'EN DIRECT',pickTool:'Outils de dessin',pickInd:'Indicateurs',
+    hintTap:'Glissez, ou touchez deux points',hint1:'Touchez pour placer',hint3:'Glissez, puis touchez le 3e point',hintBrush:'Glissez pour dessiner',textPrompt:'Texte',
+    themeTitle:'Thème',bgColor:'Couleur de fond',acColor:'Couleur d’accent',presets:'Préréglages',localSign:'Connexion locale',name:'Nom',email:'E-mail',
+    signedAs:'Connecté',notSigned:'Non connecté',langTitle:'Langue',wakeFail:'Écran toujours allumé non pris en charge ici',synthVol:'Le volume est estimé pour ce symbole',
+    del:'Supprimer',menu:'Options de la liste',lists:'Listes',empty:'Aucun instrument. Touchez + Ajouter.',cloudOk:'Synchronisé',cloudFail:'Échec de la connexion cloud',google:'Continuer avec Google',guest:'Continuer en invité',username:'Nom d’utilisateur',continue:'Continuer',guestNote:'',googleNote:'',guestBad:'',welcomeBack:'Bon retour',acctMade:'Compte créé',rl:'Limite atteinte – nouvelle tentative bientôt'}
 };
 const TOOLS = [
   {id:'trend',n:2,en:'Trend line',zh:'趋势线'},{id:'ray',n:2,en:'Ray',zh:'射线'},{id:'hline',n:1,en:'Horizontal line',zh:'水平线'},
@@ -1360,7 +1379,8 @@ function symIcon(sym){
   if(BADGESVG[sym]) return '<span class="sicon"><span class="sbadge" style="background:none;padding:0;overflow:hidden">'+BADGESVG[sym]+'</span></span>';
   if(m&&(FLAGSVG[m[1]]||FLAG[m[1]])&&(FLAGSVG[m[2]]||FLAG[m[2]])){ const f=c=>FLAGSVG[c]||FLAG[c];
     return '<span class="sicon"><span class="sf f1">'+f(m[1])+'</span><span class="sf f2">'+f(m[2])+'</span></span>'; }
-  const b=SYM_BADGE[sym]||{t:sym.slice(0,2),bg:'#6b7280'};
+  const IDXF={DAX40:'EUR',EWG:'EUR',UK100:'GBP',JP225:'JPY'}; if(IDXF[sym]&&(FLAGSVG[IDXF[sym]]||FLAG[IDXF[sym]])) return '<span class="sicon"><span class="sbadge" style="background:none;padding:0;overflow:hidden">'+(FLAGSVG[IDXF[sym]]||FLAG[IDXF[sym]])+'</span></span>';
+  const I0=ins(sym), hue=Math.abs(hash(sym))%360, b=SYM_BADGE[sym]||{t:(I0.cls==='crypto'?sym.replace(/USD$/,''):sym).slice(0,4),bg:'hsl('+hue+',52%,40%)'};
   return '<span class="sicon"><span class="sbadge" style="background:'+b.bg+'">'+esc(b.t)+'</span></span>';
 }
 const dispName = s => s.replace('/','');
@@ -1415,6 +1435,7 @@ let saveT = 0;
 const PREF='micharts_prefs';
 function savePrefs(){ try{ localStorage.setItem(PREF, JSON.stringify({theme:S.theme,themeMode:S.themeMode,grid:S.grid,speed:S.speed,lang:S.lang,combos:S.combos,candleThemes:S.candleThemes,font:S.font,fsz:S.fsz,bold:S.bold})); }catch(e){} }
 function save(){ syncPanels(); savePrefs(); try{ localStorage.setItem(LS, JSON.stringify(S)); if(S.user&&S.user.guest) localStorage.setItem(acctKey(S.user.name), JSON.stringify(snapState())); }catch(e){ try{ (S.saved||[]).forEach(x=>delete x.thumb); localStorage.setItem(LS, JSON.stringify(S)); }catch(e2){ toast('Storage full – could not save'); } } clearTimeout(saveT); saveT = setTimeout(cloudPush, 2500); try{ histSoon(); }catch(_){} }
+const FRM={"Install app": "Installer l’application", "Refresh app (get latest update)": "Actualiser l’app (dernière version)", "App theme": "Thème de l’app", "Font": "Police", "Help center": "Centre d’aide", "Tab customization": "Personnaliser les onglets", "Sign out": "Se déconnecter", "Feedback": "Retours", "Privacy & Terms": "Confidentialité et conditions", "Terms of Use & Feedback": "Conditions d’utilisation et retours", "Audience": "Audience", "App Management": "Gestion de l’app", "Bold text": "Texte en gras", "Mi-Guy AI": "IA Mi-Guy", "Mi-Guy assistant": "Assistant Mi-Guy", "Cancel": "Annuler", "Delete": "Supprimer", "Done": "Terminé", "Send": "Envoyer", "Stop": "Arrêter", "Text": "Texte", "Model": "Modèle", "Normal": "Normal", "Lively": "Vif", "Calm": "Calme", "Auto": "Auto", "Ask me": "Demandez-moi", "Ask more": "En savoir plus", "Audio": "Audio", "Mi-Guy colour": "Couleur de Mi-Guy", "AI brain": "Cerveau IA", "Voice language": "Langue vocale", "Save & test": "Enregistrer et tester", "Testing…": "Test…", "Paste a key first": "Collez d’abord une clé", "Open AI menu": "Ouvrir le menu IA", "Self-repair fixes": "Correctifs d’auto-réparation", "Takes effect after refresh": "Effet après actualisation", "View reset": "Vue réinitialisée", "Saved to Notepad": "Enregistré dans le Bloc-notes", "Trade journalled": "Trade ajouté au journal", "Sessions updated": "Sessions mises à jour", "Fullscreen toggled": "Plein écran basculé", "Back to the latest candle": "Retour à la dernière bougie"};
 const t = k => (I18N[S.lang]||I18N.en)[k] || I18N.en[k] || k;
 const curList = () => S.lists.find(l=>l.id===S.active) || S.lists[0];
 function toast(m){ const e=$('#toast'); e.textContent=m; e.style.display='block'; clearTimeout(toast.t); toast.t=setTimeout(()=>e.style.display='none',2600); }
@@ -1444,7 +1465,7 @@ function applyTheme(){
 
 /* ---------------- language ---------------- */
 function applyLang(){
-  document.documentElement.lang = S.lang==='zh'?'zh-CN':'en';
+  document.documentElement.lang = S.lang==='zh'?'zh-CN':S.lang==='fr'?'fr':'en';
   document.querySelectorAll('[data-i18n]').forEach(e=>{ e.textContent = t(e.dataset.i18n); });
   $('#dotsBtn').innerHTML=IC.dots;
   buildToolbar(); renderMarkets(); renderSettings(); renderFav(); updPendingHint(); updDot(); legSig=''; requestDraw();
@@ -1859,10 +1880,13 @@ $('#rows').addEventListener('click',e=>{
   const row=e.target.closest('.row, .tile'); if(row && !editMode){ openChart(row.dataset.sym); }
 });
 $('#strip').addEventListener('click',e=>{ if(e.target.closest('#shapeBtn')){ S.tileShape=S.tileShape==='list'?'tile':'list'; save(); renderMarkets(); } });
+const Q_=new Proxy({},{get:(_,k)=>Q[k]});
 const POPULAR=['XAUUSD','NAS100','EURUSD','BTCUSD','GBPUSD','USDJPY','ETHUSD','SPX500','NVDA','TSLA','AAPL','US30'];
 function addRows(q){ const L=curList(), Q=q.trim().toLowerCase().replace('/','');
   const li=s=>'<button class="li" data-s="'+s+'"><span class="ck">'+(L.syms.includes(s)?'✓':'')+'</span>'+symIcon(s)+'<b>'+s+'</b><span class="r">'+esc(INSTR[s].n)+'</span></button>';
-  if(!Q){ const pop=POPULAR.filter(k=>INSTR[k]); return '<div class="shd">Popular</div>'+pop.map(li).join('')+'<div class="shd">All instruments</div>'+CORE.filter(k=>!pop.includes(k)).map(li).join(''); }
+  if(!Q){ const pool=POPULAR.concat(CORE.filter(k=>!POPULAR.includes(k))).filter(k=>INSTR[k]); let mv=pool.filter(k=>Q_[k]&&typeof Q_[k].pct==='number'&&isFinite(Q_[k].pct)).sort((x,y)=>Math.abs(Q_[y].pct)-Math.abs(Q_[x].pct)).slice(0,5); if(mv.length<5) mv=mv.concat(POPULAR.filter(k=>INSTR[k]&&!mv.includes(k))).slice(0,5);
+    const chip=k=>{ const pc=Q_[k]&&Q_[k].pct; return '<button class="li mvc" data-s="'+k+'">'+symIcon(k)+'<b>'+k+'</b><span class="mvp '+(pc>0?'up':pc<0?'dn':'')+'">'+((typeof pc==='number'&&isFinite(pc))?(pc>0?'+':'')+pc.toFixed(2)+'%':(L.syms.includes(k)?'✓':'—'))+'</span></button>'; };
+    return '<div class="shd">Top movers</div><div class="movers">'+mv.map(chip).join('')+'</div><div class="shd">All instruments</div>'+CORE.map(li).join(''); }
   const keys=Object.keys(INSTR).filter(k=>(k+' '+(INSTR[k].n||'')).toLowerCase().replace('/','').includes(Q));
   return keys.length?keys.map(li).join(''):'<div class="note" style="padding:14px 4px">No match. Use the box below to add a custom symbol.</div>'; }
 function openAdd(){
@@ -2026,19 +2050,17 @@ function openEdgeEdit(){
   });
 }
 function renderSettings(){
-  const u=S.user, FN=FONTS[S.font||0].n, L=(en,zh)=>S.lang==='zh'?zh:en;
+  const u=S.user, FN=FONTS[S.font||0].n, L=(en,zh)=>S.lang==='zh'?zh:S.lang==='fr'?(FRM[en]||en):en;
   const row=(act,ic,label,val,tail)=>'<button class="srow" data-act="'+act+'"><span class="sic">'+ic+'</span><span class="sl">'+label+'</span>'+(val!=null?'<span class="sv">'+val+'</span>':'')+(tail||'<span class="chev">'+IC.chev+'</span>')+'</button>';
   const tog=on=>'<span class="tg'+(on?' on':'')+'"><i></i></span>';
   const apChev='<span class="chev" style="transform:rotate('+(APOPEN?'90':'0')+'deg)">'+IC.chev+'</span>';
   $('#setGrid').innerHTML=
     edgeBlock()+
     row('appearance',IC.palette,L('App Management','应用管理'),null,apChev)+
-    (APOPEN?'<div class="apdd">'+row('install',IC.bulb,L('Install app','安装应用'),null)+row('refresh',IC.replay,L('Refresh app (get latest update)','刷新应用（获取最新版本）'),null)+row('themes',IC.palette,L('App theme','应用主题'),themeLabel())+row('font',IC.font,L('Font','字体'),FN)+row('bold',IC.font,L('Bold text','粗体文字'),null,tog(S.bold))+row('wake',IC.bulb,t('wake'),null,tog(S.wake))+'</div>':'')+
-    row('lang',IC.globe,t('lang'),S.lang==='zh'?'简体中文':'English')+
-    row('tabs',IC.grid,L('Tab customization','标签定制'),null)+
+    (APOPEN?'<div class="apdd">'+(((window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone)?'':row('install',IC.bulb,L('Install app','安装应用'),null))+row('tabs',IC.grid,L('Tab customization','标签定制'),null)+row('refresh',IC.replay,L('Refresh app (get latest update)','刷新应用（获取最新版本）'),null)+row('themes',IC.palette,L('App theme','应用主题'),themeLabel())+row('font',IC.font,L('Font','字体'),FN)+row('bold',IC.font,L('Bold text','粗体文字'),null,tog(S.bold))+row('wake',IC.bulb,t('wake'),null,tog(S.wake))+'</div>':'')+
+    row('lang',IC.globe,t('lang'),S.lang==='zh'?'简体中文':S.lang==='fr'?'Français':'English')+
     row('help',IC.help,L('Help center','帮助中心'),null)+
-    row('suggest',IC.pencil,L('Feedback','反馈'),null)+
-    row('legalP',IC.list,L('Privacy & Terms','隐私与条款'),null)+
+    row('legalP',IC.list,L('Terms of Use & Feedback','使用条款与反馈'),null)+
     (window.ISADMIN?row('audience',IC.ind,L('Audience','受众'),null):'')+
     '<div class="sgOut"><button class="so" data-act="signout"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h4"/><path d="M16 8l4 4-4 4M20 12H9"/></svg><span class="sl">'+L('Sign out','退出登录')+'</span><span class="sv">'+esc((window.miAuth&&miAuth.email())||'')+'</span></button></div>';
 }
@@ -2131,7 +2153,7 @@ $('#setGrid').addEventListener('click',e=>{ const r=e.target.closest('[data-act]
   if(a==='edgeTog'){ S.edge.on=!S.edge.on; edgeI=0; save(); edgeTick(); renderSettings(); return; }
   if(a==='edgeNew'){ openEdgeEdit(); return; }
   if(a==='edgeTheme'){ openEdgeTheme(); return; }
-  if(a==='legalP') miLegal('privacy'); else if(a==='legalT') miLegal('terms'); else if(a==='suggest') openSuggest(); else if(a==='audience') openAudience(); else if(a==='bgal') openBgAlerts(); else if(a==='tabs') openTabCustom(); else if(a==='sign') signClick(); else if(a==='help') openHelp(); else if(a==='appearance'){ APOPEN=!APOPEN; renderSettings(); } else if(a==='install') installApp(); else if(a==='refresh') refreshApp(); else if(a==='signout'){ openSignOut(); } else if(a==='speed') openSpeed(); else if(a==='font') openFontSheet(); else if(a==='themes') openThemes(); else if(a==='alerts') openAlerts();
+  if(a==='legalP') openLegalMenu(); else if(a==='suggest') openSuggest(); else if(a==='audience') openAudience(); else if(a==='bgal') openBgAlerts(); else if(a==='tabs') openTabCustom(); else if(a==='sign') signClick(); else if(a==='help') openHelp(); else if(a==='appearance'){ APOPEN=!APOPEN; renderSettings(); } else if(a==='install') installApp(); else if(a==='refresh') refreshApp(); else if(a==='signout'){ openSignOut(); } else if(a==='speed') openSpeed(); else if(a==='font') openFontSheet(); else if(a==='themes') openThemes(); else if(a==='alerts') openAlerts();
   else if(a==='saved') openSaved(); else if(a==='bold'){ S.bold=!S.bold; save(); applyTheme(); renderSettings(); } else if(a==='wake'){ setWake(!S.wake); renderSettings(); } else if(a==='lang') openLang(); });
 let REPLAYS=[]; try{ REPLAYS=JSON.parse(localStorage.getItem('micharts_replays')||'[]')||[]; }catch(e){ REPLAYS=[]; }
 function saveReplays(){ try{ localStorage.setItem('micharts_replays', JSON.stringify(REPLAYS)); return true; }catch(e){ return false; } }
@@ -2195,7 +2217,7 @@ function openSavedChart(c){
   showTab('charts'); buildToolbar(); loadChart();
 }
 function openLang(){
-  sheet(t('langTitle'), '<button class="li" data-l="en"><span class="ck">'+(S.lang==='en'?'✓':'')+'</span>English</button><button class="li" data-l="zh"><span class="ck">'+(S.lang==='zh'?'✓':'')+'</span>简体中文</button>', b=>{
+  sheet(t('langTitle'), '<button class="li" data-l="en"><span class="ck">'+(S.lang==='en'?'✓':'')+'</span>English</button><button class="li" data-l="zh"><span class="ck">'+(S.lang==='zh'?'✓':'')+'</span>简体中文</button><button class="li" data-l="fr"><span class="ck">'+(S.lang==='fr'?'✓':'')+'</span>Français</button>', b=>{
     b.addEventListener('click',e=>{ const li=e.target.closest('.li'); if(li){ S.lang=li.dataset.l; save(); closeSheet(); applyLang(); } });
   });
 }
@@ -2906,7 +2928,7 @@ function updSel(){ if(!isActB()) return;
   if(tool){ bar.style.display='none'; return; }
   let h='';
   if(d){ h=bBtn('lock',d.locked?IC.lockc:IC.lock)+bBtn('clone',IC.clone)+(REVERSIBLE.includes(d.type)?bBtn('rev',IC.rev):'')+bBtn('eye',d.hidden?IC.eyeoff:IC.eye)+bBtn('del',IC.trash); }
-  else if(selInd){ const st=ic(selInd); h+=(CLONABLE.includes(base(selInd))?bBtn('clone',IC.clone):'')+bBtn('lock',st.locked?IC.lockc:IC.lock)+(st.locked?'':bBtn('eye',st.hide?IC.eyeoff:IC.eye)+bBtn('del',IC.trash)); }
+  else if(selInd){ const st=ic(selInd); h+=(CLONABLE.includes(base(selInd))?bBtn('clone',IC.clone):'')+bBtn('lock',st.locked?IC.lockc:IC.lock)+(st.locked?'':bBtn('eye',st.hide?IC.eyeoff:IC.eye))+bBtn('del',IC.trash); }
   if(!h){ bar.style.display='none'; return; } bar.innerHTML='<span class="sbg" title="Drag"><i></i></span>'+h; bar.style.display='flex'; if(S.selPos){ bar.style.left='0px'; bar.style.top='0px'; bar.style.right='auto'; bar.style.transform='translate3d('+S.selPos.x+'px,'+S.selPos.y+'px,0)'; }
 }
 function openPov(kind){
@@ -2927,7 +2949,7 @@ $('#selbar').addEventListener('click',e=>{ const b=e.target.closest('[data-a]');
   else if(a==='rev'){ const d=selDraw(); if(d&&!d.locked){ if(d.type==='long'||d.type==='short'){ const E=d.pts[0].p; d.type=d.type==='long'?'short':'long'; d.pts=d.pts.map((q,i)=>i?{...q,p:2*E-q.p}:q); } else if(d.pts.length>=2) d.pts=d.pts.slice().reverse(); commit(); } }
   else if(a==='color'||a==='size'||a==='style') openPov(a);
   else if(a==='text') openTextSheet();
-  else if(a==='del'){ if(selDraw()&&selDraw().locked) return; if(sel){ DR=DR.filter(x=>x.id!==sel); sel=null; commit(); } else if(selInd){ delete S.chart.inds[selInd]; selInd=null; legSig=''; save(); calcInd(); updSel(); requestDraw(); } }
+  else if(a==='del'){ const lk=(selDraw()&&selDraw().locked)||(selInd&&ic(selInd).locked); const go=()=>{ if(sel){ DR=DR.filter(x=>x.id!==sel); sel=null; commit(); } else if(selInd){ delete S.chart.inds[selInd]; selInd=null; legSig=''; save(); calcInd(); updSel(); requestDraw(); } updSel(); }; if(lk) askYN('Do you want to delete this?',go); else go(); }
   else if(a==='eye'&&selDraw()){ const d=selDraw(); d.hidden=!d.hidden; if(d.hidden) sel=null; commit(); }
   else if(a==='eye'){ setIc(selInd,{hide:!ic(selInd).hide}); legSig=''; updSel(); requestDraw(); } });
 $('#pov').addEventListener('click',e=>{ const b=e.target.closest('button'); if(!b) return; const d=selDraw();
@@ -2997,6 +3019,7 @@ cv.addEventListener('pointerdown',e=>{
   G.lx=p.x; G.ly=p.y;
   if(ALB&&Math.hypot(p.x-ALB.x,p.y-ALB.y)<22){ G.mode='alb'; return; }
   if(tool){ G.mode='tptr'; ptrOn=true; if(!ptrC) ptrC=fromPx({x:snapC(LY.plotW/2),y:LY.main.y1/2}); ptr=toPx(ptrC); requestDraw(); return; }
+  { const al=alertAt(p); if(al){ G.mode='aldrag'; G.al=al; G.al0=al.price; G.yp0=SC.p(p.y); return; } }
   if(selInd){ selInd=null; legSig=''; updSel(); }
 
   const sd=selDraw(); if(sd&&!sd.locked){ const hi=handleAt(sd,p); if(hi>=0){ enterPt(sd,hi,p); return; } }
@@ -3030,6 +3053,7 @@ cv.addEventListener('pointermove',e=>{
       if(isP&&G.idx>0){ if(G.moved){ d.pts[G.idx]={t:d.pts[G.idx].t,p:fromPx({x:0,y:p.y+(G.dyOff||0)}).p}; ptrC={...d.pts[G.idx]}; edgeCheck(); requestDraw(); } G.lx=p.x; G.ly=p.y; break; }
       if(d&&G.moved){ d.pts[G.idx]=fromPx({x:snapX(p.x+(G.offX||0)),y:p.y+(G.offY||0)}); ptrC={...d.pts[G.idx]}; edgeCheck(); requestDraw(); } G.lx=p.x; G.ly=p.y; break; }
     case 'move': if(G.moved){ applyMove(p); edgeCheck(); requestDraw(); } break;
+    case 'aldrag': if(G.moved){ G.al.price=G.al0+(SC.p(clamp(p.y,2,LY.main.y1-2))-G.yp0); requestDraw(); } break;
   }
 });
 function startMove(d,p){ G.mode='move'; G.d=d; G.mi0=idxOf(p.x,LY); G.mp0=SC.p(p.y); G.oPts=d.pts.map(o=>({i:t2i(o.t),p:o.p})); G.oEnd=d.endT!=null?t2i(d.endT):null; }
@@ -3268,7 +3292,8 @@ function openIndEditor(id){
       if(x.dataset.hd){ hd=!hd; draw(); return; }
       if(x.id==='iClone'){ saveEdit(); cloneInd(id); closeSheet(); return; }
       if(x.id==='iOk'){ saveEdit(); closeSheet(); return; }
-      if(x.id==='iDel'){ if(S.chart.ic&&S.chart.ic[id]&&S.chart.ic[id].locked){ toast('Unlock to delete'); return; }
+      if(x.id==='iDel'&&S.chart.ic&&S.chart.ic[id]&&S.chart.ic[id].locked){ askYN('Do you want to delete this?',()=>{ S.chart.ic[id].locked=false; x.click(); }); return; }
+      if(x.id==='iDel'){
         delete S.chart.inds[id]; if(S.chart.ip) delete S.chart.ip[id]; if(S.chart.ic) delete S.chart.ic[id];
         if(selInd===id) selInd=null; legSig=''; calcInd(); save(); requestDraw(); closeSheet(); }
     });
@@ -3337,7 +3362,7 @@ function openDrawingSettings(d){
       if(a==='rev'){ if(d.type==='long'||d.type==='short'){ const E=d.pts[0].p; d.type=d.type==='long'?'short':'long'; d.pts=d.pts.map((q,i)=>i?{...q,p:2*E-q.p}:q); } else if(d.pts.length>=2) d.pts=d.pts.slice().reverse(); commit(); draw(); return; }
       if(a==='size'){ closeSheet(); openPosSheet(); return; }
       if(a==='fib'){ closeSheet(); openFibSheet(d); return; }
-      if(a==='del'){ DR=DR.filter(y=>y.id!==d.id); if(sel===d.id) sel=null; commit(); closeSheet(); return; }
+      if(a==='del'){ const go=()=>{ DR=DR.filter(y=>y.id!==d.id); if(sel===d.id) sel=null; commit(); closeSheet(); }; if(d.locked){ closeSheet(); askYN('Do you want to delete this?',go); } else go(); return; }
     });
   });
 }
@@ -3600,6 +3625,7 @@ function endPtr(e){
   if(ptrs.size>0||!G){ pinch=null; return; }
   pinch=null; const p=posOf(e), g=G; G=null; const quick=!g.moved&&Date.now()-g.t0<350; if(g.scrubT) clearTimeout(g.scrubT); if(g.scrub){ scrubEnd(g.scrub); return; }
   if(g.mode==='alb'){ if(quick) openAlertMenu(); return; }
+  if(g.mode==='aldrag'){ if(g.moved){ g.al.last=null; g.al.on=true; save(); requestDraw(); toast('Alert moved to '+fmtP(sym0(),g.al.price)); } else if(quick) openAlertManage(g.al.id); return; }
   if(quick){ const now=Date.now(), dbl=lastTap&&now-lastTap.t<400&&Math.hypot(p.x-lastTap.x,p.y-lastTap.y)<34; lastTap=dbl?null:{t:now,x:p.x,y:p.y};
     if(dbl&&tool&&tool.id==='path'&&pending&&g.mode==='tptr'){ if(pending.pts.length>=2) finishDraw(); return; }
     if(dbl&&!tool){ if(p.x>LY.plotW&&p.y<LY.timeY&&e.pointerType!=='mouse'){ openStyleMenu(); return; } const hd=hitTest(p); if(hd){ if(lastPosTog&&lastPosTog.id===hd.id){ hd.stats=lastPosTog.prev; lastPosTog=null; save(); } sel=hd.id; updSel(); requestDraw(); openDrawEditor(hd); return; } const oid=overlayAt(p); if(oid){ openIndEditor(oid); return; } if(candleHit(p)){ openStyleMenu(); return; } ptrOn=!ptrOn; ptrOff=0; if(ptrOn) ptrC=fromPx({x:snapC(p.x),y:p.y}); else { ptrC=null; ptr=null; } requestDraw(); return; } }
@@ -3663,19 +3689,19 @@ function chartTick(price){
   indDirty=true; requestDraw();
 }
 async function loadChart(force){
-  const P=BOUND, R=repOf(P), sym=sym0(); let keepT=null, keepS=null, restore=null; P.repStash=P.repStash||{};
+  const P=BOUND, R=repOf(P), sym=sym0(); let keepT=null, keepS=null, keepE=null, keepC=null, restore=null; P.repStash=P.repStash||{};
   if(R.on&&R.full.length){
     if(R.sym&&R.sym!==sym){ /* another instrument: park this replay session, keep it for later */
       P.repStash[R.sym]={full:R.full,idx:R.idx,tf:R.tf,speed:R.speed,demoN:R.demoN,demoT:R.demoT,backup:R.backup};
       clearInterval(R.timer); R.timer=null; R.playing=false; R.on=false; R.full=[]; R.backup=null; R.demoN=0; R.demoT=0;
-    } else { keepT=R.full[R.idx].t; keepS=R.full[0].t; const B=R.backup; clearInterval(R.timer); R.timer=null; R.playing=false; R.on=false; R.full=[]; R.backup=B; }
+    } else { keepT=R.full[R.idx].t; keepS=R.full[0].t; keepE=R.nowT!=null?R.nowT:keepT+(TFSEC[R.tf]||TFSEC[tf0()]); keepC=R.nowT!=null?R.nowC:R.full[R.idx].c; const B=R.backup; clearInterval(R.timer); R.timer=null; R.playing=false; R.on=false; R.full=[]; R.backup=B; }
   }
   if(!R.on&&keepT==null&&P.repStash[sym]){ restore=P.repStash[sym]; delete P.repStash[sym]; }
   await loadChartCore(force);
-  if(keepT!=null) await startReplayAt(keepT,keepS);
+  if(keepT!=null) await startReplayAt(keepT,keepS,keepE,keepC);
   else if(restore&&restore.full.length){
     if(restore.tf===tf0()){ R.backup=restore.backup; R.sym=sym; R.tf=restore.tf; R.full=restore.full; R.idx=restore.idx; R.demoN=restore.demoN; R.demoT=restore.demoT; R.speed=restore.speed; R.on=true; R.playing=false; withPanel(P,()=>{ repApply(true); }); toast('Replay resumed'); }
-    else { R.backup=restore.backup; await startReplayAt(restore.full[restore.idx].t,restore.full[0].t); }
+    else { R.backup=restore.backup; await startReplayAt(restore.full[restore.idx].t,restore.full[0].t,restore.full[restore.idx].t+(TFSEC[restore.tf]||TFSEC[tf0()]),restore.full[restore.idx].c); }
   }
 }
 const IDBP=new Promise(res=>{ try{ const q=indexedDB.open('mi-charts',1); q.onupgradeneeded=()=>q.result.createObjectStore('c'); q.onsuccess=()=>res(q.result); q.onerror=()=>res(null); }catch(e){ res(null); } });
@@ -3747,7 +3773,7 @@ function repApply(first){
   else if(view.right-(n-1)<edge) view.right=n-1+edge;      /* new bars form in the empty space; the view only moves when a bar reaches the edge */
   requestDraw(); updReplayBar();
 }
-function repStep(d){ const R=repOf(BOUND); R.idx=clamp(R.idx+d,0,R.full.length-1); repApply(); }
+function repStep(d){ const R=repOf(BOUND); R.nowT=null; R.idx=clamp(R.idx+d,0,R.full.length-1); repApply(); }
 function repPlay(on){
   const P=BOUND, R=repOf(P); R.playing=on; clearInterval(R.timer); R.timer=null;
   if(on){ R.timer=setInterval(()=>{ withPanel(P,()=>{
@@ -3778,7 +3804,7 @@ function demoBefore(sym,tf,real,untilT){
   const o0=canonRange(sym,tf,first.t,first.t+sec)[0], base=o0?o0.o*k:first.o, d=Math.log(first.o/base), W=10*86400;
   return out.slice(-DEMO_MAX).map(x=>{ const f=k*Math.exp(d*Math.max(0,1-(first.t-x.t)/W)); return {t:x.t,o:x.o*f,h:x.h*f,l:x.l*f,c:x.c*f,v:x.v,d:1}; });
 }
-async function startReplayAt(ts,fillTs){
+async function startReplayAt(ts,fillTs,endT,closeP){
   const fa=fillTs!=null?Math.min(fillTs,ts):ts;
 
   const P=BOUND, R=repOf(P), sym=P.chart.sym, tf=P.chart.tf;
@@ -3803,7 +3829,12 @@ async function startReplayAt(ts,fillTs){
     else { toast('No history before that date'); return; }
   }
   let idx=0; for(let i=0;i<R.full.length;i++){ if(R.full[i].t<=ts) idx=i; else break; }
-  R.on=true; R.playing=false; R.idx=idx;
+  if(endT!=null){ const ns=TFSEC[tf]; let j=-1; for(let i=0;i<R.full.length;i++){ if(R.full[i].t+ns<=endT) j=i; else break; }
+    const nb=Math.floor((endT-1)/ns)*ns, k=R.full.findIndex(x=>x.t===nb);
+    if(k>=0&&R.full[k].t+ns>endT){ const c=R.full[k], fr=Math.max(.08,Math.min(1,(endT-c.t)/ns)), cl=closeP!=null?closeP:c.c, hi=Math.max(c.o,cl), lo=Math.min(c.o,cl);
+      R.full[k]=Object.assign({},c,{c:cl,h:hi+Math.max(0,c.h-Math.max(c.o,c.c))*fr,l:lo-Math.max(0,Math.min(c.o,c.c)-c.l)*fr}); idx=k; }
+    else idx=Math.max(0,j); }
+  R.on=true; R.playing=false; R.idx=idx; R.nowT=endT!=null?endT:null; R.nowC=closeP!=null?closeP:null;
   withPanel(P,()=>{ repApply(true); });
 }
 function openReplayDates(){
@@ -4177,7 +4208,7 @@ function toggleSavePop(){
   el.classList.add('on'); savePopOpen=true;
 }
 $('#savePop').addEventListener('click',e=>{ const b=e.target.closest('[data-sp]'); if(!b) return; hideSavePop(); if(b.dataset.sp==='save') snapChart(); else if(b.dataset.sp==='list') openSaved(); else shotChart(); });
-$('#imgBtn').onclick=e=>{ e.stopPropagation(); toggleSavePop(); };
+$('#imgBtn').onclick=e=>{ e.stopPropagation(); shotChart(); };
 document.addEventListener('pointerdown',e=>{ if(savePopOpen&&!e.target.closest('#savePop')&&!e.target.closest('#imgBtn')) hideSavePop(); });
 function toggleFS(){
   const on=!document.body.classList.contains('fs'); document.body.classList.toggle('fs',on);
@@ -4189,10 +4220,10 @@ let VW=null, VWR=null;
 $('#refreshBtn').onclick=()=>{ VW={snap:{...view},hp,len:hist.length}; VWR=null; resetView(); requestDraw(); updBtns(); };
 $('#moreBtn').onclick=()=>{
   const tile=([id,l,ic],cls)=>'<button class="hub-t '+(cls||'')+'" data-act="'+id+'">'+ic+'<span>'+l+'</span></button>';
-  const T1=[['indBtn','Indicators',IC.ind],['alerts','Alerts',IC.bell],['replay',repOf(BOUND).on?'Exit replay':'Bar replay',IC.replay],['notes','Notepad',IC.notes],['mgrBtn','Library',IC.list],['bgal','Background alerts',IC.bell]];
-  const T2=[['layout','Layout',IC.grid],['saved','Saved charts',IC.disk]];
-  sheet('Chart hub','<div class="hub"><div class="hub-h">Tools</div><div class="hub-g">'+T1.map(x=>tile(x,(x[0]==='mgrBtn'||x[0]==='bgal')?'wide':'')).join('')+'</div><div class="hub-h">Chart</div><div class="hub-g">'+T2.map(x=>tile(x,'')).join('')+'</div></div>', b=>{
-    b.addEventListener('click',e=>{ const g=e.target.closest('[data-act]'); if(!g) return; const id=g.dataset.act; closeSheet(); if(id==='bgal') openBgAlerts(); else if(id==='notes') openNotes(); else if(id==='saved') openSaved(); else if(id==='layout') openLayout(); else if(id==='hidechart'){ S.chart.hideC=!S.chart.hideC; save(); requestDraw(); toast(S.chart.hideC?'Chart hidden':'Chart shown'); } else if(id==='replay'){ const R=repOf(BOUND); if(R.on) exitReplay(); else openReplayDates(); } else if(id==='alerts') openAlerts(); else $('#'+id).click(); });
+  const T1=[['indBtn','Indicators',IC.ind],['alerts','Alerts',IC.bell],['replay',repOf(BOUND).on?'Exit replay':'Bar replay',IC.replay],['notes','Notepad',IC.notes],['mgrBtn','Library',IC.list]];
+  const T2=[['layout','Layout',IC.grid],['saved','Saved charts',IC.disk]], T3=[['snap','Save chart',IC.disk],['bgal','Background alerts',IC.bell]];
+  sheet('Chart hub','<div class="hub"><div class="hub-h">Tools</div><div class="hub-g">'+T1.map(x=>tile(x,x[0]==='mgrBtn'?'wide':'')).join('')+'</div><div class="hub-h">Chart</div><div class="hub-g">'+T2.map(x=>tile(x,'')).join('')+'</div><div class="hub-g" style="margin-top:10px">'+T3.map(x=>tile(x,'')).join('')+'</div></div>', b=>{
+    b.addEventListener('click',e=>{ const g=e.target.closest('[data-act]'); if(!g) return; const id=g.dataset.act; closeSheet(); if(id==='snap') snapChart(); else if(id==='bgal') openBgAlerts(); else if(id==='notes') openNotes(); else if(id==='saved') openSaved(); else if(id==='layout') openLayout(); else if(id==='hidechart'){ S.chart.hideC=!S.chart.hideC; save(); requestDraw(); toast(S.chart.hideC?'Chart hidden':'Chart shown'); } else if(id==='replay'){ const R=repOf(BOUND); if(R.on) exitReplay(); else openReplayDates(); } else if(id==='alerts') openAlerts(); else $('#'+id).click(); });
   });
 };
 document.addEventListener('fullscreenchange',()=>{ if(!document.fullscreenElement && document.body.classList.contains('fs')){ document.body.classList.remove('fs'); buildToolbar(); setTimeout(resize,150); } });
@@ -4339,6 +4370,7 @@ function jGoDate(ds){
 }
 function setJPane(i){ const p=$('#jPager'); if(!p) return; p.scrollTo({left:i*p.clientWidth,behavior:'smooth'}); setJSeg(i); }
 function setJSeg(i){ document.querySelectorAll('#tab-journal [data-jp]').forEach(b=>b.classList.toggle('on',+b.dataset.jp===i)); }
+function askYN(msg,onYes){ sheet('','<div style="padding:6px 4px 2px;text-align:center"><div style="font-size:17px;font-weight:700;margin:6px 0 18px">'+msg+'</div><div style="display:flex;gap:10px"><button class="pbtn" id="ynNo" style="flex:1;background:var(--surface);color:var(--text);border:1px solid var(--border)">No</button><button class="pbtn" id="ynYes" style="flex:1;background:var(--down);color:#fff">Yes, delete</button></div></div>',b=>{ b.querySelector('#ynNo').onclick=closeSheet; b.querySelector('#ynYes').onclick=()=>{ closeSheet(); onYes(); }; }); }
 function undoToast(msg,fn){ let e=$('#undoT'); if(!e){ e=document.createElement('div'); e.id='undoT'; document.body.appendChild(e); } e.innerHTML='<span>'+esc(msg)+'</span><button>Undo</button><i></i>'; e.className='on'; const i=e.querySelector('i'); i.style.animation='none'; void i.offsetWidth; i.style.animation='undoBar 5s linear forwards'; clearTimeout(undoToast.t); undoToast.t=setTimeout(()=>{ e.className=''; },5000); e.querySelector('button').onclick=()=>{ clearTimeout(undoToast.t); e.className=''; fn(); }; }
 function jDeleteTrade(id){ const a=jAcc(); if(!a) return; const k=a.trades.findIndex(x=>x.id===id); if(k<0) return; const tr=a.trades.splice(k,1)[0]; jSave(); renderJournal(); undoToast('Trade deleted',()=>{ a.trades.splice(Math.min(k,a.trades.length),0,tr); jSave(); renderJournal(); }); }
 function jCardHTML(t){
@@ -4443,7 +4475,7 @@ Object.assign(IC,{
   journal:'<svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17.5" rx="3"/><path d="M9 2.5v3.4M15 2.5v3.4M8.6 10.5h6.8M8.6 14.2h6.8M8.6 17.6h4"/></svg>',
   settings:'<svg viewBox="0 0 24 24"><path d="M3.5 7h9M18.5 7h2M3.5 17h2M11.5 17h9"/><circle cx="15.5" cy="7" r="2.9"/><circle cx="8.5" cy="17" r="2.9"/></svg>',
   pencil:'<svg viewBox="0 0 24 24"><path d="M14.4 5.2l4.4 4.4M5 19l.7-4.2L15.3 5.2a2.2 2.2 0 013.1 0l.4.4a2.2 2.2 0 010 3.1L9.2 18.3z"/><path d="M12.2 7.4l4.4 4.4" opacity=".55"/><path d="M13.5 20h6.5"/></svg>',
-  cam:'<svg viewBox="0 0 24 24"><path d="M4 8.5V6.5A2.5 2.5 0 016.5 4h2M15.5 4h2A2.5 2.5 0 0120 6.5v2M20 15.5v2a2.5 2.5 0 01-2.5 2.5h-2M8.5 20h-2A2.5 2.5 0 014 17.5v-2"/><circle cx="12" cy="12" r="3.4"/><path d="M12 9.6v-.01"/></svg>'
+  cam:'<svg viewBox="0 0 24 24"><path d="M4 8.5V6.5A2.5 2.5 0 016.5 4h2M15.5 4h2A2.5 2.5 0 0120 6.5v2M20 15.5v2a2.5 2.5 0 01-2.5 2.5h-2M8.5 20h-2A2.5 2.5 0 014 17.5v-2"/><path d="M7.6 15.4l3-3.6 2.2 2.4 1.6-1.8 2 3"/><circle cx="15.4" cy="9.2" r="1.1" fill="currentColor" stroke="none"/></svg>'
 });
 try{ buildToolbar(); }catch(_){}
 
@@ -4454,6 +4486,13 @@ async function miPing(){ try{ if(!window.miAuth||!miAuth.id()) return; const d=_
 async function adminCheck(){ try{ if(!window.miAuth||!miAuth.id()) return; const r=await miAuth.rest('/rest/v1/rpc/is_admin','POST',{}); const v=(r===true); if(v!==!!window.ISADMIN){ window.ISADMIN=v; try{ renderSettings(); }catch(_){} } }catch(e){} }
 function _afterAuth(){ setTimeout(()=>{ miPing(); adminCheck(); },1200); }
 window.addEventListener('mi-auth',_afterAuth); _afterAuth();
+function openLegalMenu(){
+  sheet(S.lang==='fr'?'Conditions d’utilisation et retours':'Terms of Use & Feedback',
+    '<button class="srow" data-lm="terms"><span class="sic">'+IC.list+'</span><span class="sl">'+(S.lang==='fr'?'Conditions d’utilisation':'Terms of Use')+'</span><span class="chev">'+IC.chev+'</span></button>'+
+    '<button class="srow" data-lm="privacy"><span class="sic">'+IC.list+'</span><span class="sl">'+(S.lang==='fr'?'Politique de confidentialité':'Privacy Policy')+'</span><span class="chev">'+IC.chev+'</span></button>'+
+    '<button class="srow" data-lm="fb"><span class="sic">'+IC.pencil+'</span><span class="sl">'+(S.lang==='fr'?'Envoyer un retour':'Feedback')+'</span><span class="chev">'+IC.chev+'</span></button>', b=>{
+    b.addEventListener('click',e=>{ const x=e.target.closest('[data-lm]'); if(!x) return; closeSheet(); if(x.dataset.lm==='fb') setTimeout(openSuggest,60); else miLegal(x.dataset.lm); }); });
+}
 function openSuggest(){
   sheet('Feedback','<div class="note" style="margin:0 0 8px">Ideas, bugs, praise or privacy questions are all welcome.</div><textarea id="sgT" maxlength="1800" placeholder="Write your message..." style="width:100%;min-height:150px;padding:12px;border-radius:12px;border:1px solid var(--border);background:var(--surface);color:var(--text);font:inherit"></textarea><button class="pbtn" id="sgGo" style="margin-top:12px">Send</button>', b=>{
     b.querySelector('#sgGo').onclick=async()=>{ const m=b.querySelector('#sgT').value.trim(); if(m.length<3){ toast('Write a message first'); return; } const btn=b.querySelector('#sgGo'); btn.disabled=true;
@@ -4766,7 +4805,7 @@ let A=Object.assign({},DEFA);
 try{ const o=JSON.parse(localStorage.getItem(K)||'null'); if(o) A=Object.assign({},DEFA,o,{keys:Object.assign({},DEFA.keys,o.keys||{}),models:Object.assign({},DEFA.models,o.models||{})}); if(/^gemini-2\.5-(flash|pro)$/i.test(A.models.gemini||'')) A.models.gemini=DEFA.models.gemini; }catch(e){}
 const saveA=()=>{ try{ localStorage.setItem(K,JSON.stringify(A)); }catch(e){} };
 const zh=()=>S.lang==='zh';
-const L=(en,cn)=>zh()?cn:en;
+const L=(en,cn)=>zh()?cn:S.lang==='fr'?(FRM[en]||en):en;
 const q=s=>document.querySelector(s);
 const SVG={
   kb:'<svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg>',
@@ -5076,11 +5115,11 @@ function openMenu(){
   '<div class="lb2" style="margin-top:12px">'+L('Mi-Guy colour','Mi-Guy 颜色')+'</div><div id="miCols" style="display:flex;gap:10px;flex-wrap:wrap;padding:4px 0 6px">'+MGCOLS.map(c=>'<button data-mc="'+c[0]+'" aria-label="'+c[0]+'" style="width:34px;height:34px;border-radius:50%;border:2px solid '+((A.color||'silver')===c[0]?'var(--accent)':'var(--border)')+';background:'+c[2]+';padding:0"></button>').join('')+'</div>'+
   '<div class="lb2">'+L('Default answer method','默认回答方式')+'</div>'+seg('method',[['ask',L('Ask me','每次询问')],['text',L('Text','文字')],['audio',L('Audio','语音')]],A.method)+
   '<div class="lb2" style="margin-top:12px">'+L('Voice language','语音语言')+'</div>'+seg('vlang',[['auto',L('Auto','自动')],['en','English'],['zh','中文']],A.vlang)+
-  '<div class="lb2" style="margin-top:12px">'+L('AI brain','AI 引擎')+'</div>'+seg('provider',[['gemini','Gemini (free)'],['claude','Claude']],A.provider)+
+  (window.ISADMIN?(  '<div class="lb2" style="margin-top:12px">'+L('AI brain','AI 引擎')+'</div>'+seg('provider',[['gemini','Gemini (free)'],['claude','Claude']],A.provider)+
   '<div class="lb2" style="margin-top:10px">'+L('API key (stays on this device)','API 密钥（仅保存在本设备）')+'</div><input class="mi-in" id="miKey" type="password" autocomplete="off" placeholder="'+(A.provider==='claude'?'sk-ant-…':'AIza…')+'" value="'+esc(A.keys[A.provider]||'')+'">'+
   '<div style="font-size:12px;color:var(--muted);margin:6px 0">'+(A.provider==='claude'?L('Get a key at console.anthropic.com','在 console.anthropic.com 获取密钥'):L('Free key: aistudio.google.com → Get API key','免费密钥：aistudio.google.com → Get API key'))+'</div>'+
   '<div class="lb2">'+L('Model','模型')+'</div><input class="mi-in" id="miModel" type="text" value="'+esc(A.models[A.provider])+'">'+
-  '<div style="display:flex;gap:10px;margin-top:10px"><button class="pbtn" id="miTest" style="flex:1">'+L('Save & test','保存并测试')+'</button></div><div id="miTestR" style="font-size:13px;margin-top:8px;min-height:18px"></div>'+
+  '<div style="display:flex;gap:10px;margin-top:10px"><button class="pbtn" id="miTest" style="flex:1">'+L('Save & test','保存并测试')+'</button></div><div id="miTestR" style="font-size:13px;margin-top:8px;min-height:18px"></div>'):'')+
   '<div class="lb2" style="margin-top:14px">'+L('Self-repair fixes','自我修复记录')+'</div><div id="miPl">'+patchRows()+'</div>'+
   '<div style="font-size:12px;color:var(--muted);margin-top:8px">'+L('If a fix ever breaks the app, it switches itself off automatically. You can also open the app with ?safe=1 at the end of the address to start without fixes.','如果某次修复导致应用无法启动，它会自动关闭。也可在网址末尾加 ?safe=1 以不加载修复启动。')+'</div>';
   proSheet(L('Mi-Guy AI','Mi-Guy AI'),html,b=>{
