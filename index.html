@@ -1067,13 +1067,53 @@ nav.nvt-glass{background:color-mix(in srgb,var(--surface) 55%,transparent)!impor
 .gi{background:var(--surface)!important}.gi.on{border-color:var(--text)!important;box-shadow:none!important}
 .tbtn svg,#toolFav svg,.sic svg,.gi svg,#selbar svg,.tbtn:active svg{filter:none!important}
 #toolFav .tf,#toolFav .tf.on{box-shadow:none!important}
-nav{background:var(--bg)!important;border-top:1px solid var(--border)!important}nav button.on{color:var(--text)!important;box-shadow:inset 0 2px 0 var(--accent)}
+nav{background:var(--bg)!important;border-top:1px solid var(--border)!important}nav button.on{color:var(--text)!important;box-shadow:none!important}
 .hub-t{background:var(--surface)!important;border:1px solid var(--border)!important;border-radius:7px!important;min-height:74px;gap:7px;font-size:13px}.hub-t:active{background:var(--border)!important}
 .seg button.on,.tg1.on{background:var(--text)!important;color:var(--bg)!important;border-color:var(--text)!important}
 .aqa{border-radius:6px!important;width:30px!important;height:30px!important;background:none!important;border:1px solid var(--border)!important;color:var(--muted)!important}.aqa.on{color:var(--up)!important;border-color:var(--up)!important}
 .pg.on{border-color:var(--text)!important;background:var(--surface)!important}.pg.on i{background:var(--text)!important}
 .tile,.row{background:var(--surface)}
 .sheet-h,.sh{letter-spacing:1.2px}
+
+/* ===== instruments tab: pro watchlist ===== */
+#rows{padding:0!important;gap:0!important;display:block!important}
+.mk-h{display:flex;align-items:center;gap:10px;padding:6px 14px;font-size:10.5px;letter-spacing:.9px;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--border);border-top:1px solid var(--border)}
+.mk-h span:first-child{flex:1}.mk-h span:nth-child(2){min-width:88px;text-align:right}.mk-h span:nth-child(3){min-width:66px;text-align:right}
+#rows .row{display:flex!important;align-items:center;gap:10px;padding:0 14px!important;min-height:52px;border:0!important;border-bottom:1px solid var(--border)!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;margin:0!important}
+#rows .row:active{background:color-mix(in srgb,var(--text) 6%,transparent)!important}
+#rows .row>svg,#rows .row>.ico,#rows .row>img,#rows .row .sico{width:22px!important;height:22px!important;flex:none}
+#rows .row .rl{flex:1;min-width:0}#rows .row .rl b{font-size:14px;font-weight:600;letter-spacing:.2px;display:flex;align-items:center;gap:6px}#rows .row .rl small{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+#rows .row .px{min-width:88px;text-align:right;font-size:14px;font-weight:500;font-variant-numeric:tabular-nums;background:none!important}
+#rows .row .pct{min-width:66px;text-align:right;font-size:13px;font-weight:600;font-variant-numeric:tabular-nums;background:none!important;padding:0!important;border-radius:0!important}
+#rows .row .pct.up{color:var(--up)}#rows .row .pct.dn{color:var(--down)}
+#rows .row.fu .px{color:var(--up)}#rows .row.fd .px{color:var(--down)}
+#addWrap .addTxt{width:100%;background:none;border:0;border-bottom:1px solid var(--border);color:var(--muted);text-align:left;padding:14px;font-size:13px;letter-spacing:.3px}
+#wlName{font-size:17px;font-weight:700;letter-spacing:.3px}
+.sp.cp{max-width:none!important;margin:0!important;width:100%!important;left:0;right:0;border-radius:10px 10px 0 0!important;border-left:0!important;border-right:0!important}
+
+.tbtn.on,#drawBtn.on{color:var(--text)!important;background:color-mix(in srgb,var(--text) 12%,transparent)!important}
+#toolFav .tf.on,#toolFav .tf:active{background:color-mix(in srgb,var(--text) 12%,transparent)!important;border-color:var(--border)!important;color:var(--text)!important}
+#toolFav svg,#toolFav .tf{color:var(--text)!important}
+
+/* ===== setup tab: pro settings ===== */
+#setGrid{display:block!important;padding:0 0 26px!important;overflow-y:auto}
+.st-sec{padding:20px 16px 7px;font-size:10.5px;letter-spacing:1.1px;text-transform:uppercase;color:var(--muted);font-weight:600}
+#setGrid .srow{width:100%;border:0!important;border-bottom:1px solid var(--border)!important;border-radius:0!important;background:transparent!important;min-height:52px;padding:0 16px;margin:0!important}
+#setGrid .srow:first-of-type{border-top:1px solid var(--border)!important}
+#setGrid .srow .sic{background:none!important;width:22px;height:22px;color:var(--muted)}
+#setGrid .srow .sv{color:var(--muted);font-size:13px;margin-left:auto;max-width:48%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.st-pf{display:flex;align-items:center;gap:14px;width:100%;padding:18px 16px;border:0;border-bottom:1px solid var(--border);background:transparent;color:var(--text);text-align:left}
+.st-av{width:48px;height:48px;border-radius:50%;background:var(--text);color:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:17px;flex:none}
+.st-pt{flex:1;min-width:0}.st-pt b{display:block;font-size:16px;font-weight:600}.st-pt small{display:block;color:var(--muted);font-size:12.5px;margin-top:2px;overflow:hidden;text-overflow:ellipsis}
+.srow.mf .sl small{display:block;color:var(--muted);font-size:11.5px;font-weight:400;margin-top:2px;white-space:normal}
+.sgOut{padding:22px 16px 0}.sgOut .so{width:100%;height:46px;border:1px solid var(--border);border-radius:7px;background:none;color:var(--down);display:flex;align-items:center;justify-content:center;gap:8px}
+.kp-d{position:relative;text-align:right;padding:18px 14px 12px;border:1px solid var(--border);border-radius:8px;margin:6px 0 10px;min-height:86px}.kp-d small{display:block;color:var(--muted);font-size:14px;min-height:20px}.kp-d b{display:block;font-size:34px;font-weight:500;word-break:break-all;font-variant-numeric:tabular-nums}.kp-bk{position:absolute;left:8px;top:8px;border:0;background:none;color:var(--muted);font-size:18px;padding:6px 10px}
+.kp{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.kp button{height:54px;border:1px solid var(--border);border-radius:8px;background:var(--surface);color:var(--text);font-size:20px;font-variant-numeric:tabular-nums}.kp button.op{background:var(--text);color:var(--bg)}.kp button.cl{color:var(--down)}.kp button:active{opacity:.7}
+.srow.mf .sic{background:none!important;color:var(--muted)}.srow.mf{border-radius:0!important;border:0!important;border-bottom:1px solid var(--border)!important;background:transparent!important}
+
+.otree .ot-g{display:flex;align-items:center;justify-content:space-between;padding:9px 6px;margin-top:6px;font-size:11px;letter-spacing:.9px;text-transform:uppercase;color:var(--muted);font-weight:600;border-bottom:1px solid var(--border)}.otree .ot-g span{display:flex;align-items:center;gap:6px}.otree .ot-g small{font-size:11px}
+.otree .li{min-height:42px;padding:0 6px 0 22px;border-bottom:1px solid var(--border);border-radius:0!important;background:none!important;gap:10px}.otree .li .r{margin-left:auto;display:flex;gap:2px}.otree .li .r .sbtn{border:0;background:none;padding:7px;color:var(--muted);min-width:0;border-radius:6px}.otree .li .r .sbtn:active{background:var(--border)}
+.hub-t{min-height:92px!important;font-size:13.5px!important;gap:10px!important}.hub-t svg{width:26px!important;height:26px!important}.hub .hub-g{gap:8px}
 </style></head>
 <body><div id="miSplash"><svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8d94a0"/><stop offset="1" stop-color="#b9bfc9"/></linearGradient><linearGradient id="sc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fafbfd"/><stop offset="1" stop-color="#d2d7df"/></linearGradient></defs><rect width="512" height="512" fill="url(#sg)"/><path d="M150 150V380" stroke="#2a2e36" stroke-width="16" fill="none"/><path d="M150 150V380" stroke="#f4f6f9" stroke-width="8" fill="none"/><rect x="122" y="190" width="56" height="150" rx="9" fill="#2a2e36"/><rect x="128" y="196" width="44" height="138" rx="6" fill="url(#sc)"/><path d="M256 110V340" stroke="#2a2e36" stroke-width="16" fill="none"/><path d="M256 110V340" stroke="#f4f6f9" stroke-width="8" fill="none"/><rect x="228" y="140" width="56" height="160" rx="9" fill="#2a2e36"/><rect x="234" y="146" width="44" height="148" rx="6" fill="url(#sc)"/><path d="M362 70V300" stroke="#2a2e36" stroke-width="16" fill="none"/><path d="M362 70V300" stroke="#f4f6f9" stroke-width="8" fill="none"/><rect x="334" y="100" width="56" height="160" rx="9" fill="#2a2e36"/><rect x="340" y="106" width="44" height="148" rx="6" fill="url(#sc)"/></svg><b>Mi-Charts</b><i></i></div>
 <script id="mi-legal">
@@ -1299,8 +1339,8 @@ window.miAuth={email:function(){ return (ld()||{}).email||''; }, id:function(){ 
   <nav>
     <button data-tab="markets" class="on"><span class="ic"></span><span data-i18n="markets">Instruments</span></button>
     <button data-tab="charts"><span class="ic"></span><span data-i18n="charts">Charts</span></button>
-    <button data-tab="journal"><span class="ic"></span><span>Journal</span></button>
-    <button data-tab="community"><span class="ic"></span><span>Community</span></button>
+    <button data-tab="community"><span class="ic"></span><span>Mi-Space</span></button>
+    <button data-tab="journal"><span class="ic"></span><span>Mi-Journal</span></button>
     <button data-tab="settings"><span class="ic"></span><span data-i18n="settings">SETUP</span></button>
   </nav>
 </div>
@@ -1415,6 +1455,8 @@ const IC = {
   latest:'<svg viewBox="0 0 24 24"><path d="M4 15a8 8 0 1116 0"/><path d="M12 15l4-4"/></svg>',
   plus:'<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',
   store:'<svg viewBox="0 0 24 24"><path d="M12 4v11"/><path d="M7.5 10.5L12 15l4.5-4.5"/><path d="M4 15v4h16v-4"/></svg>',
+  cloud:'<svg viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.7-8.95A6 6 0 0 1 17.8 8.3 4.7 4.7 0 0 1 17.5 18z"/><path d="M9 13.2l2.2 2.2L15.5 11"/></svg>',
+  cloudL:'<svg viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.7-8.95A6 6 0 0 1 17.8 8.3 4.7 4.7 0 0 1 17.5 18z"/><path d="M8.5 13h7M8.5 15.5h4"/></svg>',
   disk:'<svg viewBox="0 0 24 24"><path d="M12 4l8 4-8 4-8-4z"/><path d="M4 12l8 4 8-4"/><path d="M4 16l8 4 8-4"/></svg>',
   list:'<svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11"/><circle cx="4.5" cy="6" r="1" fill="currentColor"/><circle cx="4.5" cy="12" r="1" fill="currentColor"/><circle cx="4.5" cy="18" r="1" fill="currentColor"/></svg>',
   lock:'<svg viewBox="0 0 24 24"><rect x="6" y="11" width="12" height="9" rx="2"/><path d="M8.5 11V8a3.5 3.5 0 017 0v3"/></svg>',
@@ -1536,7 +1578,7 @@ const edgeFontCss=n=>(EDGE_FONTS.find(f=>f.n===n)||EDGE_FONTS[0]).css;
 const DEF = {
   edge:{on:true,items:EDGE_DEF.slice(),theme:Object.assign({},EDGE_THEME_DEF)},
   lists:[{id:'l1',name:'just do it',syms:['EURUSD','NAS100','BTCUSD']}], active:'l1',
-  theme:{bg:'#ffffff',accent:'#2962ff',up:'#089981',down:'#f23645'}, themeMode:'white', lang:'en', wake:false, speed:{move:.5,draw:.5}, dd:{color:'auto',w:2,dash:'solid'}, favs:['EURUSD','NAS100','BTCUSD'], favBar:true,
+  theme:{bg:'#ffffff',accent:'#2962ff',up:'#089981',down:'#f23645'}, themeMode:'white', lang:'en', wake:true, speed:{move:.5,draw:.5}, dd:{color:'auto',w:1,dash:'solid'}, favs:['EURUSD','NAS100','BTCUSD'], favBar:true,
   chart:{sym:'NAS100',tf:'1h',inds:{vol:true}}, draws:{}, user:null
 };
 const LS = 'micharts_v1';
@@ -1582,12 +1624,12 @@ function mix(a,b,k){ const A=hex2rgb(a),B=hex2rgb(b); return rgb2hex(A.map((v,i)
 function lum(h){ const [r,g,b]=hex2rgb(h).map(v=>{v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)}); return .2126*r+.7152*g+.0722*b; }
 let T = {};
 const isDarkT=()=>lum(T.bg)<=0.4;
-const rc=c=>{ const x=String(c||'auto').toLowerCase(); if(x==='auto'||x==='') return isDarkT()?'#7ff7ff':'#0e7490'; if(isDarkT()&&(x==='#000000'||x==='#000')) return '#ffffff'; if(!isDarkT()&&(x==='#ffffff'||x==='#fff')) return '#000000'; return c; };
+const rc=c=>{ const x=String(c||'auto').toLowerCase(); if(x==='auto'||x==='') return isDarkT()?'#ffffff':'#000000'; if(isDarkT()&&(x==='#000000'||x==='#000')) return '#ffffff'; if(!isDarkT()&&(x==='#ffffff'||x==='#fff')) return '#000000'; return c; };
 const gridCol=()=>hexA(S.grid.c||T.text,S.grid.a), GD=()=>S.grid.style==='dash'?[8,6]:S.grid.style==='dot'?[2,4]:[];
 function applyTheme(){
   document.documentElement.style.setProperty('--ui',FONTS[S.font||0].s);
   document.documentElement.style.setProperty('--fz',[0.9,1,1.12,1.25][S.fsz==null?1:S.fsz]);
-  const bg=S.theme.bg, ac=S.theme.accent, tx = S.theme.text || (lum(bg)>0.4 ? '#131722' : '#d1d4dc');
+  const bg=S.theme.bg, tx0=S.theme.text || (lum(bg)>0.4 ? '#131722' : '#d1d4dc'), ac=(S.theme.accent&&S.theme.accent.toLowerCase()!=='#2962ff')?S.theme.accent:(lum(bg)>0.4?'#000000':'#ffffff'), tx = S.theme.text || (lum(bg)>0.4 ? '#131722' : '#d1d4dc');
   T = {bg, text:tx, surface:mix(bg,tx,.07), border:mix(bg,tx,.17), muted:mix(bg,tx,.55), accent:ac, accentT: lum(ac)>0.45?'#111':'#fff',
        grid:'rgba('+hex2rgb(tx).join(',')+',.2)', up:S.theme.up||'#089981', down:S.theme.down||'#f23645'};
   const r=document.documentElement.style; r.setProperty('--eg', lum(T.bg)<=0.4?'url(#elec)':'url(#elecL)'); r.setProperty('--up',T.up); r.setProperty('--down',T.down);
@@ -2038,12 +2080,12 @@ function renderMarkets(){
   $('#wlName').textContent=L.name; $('#wlName').style.color=L.red?'#e5484d':'';
   const demo = neededSyms().some(s=>prov(s)==='demo');
   const errs = L.syms.map(s=>Q[s]&&Q[s].err).filter(Boolean);
-  $('#strip').innerHTML = errs.length?'<span style="color:var(--down)">'+esc(errs[0])+'</span>':''; $('#strip').style.display=errs.length?'':'none';
+  $('#strip').innerHTML=''; $('#strip').style.display='none';
   { let w=$('#addWrap'); if(!w){ w=document.createElement('div'); w.id='addWrap'; $('#rows').after(w); w.addEventListener('click',()=>openAdd()); } w.innerHTML=L.syms.length<maxOf(L)?'<button class="addTxt">+ Add instruments</button>':''; }
   if(!L.syms.length){ $('#rows').innerHTML='<div class="empty">'+t('empty')+'</div>'; return; }
-  const tiles=S.tileShape!=='list';
+  const tiles=false; S.tileShape='list';
   $('#rows').classList.toggle('tiles',tiles); $('#rows').classList.toggle('rn',renameMode);
-  $('#rows').innerHTML = L.syms.map(sym=>{
+  $('#rows').innerHTML = '<div class="mk-h"><span>Symbol</span><span>Last</span><span>Chg%</span></div>'+L.syms.map(sym=>{
     const q=Q[sym]||{}, st=isOpenAt(sym,new Date()), pc=q.pct, cls = pc>0?'up':pc<0?'dn':'';
     const fl = lastShown[sym]!=null && q.price!=null && q.price!==lastShown[sym] ? (q.price>lastShown[sym]?' fu':' fd') : '';
     if(q.price!=null) lastShown[sym]=q.price;
@@ -2058,6 +2100,7 @@ function renderMarkets(){
 }
 $('#rows').addEventListener('click',e=>{
   if(Date.now()-(mkSup||0)<450) return;
+  if(e.target.closest('.mk-h')) return;
   if(e.target.closest('[data-rd]')){ renameMode=false; renderMarkets(); return; }
   const rn=e.target.closest('[data-rn]'); if(rn){ const sym=rn.dataset.rn; askText('Rename '+dispName(sym),dispName(sym),'Name (empty = original)').then(v=>{ if(typeof v!=='string') return; if(!v||v===sym.replace('/','')) delete S.alias[sym]; else S.alias[sym]=v.slice(0,24); save(); renderMarkets(); }); return; }
   const row=e.target.closest('.row, .tile'); if(row && !renameMode){ openChart(row.dataset.sym); }
@@ -2094,13 +2137,14 @@ function openInstScreen(sym){
 }
 function openAdd(){
   const L=curList();
-  fsheet(t('addInst'),
+  fsheet('',
     '<input type="search" id="addQ" class="addq" placeholder="Search instruments" autocomplete="off" autocapitalize="characters"><div id="addList">'+addRows('')+'</div>'+
     '<input type="text" id="cust" placeholder="'+esc(t('custom'))+'" autocapitalize="characters"><button class="pbtn" id="custOk">'+t('add')+'</button>', b=>{
     const toggle=(s)=>{ const L=curList(); if(L.syms.includes(s)){ L.syms=L.syms.filter(x=>x!==s);} else { if(L.syms.length>=maxOf(L)){ toast(L.red?'Max 10 instruments in the Red list':t('maxList')); return false; } L.syms.push(s); } save(); renderMarkets(); return true; };
     const aq=b.querySelector('#addQ'); aq.addEventListener('input',()=>{ b.querySelector('#addList').innerHTML=addRows(aq.value); });
-    const ensure=()=>{ const need=[...b.querySelectorAll('#addList [data-q]')].map(x=>x.dataset.q).filter(k=>!(Q[k]&&Q[k].price>0)).slice(0,14); let i=0, fresh=false; const nxt=()=>{ if(i>=need.length||!document.body.contains(b)){ return; } const k=need[i++]; Promise.resolve().then(()=>fetchQuote(k)).catch(()=>{}).then(()=>{ const el=b.querySelector('[data-q="'+k+'"]'); if(el&&Q[k]&&Q[k].price>0){ const pc=Q[k].pct; el.innerHTML='<b>'+fmtP(k,Q[k].price)+'</b><small class="'+(pc>0?'up':pc<0?'dn':'')+'">'+((typeof pc==='number'&&isFinite(pc))?(pc>0?'+':'')+pc.toFixed(2)+'%':'')+'</small>'; } setTimeout(nxt,120); }); }; nxt(); nxt(); };
-    ensure(); let eT=null; aq.addEventListener('input',()=>{ clearTimeout(eT); eT=setTimeout(ensure,350); });
+    let io=null; const ensure=()=>{ if(io) io.disconnect(); if(!('IntersectionObserver' in window)){ return; } const run=k=>{ if(Q[k]&&Q[k].price>0) return; Promise.resolve().then(()=>fetchQuote(k)).catch(()=>{}).then(()=>{ const el=b.querySelector('[data-q="'+k+'"]'); if(el&&Q[k]&&Q[k].price>0){ const pc=Q[k].pct; el.innerHTML='<b>'+fmtP(k,Q[k].price)+'</b><small class="'+(pc>0?'up':pc<0?'dn':'')+'">'+((typeof pc==='number'&&isFinite(pc))?(pc>0?'+':'')+pc.toFixed(2)+'%':'')+'</small>'; } }); }; const qd=[]; let busy=0; const pump=()=>{ while(busy<3&&qd.length){ const k=qd.shift(); busy++; Promise.resolve().then(()=>run(k)).then(()=>{ busy--; setTimeout(pump,80); }); } };
+      io=new IntersectionObserver(es=>{ es.forEach(en=>{ if(en.isIntersecting){ io.unobserve(en.target); const k=en.target.dataset.q; if(k&&!(Q[k]&&Q[k].price>0)){ qd.push(k); } } }); pump(); },{rootMargin:'120px'}); b.querySelectorAll('#addList [data-q]').forEach(x=>io.observe(x)); };
+    ensure(); let eT=null; aq.addEventListener('input',()=>{ clearTimeout(eT); eT=setTimeout(ensure,250); });
     b.addEventListener('click',e=>{ const ad=e.target.closest('[data-add]'); if(ad){ const k=ad.dataset.add; if(toggle(k)){ const on=curList().syms.includes(k); ad.classList.toggle('on',on); ad.innerHTML=on?AQ_ON:AQ_PL; } return; } const li=e.target.closest('.li[data-s]'); if(li){ closeSheet(); openChart(li.dataset.s); } });
     b.querySelector('#custOk').onclick=()=>{ const v=b.querySelector('#cust').value.trim().toUpperCase(); if(!v) return; if(REMOVED.includes(v.replace('/',''))){ toast(v+' has been removed from this app'); return; } const L=curList(); if(L.syms.includes(v)) return; if(toggle(v)){ closeSheet(); } };
   });
@@ -2110,7 +2154,6 @@ function openDotsMenu(){
   const grid=S.tileShape!=='list';
   sheet('Watchlist',
     '<button class="srow msub" data-d="rn"><span class="sic">'+IC.pencil+'</span><span class="sl">'+(renameMode?'Done renaming':'Rename instruments')+'</span><span class="chev">'+IC.chev+'</span></button>'+
-    '<button class="srow msub" data-d="grid"><span class="sic">'+IC.list+'</span><span class="sl">'+(grid?'Display instruments as a list':'Display instruments in grid format')+'</span><span class="chev">'+IC.chev+'</span></button>'+
     '<button class="srow msub msub-del" data-d="clear" style="margin-top:12px"><span class="sic">'+IC.trash+'</span><span class="sl">Clear this watchlist</span></button>', b=>{
     b.addEventListener('click',e=>{ const x=e.target.closest('[data-d]'); if(!x) return; closeSheet();
       if(x.dataset.d==='clear') clearListUndo();
@@ -2257,23 +2300,44 @@ function openEdgeEdit(){
   });
 }
 function renderSettings(){
-  const u=S.user, FN=FONTS[S.font||0].n, L=(en,zh)=>S.lang==='zh'?zh:((S.lang==='fr'?FRM:(FRX[S.lang]||{}))[en]||en);
+  const L=(en,zh)=>S.lang==='zh'?zh:((S.lang==='fr'?FRM:(FRX[S.lang]||{}))[en]||en), FN=FONTS[S.font||0].n;
   const row=(act,ic,label,val,tail)=>'<button class="srow" data-act="'+act+'"><span class="sic">'+ic+'</span><span class="sl">'+label+'</span>'+(val!=null?'<span class="sv">'+val+'</span>':'')+(tail||'<span class="chev">'+IC.chev+'</span>')+'</button>';
-  const tog=on=>'<span class="tg'+(on?' on':'')+'"><i></i></span>';
-  const apChev='<span class="chev" style="transform:rotate('+(APOPEN?'90':'0')+'deg)">'+IC.chev+'</span>';
+  const tog=on=>'<span class="tg'+(on?' on':'')+'"><i></i></span>', sec=n=>'<div class="st-sec">'+n+'</div>';
+  const me=(S.cm&&S.cm.me)||null, em=(window.miAuth&&miAuth.email())||'', nm=me?me.n:(em.split('@')[0]||'Trader'), ini=esc(nm.split(/\s+|[._-]/).map(x=>x[0]||'').join('').slice(0,2).toUpperCase()||'MC');
+  const av=me&&me.a?'<span class="st-av" style="background:url('+me.a+') center/cover"></span>':'<span class="st-av">'+ini+'</span>';
+  const standalone=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone;
   $('#setGrid').innerHTML=
-    edgeBlock()+
-    row('appearance',IC.palette,L('App Management','应用管理'),null,apChev)+
-    (APOPEN?'<div class="apdd">'+(((window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone)?'':row('install',IC.bulb,L('Install app','安装应用'),null))+row('tabs',IC.grid,L('Tab customization','标签定制'),null)+row('welcome',IC.pencil,'Edit welcome text',null)+row('refresh',IC.replay,L('Refresh app (get latest update)','刷新应用（获取最新版本）'),null)+row('appear',IC.palette,L('Appearance','外观'),null,'<span class="chev" style="transform:rotate('+(APPEAR?'90':'0')+'deg)">'+IC.chev+'</span>')+(APPEAR?'<div class="apdd">'+row('themes',IC.palette,L('App theme','应用主题'),themeLabel())+row('font',IC.font,L('Font','字体'),FN)+row('bold',IC.font,L('Bold text','粗体文字'),null,tog(S.bold))+'</div>':'')+row('wake',IC.bulb,t('wake'),null,tog(S.wake))+'</div>':'')+
+    '<button class="st-pf" data-act="profile">'+av+'<span class="st-pt"><b>'+esc(nm)+'</b><small>'+esc(em)+'</small></span><span class="chev">'+IC.chev+'</span></button>'+
+    sec('Mi-Functions')+row('mifn',IC.grid,'Mi-Functions','Calc · Sim · Journal · Notepad · Edge')+
+    sec(L('Preferences','偏好'))+
     row('lang',IC.globe,t('lang'),LN[S.lang]||'English')+
+    row('themes',IC.palette,L('App theme','应用主题'),themeLabel())+
+    row('font',IC.font,L('Font','字体'),FN)+
+    row('bold',IC.font,L('Bold text','粗体文字'),null,tog(S.bold))+
+    row('tabs',IC.grid,L('Tab customization','标签定制'),null)+
+    row('bgal',IC.bell,L('Background alerts','后台提醒'),null)+
+    sec(L('Support','支持'))+
     row('help',IC.help,L('Help center','帮助中心'),null)+
-    row('suggest',IC.pencil,(S.lang==='fr'?'Retour':L('Feedback','反馈')),null)+
-    (window.ISADMIN?row('audience',IC.ind,L('Audience','受众'),null):'')+
-    '<div class="sgOut"><button class="so" data-act="signout"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h4"/><path d="M16 8l4 4-4 4M20 12H9"/></svg><span class="sl">'+L('Sign out','退出登录')+'</span><span class="sv">'+esc((window.miAuth&&miAuth.email())||'')+'</span></button></div>';
+    (standalone?'':row('install',IC.bulb,L('Install app','安装应用'),null))+
+    (window.ISADMIN?row('refresh',IC.replay,L('Refresh app (get latest update)','刷新应用（获取最新版本）'),null)+row('audience',IC.ind,L('Audience','受众'),null):'')+
+    '<div class="sgOut"><button class="so" data-act="signout"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h4"/><path d="M16 8l4 4-4 4M20 12H9"/></svg><span class="sl">'+L('Sign out','退出登录')+'</span></button></div>';
+}
+function openMiFunctions(){
+  const it=(a,ic,n,d,tail)=>'<button class="srow mf" data-mf="'+a+'"><span class="sic">'+ic+'</span><span class="sl">'+n+'<small>'+d+'</small></span>'+(tail||'<span class="chev">'+IC.chev+'</span>')+'</button>';
+  const edgeOn=!!(S.edge&&S.edge.on);
+  fsheet('Mi-Functions',
+    '<div class="st-sec">Trading tools</div>'+it('calc',IC.calc,'Mi-Calc','Calculator, position size, P/L, risk:reward, margin and compounding')+it('sim',IC.sim,'Mi-Sim','Paper trading with a full account, orders and history')+it('journal',IC.journal,'Mi-Journal','Log and review every trade')+it('notes',IC.notes,'Mi-Notepad','Notes linked to your charts')+
+    '<div class="st-sec">Intelligence</div>'+it('edgeTog',IC.bulb,'Mi-Edge','Market context cards on the chart','<span class="edgeSt'+(edgeOn?' on':'')+'">'+(edgeOn?'ON':'OFF')+'</span>')+it('edgeNew',IC.bulb,'Mi-Edge · New insight','Generate a fresh insight now')+it('edgeTheme',IC.palette,'Mi-Edge · Theme','Card colours and style')+
+    '<div class="st-sec">Community</div>'+it('space',IC.ind,'Mi-Space','Ideas, traders and communities')+
+    '<div class="st-sec">Personalisation</div>'+it('welcome',IC.pencil,'Mi-Welcome text','Edit the headline on the welcome screen')+(window.ISADMIN&&window.miGuyMenu?it('guy',IC.bulb,'Mi-Guy settings','Assistant brain, voice and behaviour (admin)'):''),
+    b=>{ b.addEventListener('click',e=>{ const x=e.target.closest('[data-mf]'); if(!x) return; const a=x.dataset.mf;
+      const fwd=n=>{ const t=document.createElement('button'); t.dataset.act=n; $('#setGrid').appendChild(t); t.click(); t.remove(); };
+      if(a==='edgeTog'||a==='edgeNew'||a==='edgeTheme'){ fwd(a); setTimeout(()=>{ if(a==='edgeTog'){ closeSheet(); openMiFunctions(); } },50); return; }
+      closeSheet(); setTimeout(()=>{ if(a==='calc') openCalc(); else if(a==='sim') openSim(); else if(a==='journal') showTab('journal'); else if(a==='notes') openNotes(); else if(a==='space') showTab('community'); else if(a==='welcome') editWelcome(); else if(a==='guy') window.miGuyMenu(); },120); }); });
 }
 const GUIDE=[
  {tab:'markets',sel:'#rows',name:'Watchlist',fn:'Shows the instruments you chose, with live price and % change.',how:'Tap an instrument to open its chart. Swipe it left to delete (3 second undo), swipe right for the Red list, press and hold then drag to reorder.'},
- {tab:'markets',sel:'#dotsBtn',name:'Watchlist menu',fn:'Rename instruments, switch between grid and list, or clear the watchlist.',how:'Tap the dots. Rename shows a pencil by each instrument and a tick to finish. Clear has a 3 second undo. Add instruments with the link under your list.'},
+ {tab:'markets',sel:'#dotsBtn',name:'Watchlist menu',fn:'Rename instruments or clear the watchlist.',how:'Tap the dots. Rename shows a pencil by each instrument and a tick to finish. Clear has a 3 second undo. Add instruments with the link under your list.'},
  {tab:'markets',sel:'#wlName',name:'Watchlist name',fn:'Shows your watchlist.',how:'Tap the name to rename the list. Double-tap it to switch between your watchlist and the Red list.'},
  {tab:'charts',sel:'#symBtn',name:'Instrument',fn:'Shows the instrument on this chart.',how:'Tap to switch to another instrument.'},
  {tab:'charts',sel:'#tfs',name:'Timeframe',fn:'Sets the candle size.',how:'Tap to pick a timeframe, or Custom for your own.'},
@@ -2330,7 +2394,8 @@ function autoLabelArea(name){
   S.helpSeen[name]=true; save();
   const steps=GUIDE.filter(x=>x.tab===name); if(steps.length) runGuide(steps,false);
 }
-function openHelp(){
+function openHelp(){ openSuggest(); }
+function openHelpOld(){
   sheet('Help center','<div class="note" style="margin:0 0 8px">Learn the app in a few minutes.</div>'+
     '<button class="srow" data-h="tut"><span class="sic">'+IC.help+'</span><span class="sl">Start tutorial now</span><span class="chev">'+IC.chev+'</span></button>'+
     '<button class="srow" data-h="auto"><span class="sic">'+IC.help+'</span><span class="sl">Auto-label the app</span><span class="chev">'+IC.chev+'</span></button>'+
@@ -2358,6 +2423,7 @@ function openFontSheet(){
   });
 }
 $('#setGrid').addEventListener('click',e=>{ const r=e.target.closest('[data-act]'); if(!r) return; const a=r.dataset.act;
+  if(a==='mifn'){ openMiFunctions(); return; } if(a==='profile'){ showTab('community'); setTimeout(()=>{ const m=(S.cm&&S.cm.me); if(m) cmProfile(m.h); else cmNeedMe(); },350); return; }
   if(a==='edge'){ if(window._edgeT){ clearTimeout(window._edgeT); window._edgeT=0; openEdgeView(); return; } window._edgeT=setTimeout(()=>{ window._edgeT=0; EDGE_OPEN=!EDGE_OPEN; renderSettings(); },250); return; }
   if(a==='edgeTog'){ S.edge.on=!S.edge.on; edgeI=0; save(); edgeTick(); renderSettings(); return; }
   if(a==='edgeNew'){ openEdgeEdit(); return; }
@@ -2681,7 +2747,7 @@ const toPx = p => ({x:xOf(t2i(p.t),LY), y:SC.y(p.p)});
 const fromPx = q => ({t:i2t(idxOf(q.x,LY)), p:SC.p(q.y)});
 
 function niceStep(rg,target){ const raw=rg/target, mag=Math.pow(10,Math.floor(Math.log10(raw))), f=raw/mag; return (f<1.5?1:f<3?2:f<7?5:10)*mag; }
-const TZS=[['local','Device time',null],['lon','London','Europe/London'],['ny','New York','America/New_York'],['cn','China','Asia/Shanghai']];
+const TZS=[['local','Device time',null],['lon','London','Europe/London'],['ny','New York','America/New_York'],['cn','China','Asia/Shanghai'],['syd','Sydney','Australia/Sydney']];
 const _tzF={}, _tzC=new Map();
 function tzOff(ts){ const z=(TZS.find(x=>x[0]===S.tz)||TZS[0])[2]; if(!z) return -new Date(ts*1000).getTimezoneOffset()*60;
   const k=z+Math.floor(ts/900); if(_tzC.has(k)) return _tzC.get(k);
@@ -2799,7 +2865,7 @@ function drawPanel(){
       ctx.strokeStyle=col; ctx.fillStyle=col;
       ctx.lineWidth=isBars?Math.max(1,Math.min(2.5,bs*.18)):1; ctx.beginPath();
       for(let i=i0;i<=i1;i++){ const c=candles[i]; if((c.c>=c.o)!==up) continue; const x=Math.round(xOf(i,L))+.5;
-        ctx.moveTo(x,SC.y(c.h)); ctx.lineTo(x,SC.y(c.l));
+        if(!S.chart.noWick||isBars){ ctx.moveTo(x,SC.y(c.h)); ctx.lineTo(x,SC.y(c.l)); }
         if(isBars){ const yo=SC.y(c.o), yc=SC.y(c.c); ctx.moveTo(x-tk,yo); ctx.lineTo(x,yo); ctx.moveTo(x,yc); ctx.lineTo(x+tk,yc); } }
       ctx.stroke();
       if(isBars) continue;
@@ -3040,8 +3106,8 @@ function renderDrawingRaw(d, isPend){
       if(!isPend&&!exportMode&&!d.locked&&sel===d.id){ const gx=Math.min(X2,L.plotW-12); ctx.setLineDash([]); const pill=(x,y,w,h,col)=>{ ctx.fillStyle=T.bg; rr(x,y,w,h,Math.min(w,h)/2); ctx.fill(); ctx.strokeStyle=col; ctx.lineWidth=1.5; ctx.stroke(); };
         pill(gx-11,yT-5,22,10,GREEN); pill(gx-11,yS-5,22,10,RED); pill(gx-5,yE-11,10,22,T.text); }
       break; }
-    case 'text': { if(d.wrap){ const fs=d.fs||13, mw=Math.round((d.ww||160)), lh=Math.round(fs*1.35), pd=Math.round(fs*.55); ctx.font=F(fs); const words=String(d.text||'Text').split(/\s+/), lines=[]; let cur=''; words.forEach(w=>{ const t2=cur?cur+' '+w:w; if(ctx.measureText(t2).width>mw-pd*2&&cur){ lines.push(cur); cur=w; } else cur=t2; }); if(cur) lines.push(cur); const bh2=lines.length*lh+pd*2-Math.round(fs*.3); ctx.fillStyle=hexA(c,.18); ctx.fillRect(q[0].x,q[0].y-lh/2-pd/2,mw,bh2); ctx.strokeStyle=c; ctx.lineWidth=1; ctx.strokeRect(q[0].x,q[0].y-lh/2-pd/2,mw,bh2); ctx.fillStyle=T.text; ctx.textAlign='left'; ctx.textBaseline='middle'; lines.forEach((ln,i)=>ctx.fillText(ln,q[0].x+pd,q[0].y+i*lh+1)); break; }
-      const fs=d.fs||13, bh=Math.round(fs*1.85); ctx.font=F(fs); const tx=d.text||'Text', tw=ctx.measureText(tx).width+Math.round(fs*1.1); ctx.fillStyle=hexA(c,.18); ctx.fillRect(q[0].x,q[0].y-bh/2,tw,bh); ctx.strokeStyle=c; ctx.lineWidth=1; ctx.strokeRect(q[0].x,q[0].y-bh/2,tw,bh); ctx.fillStyle=T.text; ctx.textAlign='left'; ctx.textBaseline='middle'; ctx.fillText(tx,q[0].x+Math.round(fs*0.55),q[0].y+1); break; }
+    case 'text': { if(d.wrap){ const fs=d.fs||13, mw=Math.round((d.ww||160)), lh=Math.round(fs*1.35), pd=Math.round(fs*.55); ctx.font=F(fs); const words=String(d.text||'Text').split(/\s+/), lines=[]; let cur=''; words.forEach(w=>{ const t2=cur?cur+' '+w:w; if(ctx.measureText(t2).width>mw-pd*2&&cur){ lines.push(cur); cur=w; } else cur=t2; }); if(cur) lines.push(cur); const bh2=lines.length*lh+pd*2-Math.round(fs*.3); ctx.fillStyle=c; ctx.textAlign='left'; ctx.textBaseline='middle'; lines.forEach((ln,i)=>ctx.fillText(ln,q[0].x+pd,q[0].y+i*lh+1)); break; }
+      const fs=d.fs||13, bh=Math.round(fs*1.85); ctx.font=F(fs); const tx=d.text||'Text', tw=ctx.measureText(tx).width+Math.round(fs*1.1); ctx.fillStyle=c; ctx.textAlign='left'; ctx.textBaseline='middle'; ctx.fillText(tx,q[0].x+Math.round(fs*0.55),q[0].y+1); break; }
     case 'brush': { ctx.lineJoin='round'; ctx.beginPath(); q.forEach((p,i)=>i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y)); ctx.stroke(); break; }
     case 'path': { const pp=(isPend&&d.hover)?q.concat([toPx(d.hover)]):q; ctx.lineJoin='round'; ctx.lineCap='round'; ctx.beginPath(); pp.forEach((p,i)=>i?ctx.lineTo(p.x,p.y):ctx.moveTo(p.x,p.y)); ctx.stroke(); break; }
   }
@@ -3103,7 +3169,7 @@ function histReset(){ clearTimeout(histT); hist=[hSnap()]; hp=0; histSym=sym0();
 /* one global timeline: drawings, indicators, timeframe AND instrument changes are all undoable */
 function histPush(){ if(histBusy) return; clearTimeout(histT); if(!hist.length){ histReset(); return; } const sn=hSnap(); if(sn===hist[hp]) return; hist=hist.slice(0,hp+1); hist.push(sn); if(hist.length>40) hist.shift(); hp=hist.length-1; histSym=sym0(); updBtns(); }
 function histSoon(){ clearTimeout(histT); histT=setTimeout(()=>{ try{ histPush(); }catch(_){} },350); }
-function styled(d){ if(!d||!d.type) return; S.toolDef=S.toolDef||{}; const o={}; ['color','w','dash','lfs','tpos','tvert','fs'].forEach(k=>{ if(d[k]!==undefined) o[k]=d[k]; }); S.toolDef[d.type]=Object.assign({},S.toolDef[d.type]||{},o); }
+function styled(d){ if(!d||!d.type) return; S.toolDef=S.toolDef||{}; const o={}; ['color','w','dash','lfs','tpos','tvert','fs','wrap','ww','fillC','fillA','ext','lcol','op'].forEach(k=>{ if(d[k]!==undefined) o[k]=d[k]; }); S.toolDef[d.type]=Object.assign({},S.toolDef[d.type]||{},o); }
 function applyToolDef(d){ const td=S.toolDef&&S.toolDef[d.type]; if(td) Object.assign(d,td);
   if(d.type==='fib'&&S.fibDef&&S.fibDef.levels&&S.fibDef.levels.length){ d.levels=S.fibDef.levels.slice(); d.lcols=d.levels.map((v,i)=>(S.fibDef.lcols&&S.fibDef.lcols[i])||FIBC[i%FIBC.length]); d.fibo=Object.assign({fill:true,labels:true,ext:false,fillC:null,fillA:.1},S.fibDef.fibo||{}); } return d; }
 function fibSync(){ const d=DR.find(x=>x.id===sel&&x.type==='fib'); if(d&&d.levels) S.fibDef={levels:d.levels.slice(),lcols:(d.lcols||[]).slice(),fibo:Object.assign({},d.fibo||{})}; }
@@ -3227,6 +3293,7 @@ cv.addEventListener('pointerdown',e=>{
   if(ptrs.size>2) return;
   G={x0:p.x,y0:p.y,moved:false,t0:Date.now(),right0:view.right,hist:[{t:performance.now(),x:p.x}]}; edgeCheck();
   if(p.x>LY.plotW&&p.y<LY.timeY){ G.mode='axis'; G.yz0=view.yz; return; }
+  if(p.y>=LY.timeY&&!tool){ G.mode='taxis'; G.bs0=view.bs; G.rt0=view.right; return; }
   G.lx=p.x; G.ly=p.y;
   if(ALB&&Math.hypot(p.x-ALB.x,p.y-ALB.y)<22){ G.mode='alb'; return; }
   if(tool){ G.mode='tptr'; ptrOn=true; if(!ptrC) ptrC=fromPx({x:snapC(LY.plotW/2),y:LY.main.y1/2}); ptr=toPx(ptrC); requestDraw(); return; }
@@ -3257,6 +3324,7 @@ cv.addEventListener('pointermove',e=>{
     case 'pan': if(G.scrub){ scrubUpdate(dy); break; } if(G.moved){ if(G.scrubT) clearTimeout(G.scrubT); view.right=G.right0-dx*spf('move')/view.bs; if(G.yo0===undefined) G.yo0=view.yo||0; view.yo=G.yo0+dy*spf('move')/Math.max(100,LY.main.y1-60); clampView(); G.hist.push({t:performance.now(),x:p.x}); if(G.hist.length>6) G.hist.shift(); requestDraw(); } break;
     case 'cross': if(G.scrub){ scrubUpdate(dy); } else { if(G.scrubT) clearTimeout(G.scrubT); cross=p; edgeCheck(); } requestDraw(); break;
     case 'peek': { const lvl=dy<10?0:1+Math.floor((dy-10)/46); peek.y=clamp(G.y0p+dy,cross.y+8,LY.main.y1-10); if(lvl!==peek.lvl){ peek.lvl=lvl; if(lvl>=1) loadPeek(); } requestDraw(); break; }
+    case 'taxis': { const dx=p.x-G.x0; view.bs=clamp(G.bs0*Math.exp(dx*0.0075*Math.max(.6,spf('move')*2)),0.6,400); view.right=G.rt0; if(typeof clampView==='function') clampView(); requestDraw(); break; }
     case 'axis': view.yz=clamp(G.yz0*Math.exp(dy*spf('move')/220),.01,500); requestDraw(); break;
     case 'tptr': case 'cptr': { if(G.scrub){ scrubUpdate(dy); break; } if(G.moved){ if(G.scrubT) clearTimeout(G.scrubT); const f=spf('draw')*1.3, c0=ptrC?toPx(ptrC):p; if(G.rx===undefined) G.rx=c0.x; G.rx=clamp(G.rx+(p.x-G.lx)*f,6,LY.plotW-6); movePtr(G.rx,c0.y+(p.y-G.ly)*f); } G.lx=p.x; G.ly=p.y; break; }
     case 'pt': { const d=selDraw(); const isP=d&&(d.type==='long'||d.type==='short');
@@ -3326,39 +3394,49 @@ function edgeLoop(){
 function tfLadder(){ const fv=S.favTF||[]; return allTF().filter(x=>TFSEC[x]&&(TFS.includes(x)||fv.includes(x)||x===S.chart.tf)).sort((a,b)=>TFSEC[a]-TFSEC[b]); }
 function startScrub(g){
   if(!g||G!==g) return; const base=tf0(), lad=tfLadder(); let i0=lad.indexOf(base); if(i0<0) i0=0;
-  G.scrub={base,lad,idx0:i0,cur:i0,want:null,dy:0};
+  const syms=instListNow(), si0=syms.indexOf(sym0());
+  G.scrub={base,lad,idx0:i0,cur:i0,want:null,dy:0,syms,si0,symBase:sym0(),symCur:sym0(),symWant:null};
   try{ navigator.vibrate&&navigator.vibrate(10); }catch(e){}
   requestDraw();
 }
 function scrubUpdate(dy){
   const sc=G.scrub; sc.dy=dy;
-  const want=clamp(sc.idx0+Math.round(-dy/46),0,sc.lad.length-1);
-  if(want!==sc.cur){ sc.cur=want; previewTF(sc.lad[want]); }
+  if(dy>0&&sc.si0>=0&&sc.syms.length>1){ if(sc.cur!==sc.idx0){ sc.cur=sc.idx0; previewTF(sc.base); }
+    const want=clamp(sc.si0+Math.round(dy/46),0,sc.syms.length-1), ns=sc.syms[want]; if(ns!==sc.symCur){ sc.symCur=ns; previewSym(ns); } }
+  else { if(sc.symCur!==sc.symBase){ sc.symCur=sc.symBase; previewSym(sc.symBase); }
+    const want=clamp(sc.idx0+Math.round(-dy/46),0,sc.lad.length-1); if(want!==sc.cur){ sc.cur=want; previewTF(sc.lad[want]); } }
   requestDraw();
+}
+async function previewSym(sy){
+  const sc=G&&G.scrub; if(!sc) return; sc.symWant=sy; const tf=sc.base;
+  const key=sy+'|'+tf; let cc=PK[key];
+  try{ if(!cc||Date.now()-cc.at>120000){ const r=await fetchCandles(sy,tf); cc=PK[key]={c:r.c,at:Date.now()}; } }catch(e){ return; }
+  if(!G||G.scrub!==sc||sc.symWant!==sy) return;
+  candles=cc.c; S.chart.sym=sy; S.chart.tf=tf; DR=S.draws[sy]||(S.draws[sy]=[]); try{ rollSym(); }catch(_){} requestDraw();
 }
 async function previewTF(tf){
   const sc=G&&G.scrub; if(!sc) return; sc.want=tf;
-  if(tf===sc.base) return;
-  const key=sym0()+'|'+tf; let cc=PK[key];
-  try{ if(!cc||Date.now()-cc.at>120000){ const r=await fetchCandles(sym0(),tf); cc=PK[key]={c:r.c,at:Date.now()}; } }
+  if(tf===sc.base&&sc.symCur===sc.symBase) return;
+  const key=sc.symCur+'|'+tf; let cc=PK[key];
+  try{ if(!cc||Date.now()-cc.at>120000){ const r=await fetchCandles(sc.symCur,tf); cc=PK[key]={c:r.c,at:Date.now()}; } }
   catch(e){ return; }
   if(!G||G.scrub!==sc||sc.want!==tf) return;
   candles=cc.c; S.chart.tf=tf; requestDraw();
 }
 function scrubEnd(sc){
-  const final=sc.want||sc.base;
-  S.chart.tf=final; save(); buildToolbar(); loadChart(); requestDraw();
+  const final=(sc.symCur!==sc.symBase)?sc.base:(sc.want||sc.base); S.chart.sym=sc.symCur; DR=S.draws[sc.symCur]||(S.draws[sc.symCur]=[]);
+  S.chart.tf=final; save(); try{ rollSym(); }catch(_){} buildToolbar(); loadChart(); requestDraw();
 }
 function drawLadder(sc,cx,cy,L){
-  const lad=sc.lad, step=22, w=50, x=clamp(cx+16,4,L.plotW-w-4);
+  const isS=(sc.dy||0)>0&&sc.si0>=0&&sc.syms.length>1, lad=isS?sc.syms.map(x=>dispName(x)):sc.lad, i0=isS?sc.si0:sc.idx0, cur=isS?sc.syms.indexOf(sc.symCur):sc.cur, step=22, w=isS?78:50, x=clamp(cx+16,4,L.plotW-w-4);
   ctx.save(); ctx.font=F(11); ctx.textAlign='center'; ctx.textBaseline='middle';
   lad.forEach((tf,i)=>{
-    const y=cy+(i-sc.idx0)*step+(sc.dy||0), on=i===sc.cur;
+    const y=cy+(i-i0)*step+(sc.dy||0), on=i===cur;
     if(y<8||y>L.main.y1-8) return;
-    ctx.globalAlpha=on?1:Math.max(.3,1-Math.abs(i-sc.cur)*.18);
-    rr(x,y-9,w,18,9); ctx.fillStyle=on?T.accent:hexA(T.bg,.9); ctx.fill();
-    ctx.strokeStyle=on?T.accent:hexA(T.text,.25); ctx.lineWidth=.8; ctx.stroke();
-    ctx.fillStyle=on?tagFg(T.accent):T.text; ctx.fillText(tf,x+w/2,y+.5);
+    ctx.globalAlpha=on?1:Math.max(.3,1-Math.abs(i-cur)*.18);
+    rr(x,y-9,w,18,4); ctx.fillStyle=on?T.text:hexA(T.bg,.92); ctx.fill();
+    ctx.strokeStyle=on?T.text:hexA(T.text,.25); ctx.lineWidth=.8; ctx.stroke();
+    ctx.fillStyle=on?T.bg:T.text; ctx.fillText(tf,x+w/2,y+.5);
   });
   ctx.restore();
 }
@@ -3392,7 +3470,7 @@ function themeLabel(){ return {dark:'Dark',white:'White',silver:'Silver',device:
 function setThemeMode(m){
   if(m==='dark'||m==='white'||m==='silver'||m==='device'){
     const base=m==='device'?((window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches)?'white':'dark'):m;
-    S.themeMode=m; S.theme=Object.assign({},THEMES[base]); delete S.theme.text; S.grid.c=undefined;
+    const _ku=S.theme.up,_kd=S.theme.down; S.themeMode=m; S.theme=Object.assign({},THEMES[base]); delete S.theme.text; S.grid.c=undefined; if(S.candleKeep){ S.theme.up=_ku; S.theme.down=_kd; }
   } else S.themeMode='custom';
   save(); applyTheme(); renderSettings();
 }
@@ -3408,7 +3486,7 @@ function openThemes(){
   });
 }
 function openCustomTheme(){
-  const colorRow=(k,n)=>{ const v=roleVal(k); return '<button class="srow" data-role="'+k+'"><span class="sic" style="background:'+(v||'transparent')+';border:1px solid var(--border)"></span><span class="sl">'+n+'</span><span class="sv">'+(v||'Auto')+'</span><span class="chev">'+IC.chev+'</span></button>'; };
+  const colorRow=(k,n)=>{ const v=roleVal(k); return '<button class="srow" data-role="'+k+'"><span class="sic" style="background:'+(v||'transparent')+';border:1px solid var(--border)"></span><span class="sl">'+n+'</span><span class="chev">'+IC.chev+'</span></button>'; };
   const all=COMBOS.concat(S.combos||[]);
   const combo=c=>'<button class="srow" data-combo="'+c.n+'"><span class="sic" style="background:'+c.c.bg+';border:1px solid '+c.c.grid+'"></span><span class="sl">'+c.n+'</span><span class="sv" style="color:'+c.c.up+'">▲</span><span class="sv" style="color:'+c.c.down+'">▼</span></button>';
   sheet('Custom theme', '<div class="shd">Colours</div>'+ROLES.map(([k,n])=>colorRow(k,n)).join('')+
@@ -3703,14 +3781,15 @@ function openStyleMenu(){
   const ctBtn=c=>'<button class="gi'+(c===cur?' on':'')+'" data-ct="'+c+'" style="padding:12px 4px">'+IC.ct[c]+'<span style="font-size:12px">'+t('ct_'+c)+'</span></button>';
   const isOn=x=>S.theme.up===x[1]&&S.theme.down===x[2];
   const thBtn=x=>'<button class="srow" data-cu="'+x[1]+'" data-cd="'+x[2]+'"><span class="sic" style="background:none;display:flex;gap:3px"><i style="width:7px;height:16px;border-radius:2px;background:'+x[1]+';display:block"></i><i style="width:7px;height:16px;border-radius:2px;background:'+x[2]+';display:block"></i></span><span class="sl">'+x[0]+'</span>'+(isOn(x)?'<span class="ck2">'+IC.check+'</span>':'')+'</button>';
-  const sw=(k,n)=>'<button class="srow" data-pick="'+k+'"><span class="sic" style="background:'+S.theme[k]+'"></span><span class="sl">'+n+'</span><span class="sv">'+S.theme[k]+'</span><span class="chev">'+IC.chev+'</span></button>';
-  proSheet('Chart settings', '<div class="lb2" style="margin-top:2px">Precision · '+esc(dispName(sym0()))+'</div><div class="seg">'+['auto',0,1,2,3].map(v=>'<button data-dc="'+v+'" class="'+(String(v)===String(curDec)?'on':'')+'">'+(v==='auto'?'Auto':v)+'</button>').join('')+'</div><div class="note" id="dcPrev">Preview &nbsp;'+fmtP(sym0(),lastPx)+'</div>'+
+  const sw=(k,n)=>'<button class="srow" data-pick="'+k+'"><span class="sic" style="background:'+S.theme[k]+'"></span><span class="sl">'+n+'</span><span class="chev">'+IC.chev+'</span></button>';
+  proSheet('Chart settings', '<div class="lb2" style="margin-top:2px">Precision · '+esc(dispName(sym0()))+'</div><div class="seg">'+['auto',0,1,2,3,4,5].concat(typeof curDec==='number'&&curDec>5?[curDec]:[]).map(v=>'<button data-dc="'+v+'" class="'+(String(v)===String(curDec)?'on':'')+'">'+(v==='auto'?'Auto':v)+'</button>').join('')+'<button data-dcx="1" aria-label="Custom precision" style="max-width:42px">+</button></div><div class="note" id="dcPrev">Preview &nbsp;'+fmtP(sym0(),lastPx)+'</div>'+
     '<div class="lb2">'+t('chartType')+'</div><div class="grid3" style="grid-template-columns:repeat(5,1fr)">'+CTYPES.map(ctBtn).join('')+'</div>'+
     
     '<div class="lb2">Manual</div>'+sw('up','Up candles')+sw('down','Down candles')+
-    tlHTML()+'<div class="lb2">Candle size</div><div class="crow"><span>Width</span><span id="cwv" class="sv">'+cw+'%</span></div><input type="range" class="rng" id="cwr" min="40" max="140" value="'+cw+'"><div class="lb2">Timeframe</div><button class="srow" id="tfKeep"><span class="sl">Keep timeframe per instrument<small style="display:block;color:var(--muted);font-size:11.5px;font-weight:400;margin-top:2px">Each instrument remembers its own timeframe</small></span><span class="tg'+(S.tfKeep?' on':'')+'"><i></i></span></button>', b=>{
+    tlHTML()+'<div class="lb2">Candle size</div><div class="crow"><span>Width</span><span id="cwv" class="sv">'+cw+'%</span></div><input type="range" class="rng" id="cwr" min="40" max="140" value="'+cw+'"><div class="crow"><span>Hide wicks</span><button class="tg'+(S.chart.noWick?' on':'')+'" id="nwTg"><i></i></button></div><div class="crow"><span>Grid opacity</span><span id="gov" class="sv">'+Math.round((S.grid.a==null?.2:S.grid.a)*100)+'%</span></div><input type="range" class="rng" id="gor" min="0" max="100" value="'+Math.round((S.grid.a==null?.2:S.grid.a)*100)+'"><div class="lb2">Timeframe</div><button class="srow" id="tfKeep"><span class="sl">Keep timeframe per instrument<small style="display:block;color:var(--muted);font-size:11.5px;font-weight:400;margin-top:2px">Each instrument remembers its own timeframe</small></span><span class="tg'+(S.tfKeep?' on':'')+'"><i></i></span></button>', b=>{
     b.querySelector('#tfKeep').onclick=e=>{ S.tfKeep=!S.tfKeep; if(S.tfKeep){ S.tfBy=S.tfBy||{}; S.tfBy[sym0()]=tf0(); } save(); e.currentTarget.querySelector('.tg').classList.toggle('on',!!S.tfKeep); toast(S.tfKeep?'Each instrument keeps its own timeframe':'Timeframe is shared by all instruments'); };
     b.addEventListener('click',e=>{ const x=e.target.closest('[data-tz]'); if(!x) return; S.tz=x.dataset.tz; _tzC.clear(); save(); legSig=''; requestDraw(); const sc=b.scrollTop, h=b.querySelector('#tlSec'); if(h){ h.outerHTML=tlHTML(); } b.scrollTop=sc; });
+    b.addEventListener('click',e=>{ if(e.target.closest('[data-dcx]')){ askText('Decimal places (0 to 10)','','e.g. 6').then(v=>{ if(v===null||v==='') return; const n=Math.max(0,Math.min(10,Math.round(+v))); if(isNaN(n)){ toast('Enter a number'); return; } S.decOv=S.decOv||{}; S.decOv[sym0()]=n; save(); legSig=''; requestDraw(); try{ renderMarkets(); }catch(_){} closeSheet(); setTimeout(openStyleMenu,60); }); } });
     b.addEventListener('click',e=>{ const dc=e.target.closest('[data-dc]'); if(!dc) return; const v=dc.dataset.dc, sy=sym0(); S.decOv=S.decOv||{}; if(v==='auto') delete S.decOv[sy]; else S.decOv[sy]=+v; save();
       b.querySelectorAll('[data-dc]').forEach(x=>x.classList.toggle('on',x===dc)); b.querySelector('#dcPrev').innerHTML='Preview &nbsp;'+fmtP(sy,lastPx); legSig=''; requestDraw(); if(curTab==='markets') renderMarkets(); });
     b.addEventListener('click',e=>{
@@ -3718,9 +3797,11 @@ function openStyleMenu(){
       if(g){ S.chart.type=g.dataset.ct; save(); b.querySelectorAll('[data-ct]').forEach(x=>x.classList.toggle('on',x===g)); requestDraw(); return; }
       if(pk){ openCandlePick(pk.dataset.pick); return; }
       if(sv){ const n=(S.candleThemes||[]).length+1; S.candleThemes=(S.candleThemes||[]).concat([['My '+n,S.theme.up,S.theme.down]]); save(); closeSheet(); openStyleMenu(); return; }
-      if(th){ S.theme.up=th.dataset.cu; S.theme.down=th.dataset.cd; save(); applyTheme(); renderSettings();
+      if(th){ S.theme.up=th.dataset.cu; S.theme.down=th.dataset.cd; S.candleKeep=true; save(); applyTheme(); renderSettings();
         b.querySelectorAll('[data-cu]').forEach(x=>{ const old=x.querySelector('.ck2'); if(old) old.remove(); if(x===th) x.insertAdjacentHTML('beforeend','<span class="ck2">'+IC.check+'</span>'); }); }
     });
+    b.querySelector('#nwTg').onclick=e=>{ S.chart.noWick=!S.chart.noWick; e.currentTarget.classList.toggle('on',!!S.chart.noWick); save(); requestDraw(); };
+    b.querySelector('#gor').addEventListener('input',e=>{ S.grid.a=e.target.value/100; b.querySelector('#gov').textContent=e.target.value+'%'; save(); requestDraw(); });
     b.querySelector('#cwr').addEventListener('input',e=>{ S.chart.cw=e.target.value/100; b.querySelector('#cwv').textContent=e.target.value+'%'; save(); requestDraw(); });
   });
 }
@@ -4014,7 +4095,7 @@ function cmCard(p){ const c=cmS(), u=cmU(p.u), me=p.live?p.mine:(c.me&&c.me.h===
 function cmComm(x){ const c=cmS(), j=cmJoined(x), n=x.m+(j&&!x.live&&x.mine!==1&&CM_COMMS.some(y=>y.id===x.id)?1:0);
   return '<div class="cm-c" data-co="'+x.id+'"><span class="cm-ce"'+(x.a?' style="background:url('+x.a+') center/cover;font-size:0"':'')+'>'+x.e+'</span><div class="cm-cb"><b>'+esc(x.n)+'</b><small>'+cmK(n)+' members'+(x.by?' · by @'+esc(x.by):'')+'</small><p>'+esc(x.d)+'</p></div><button class="cm-fb'+(j?' on':'')+'" data-join="'+x.id+'">'+(j?'Joined':'Join')+'</button></div>'; }
 function renderCommunity(){ const el=document.getElementById('tab-community'); if(!el) return; const c=cmS(), me=c.me; const keep=el.querySelector('.cm-sc'), st=keep?keep.scrollTop:0;
-  let h='<div class="cm-w"><div class="cm-top"><div><h1>Community</h1><small>Ideas, traders and communities</small></div><button class="cm-me" data-prof="1" aria-label="Profile">'+(me?cmAv(me,38):'<span class="cm-av" style="width:38px;height:38px;background:var(--border);color:var(--muted)">'+IC.community+'</span>')+'</button></div>'+
+  let h='<div class="cm-w"><div class="cm-top"><div><h1>Mi-Space</h1><small>Ideas, traders and communities</small></div><button class="cm-me" data-prof="1" aria-label="Profile">'+(me?cmAv(me,38):'<span class="cm-av" style="width:38px;height:38px;background:var(--border);color:var(--muted)">'+IC.community+'</span>')+'</button></div>'+
    '<div class="cm-sub"><button data-sub="feed" class="'+(c.sub==='feed'?'on':'')+'">Feed</button><button data-sub="comms" class="'+(c.sub==='comms'?'on':'')+'">Communities</button></div><div class="cm-sc">';
   if(c.sub==='feed'){ const L=cmAllPosts().filter(p=>c.flt==='all'||c.fol.includes(p.u)||(me&&me.h===p.u));
     h+='<div class="cm-flt"><button data-flt="all" class="'+(c.flt==='all'?'on':'')+'">For you</button><button data-flt="fol" class="'+(c.flt==='fol'?'on':'')+'">Following</button></div>'+(L.length?L.map(cmCard).join(''):'<div class="cm-empty">Nobody here yet.<br><small>Follow traders from the feed and their ideas show up here.</small></div>')+'<div class="cm-fine">Posts are for education, not financial advice. Starter profiles are generated examples.</div>'; }
@@ -4095,25 +4176,28 @@ function cmUserCard(h){ const u=cmU(h), c=cmS(), n=cmAllPosts().filter(p=>p.u===
 
 /* ================= TRADING CALCULATOR ================= */
 Object.assign(IC,{calc:'<svg viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17" rx="2.6"/><path d="M8.5 8h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16h.01M12 16h.01M15.5 16h.01"/></svg>'});
-function openCalc(tab){ tab=tab||'size'; const sym0v=sym0();
-  const TABS=[['size','Position size'],['pl','Profit / loss'],['rr','Risk : reward'],['mg','Margin'],['cp','Compounding']];
+function openCalc(tab){ tab=tab||'bas'; const sym0v=sym0();
+  const TABS=[['bas','Calculator'],['size','Position size'],['pl','Profit / loss'],['rr','Risk : reward'],['mg','Margin'],['cp','Compounding']];
   const fld=(id,lb,val,extra)=>'<div class="cl-f"><label for="'+id+'">'+lb+'</label><input id="'+id+'" type="number" step="any" inputmode="decimal" value="'+(val==null?'':val)+'" '+(extra||'')+'></div>';
   const symF=id=>'<div class="cl-f"><label for="'+id+'">Instrument</label><input id="'+id+'" type="text" value="'+esc(sym0v)+'" list="clSyms" autocapitalize="characters"></div>';
   const fm=v=>isFinite(v)?(Math.abs(v)>=1e9?v.toExponential(3):v.toLocaleString(undefined,{maximumFractionDigits:2,minimumFractionDigits:2})):'—';
   const res=rows=>'<div class="cl-r">'+rows.map(r=>'<div><span>'+r[0]+'</span><b'+(r[2]?' style="color:var(--'+r[2]+')"':'')+'>'+r[1]+'</b></div>').join('')+'</div>';
+  const KP=['C','(',')','÷','7','8','9','×','4','5','6','−','1','2','3','+','%','0','.','='];
   const body={
+   bas:()=>'<div class="kp-d"><small id="kpE"></small><b id="kpD">0</b></div><div class="kp">'+KP.map(k=>'<button data-k="'+k+'" class="'+(/[÷×−+=]/.test(k)?'op':k==='C'?'cl':'')+'">'+k+'</button>').join('')+'</div>',
    size:()=>symF('zS')+fld('zB','Account balance',sim().bal)+fld('zR','Risk per trade (%)',1)+fld('zE','Entry price','')+fld('zT','Stop loss price','')+'<div id="zO"></div>',
    pl:()=>symF('pS')+'<div class="seg" id="pD" style="margin:8px 0"><button data-v="buy" class="on">Buy</button><button data-v="sell">Sell</button></div>'+fld('pE','Entry price','')+fld('pX','Exit price','')+fld('pL','Size (lots)',sim().size)+fld('pB','Account balance (optional)',sim().bal)+'<div id="pO"></div>',
    rr:()=>'<div class="seg" id="rD" style="margin:8px 0"><button data-v="buy" class="on">Long</button><button data-v="sell">Short</button></div>'+fld('rE','Entry price','')+fld('rS','Stop loss','')+fld('rT','Take profit','')+fld('rW','Your win rate (%)',45)+'<div id="rO"></div>',
    mg:()=>symF('mS')+fld('mP','Price','')+fld('mL','Size (lots)',sim().size)+fld('mV','Leverage (1:x)',sim().lev)+'<div id="mO"></div>',
    cp:()=>fld('cI','Initial balance',1000)+fld('cD','Deposit each period',0)+fld('cG','Growth per trading period (%)',5)+fld('cW','Withdrawal each period',0)+fld('cN','Number of periods',24)+'<div class="cl-f"><label>Period length</label><div class="seg" id="cU" style="margin:0"><button data-v="day">Day</button><button data-v="week">Week</button><button data-v="month" class="on">Month</button><button data-v="year">Year</button></div></div>'+fld('cA','Trading periods per cycle',1)+fld('cF','Off-trade periods per cycle',0)+'<div class="cl-n">Example: 3 trading + 1 off means three periods of growth, then one rest period with no growth. Deposits and withdrawals still apply during off periods.</div><div id="cO"></div>'};
-  const draw=()=>fsheet('Trading calculator','<div class="cl-tabs">'+TABS.map(t=>'<button data-t="'+t[0]+'" class="'+(t[0]===tab?'on':'')+'">'+t[1]+'</button>').join('')+'</div><datalist id="clSyms">'+Object.keys(INSTR).map(k=>'<option value="'+k+'">').join('')+'</datalist><div class="cl-b">'+body[tab]()+'</div>',b=>{
+  const draw=()=>fsheet('Mi-Calc','<div class="cl-tabs">'+TABS.map(t=>'<button data-t="'+t[0]+'" class="'+(t[0]===tab?'on':'')+'">'+t[1]+'</button>').join('')+'</div><datalist id="clSyms">'+Object.keys(INSTR).map(k=>'<option value="'+k+'">').join('')+'</datalist><div class="cl-b">'+body[tab]()+'</div>',b=>{
     b.querySelector('.cl-tabs').onclick=e=>{ const x=e.target.closest('[data-t]'); if(x){ tab=x.dataset.t; draw(); } };
     const num=id=>{ const e=b.querySelector('#'+id); return e&&e.value!==''?parseFloat(e.value):NaN; }, sy=id=>{ const v=(b.querySelector('#'+id).value||'').trim().toUpperCase().replace('/',''); return INSTR[v]?v:null; };
     const out=(id,h)=>{ b.querySelector('#'+id).innerHTML=h; };
     let side='buy'; const sg=b.querySelector('.seg[id$="D"]'); if(sg) sg.onclick=e=>{ const x=e.target.closest('[data-v]'); if(!x) return; side=x.dataset.v; sg.querySelectorAll('button').forEach(y=>y.classList.toggle('on',y===x)); calc(); };
     let unit='month'; const su=b.querySelector('#cU'); if(su) su.onclick=e=>{ const x=e.target.closest('[data-v]'); if(!x) return; unit=x.dataset.v; su.querySelectorAll('button').forEach(y=>y.classList.toggle('on',y===x)); calc(); };
     const calc=()=>{
+     if(tab==='bas') return;
      if(tab==='size'){ const s=sy('zS'), bal=num('zB'), r=num('zR'), e=num('zE'), st=num('zT'); if(!s||!(bal>0)||!(r>0)||isNaN(e)||isNaN(st)||e===st){ out('zO','<div class="cl-n">Enter an instrument, balance, risk %, entry and stop loss.</div>'); return; }
        const risk=bal*r/100, per=Math.abs(simPnl(s,'buy',1,e,st)); if(!(per>0)){ out('zO',''); return; } const lots=risk/per, dist=Math.abs(e-st), mg=simMargin(s,lots,e);
        out('zO',res([['Position size',lots.toFixed(lots<1?3:2)+' lots'],['Amount at risk',fm(risk)],['Stop distance',dist.toFixed(ins(s).dec!=null?ins(s).dec:4)],['Margin needed (1:'+sim().lev+')',fm(mg)]])); }
@@ -4128,7 +4212,15 @@ function openCalc(tab){ tab=tab||'size'; const sym0v=sym0();
        let bal=i, dep=i, wd=0, rows=[], act=0; for(let k=1;k<=Math.min(n,600);k++){ const trade=((k-1)%(on+off))<on; bal+=d; dep+=d; const st=bal; if(trade){ bal*=1+g/100; act++; } const take=Math.min(w,Math.max(0,bal)); bal-=take; wd+=take; if(rows.length<60||k===n) rows.push([k,trade,st,bal]); }
        const profit=bal+wd-dep, lbl=unit[0].toUpperCase()+unit.slice(1);
        out('cO',res([['Final balance',fm(bal)],['Total deposited',fm(dep)],['Total withdrawn',fm(wd)],['Net profit',(profit>=0?'+':'')+fm(profit),profit>=0?'up':'down'],['Trading / off periods',act+' / '+(n-act)]])+'<div class="cl-t"><div class="cl-th"><span>'+lbl+'</span><span>Start</span><span>End</span></div>'+rows.map(r=>'<div class="cl-tr'+(r[1]?'':' off')+'"><span>'+r[0]+(r[1]?'':' · off')+'</span><span>'+fm(r[2])+'</span><span>'+fm(r[3])+'</span></div>').join('')+'</div>'); } };
-    b.addEventListener('input',calc); calc(); }); draw(); }
+    b.addEventListener('input',calc); calc();
+    if(tab==='bas'){ let ex='', shown=false; const D=b.querySelector('#kpD'), E=b.querySelector('#kpE'); const ev=t=>{ let v=t.replace(/×/g,'*').replace(/÷/g,'/').replace(/−/g,'-').replace(/(\d+(?:\.\d+)?)%/g,'($1/100)'); if(!/^[0-9+\-*/().\s]+$/.test(v)) return NaN; try{ const r=Function('"use strict";return ('+v+')')(); return typeof r==='number'&&isFinite(r)?r:NaN; }catch(e){ return NaN; } }; const fmt=n=>{ const r=Math.round(n*1e10)/1e10; return String(r); };
+      const paint=()=>{ D.textContent=ex||'0'; const r=ex?ev(ex.replace(/[+\-×÷−*/.]$/,'')):NaN; E.textContent=(!shown&&!isNaN(r)&&/[+\-×÷−%]/.test(ex.slice(1)))?'= '+fmt(r):''; };
+      b.querySelector('.kp').onclick=e=>{ const k=e.target.closest('[data-k]'); if(!k) return; const c=k.dataset.k;
+        if(c==='C'){ ex=''; shown=false; } else if(c==='='){ const r=ev(ex); if(!isNaN(r)){ ex=fmt(r); shown=true; } else toast('Check the expression'); }
+        else { if(shown&&/[0-9.(]/.test(c)) ex=''; shown=false; if(/[+×÷−]/.test(c)&&/[+×÷−]$/.test(ex)) ex=ex.slice(0,-1); if(c==='%'&&!/[0-9)]$/.test(ex)) return; ex+=c; }
+        paint(); };
+      const bk=document.createElement('button'); bk.className='kp-bk'; bk.textContent='⌫'; bk.setAttribute('aria-label','Backspace'); b.querySelector('.kp-d').appendChild(bk); bk.onclick=()=>{ ex=ex.slice(0,-1); shown=false; paint(); }; paint(); }
+  }); draw(); }
 
 /* ================= NOTEPAD ================= */
 function openNotes(q){
@@ -4152,7 +4244,7 @@ function openNoteEditor(id){
 /* ================= TAB CUSTOMIZATION ================= */
 const TAB_THEMES=[['default','Default'],['dark','Midnight'],['silver','Silver'],['accent','Accent'],['glass','Glass']], TAB_FONTS=[['system','System','-apple-system,Segoe UI,Roboto,sans-serif'],['serif','Serif','Georgia,serif'],['mono','Mono','ui-monospace,Menlo,monospace'],['round','Rounded','"Trebuchet MS",Verdana,sans-serif'],['cond','Condensed','"Arial Narrow",Roboto Condensed,sans-serif']];
 function applyTabs(){ const T=S.tabs=S.tabs||{hide:{},theme:'default',font:'system'}; T.hide={}; T.theme='default'; T.font='system';
-  { const jb=document.querySelector('nav button[data-tab="journal"]'), X=T.extra||'none', XI={sim:['Mi-Sim',IC.sim],journal:['Journal',IC.journal],calc:['Calculator',IC.calc],notes:['Notepad',IC.notes]}; if(jb){ if(XI[X]){ jb.querySelector('.ic').innerHTML=XI[X][1]; const lb=jb.querySelector('span:not(.ic)'); if(lb) lb.textContent=XI[X][0]; } jb.dataset.ex=X; jb.onclick=()=>{ if(X==='sim') openSim(); else if(X==='calc') openCalc(); else if(X==='notes') openNotes(); else showTab('journal'); }; } }
+  { const jb=document.querySelector('nav button[data-tab="journal"]'), X=T.extra||'none', XI={sim:['Mi-Sim',IC.sim],journal:['Mi-Journal',IC.journal],calc:['Mi-Calc',IC.calc],notes:['Mi-Notepad',IC.notes]}; if(jb){ if(XI[X]){ jb.querySelector('.ic').innerHTML=XI[X][1]; const lb=jb.querySelector('span:not(.ic)'); if(lb) lb.textContent=XI[X][0]; } jb.dataset.ex=X; jb.onclick=()=>{ if(X==='sim') openSim(); else if(X==='calc') openCalc(); else if(X==='notes') openNotes(); else showTab('journal'); }; } }
   document.querySelectorAll('nav button').forEach(b=>{ b.style.display=(T.hide[b.dataset.tab]||(b.dataset.tab==='journal'&&(T.extra||'none')==='none'))?'none':''; });
   const nav=document.querySelector('nav'); if(!nav) return; nav.className=(nav.className||'').replace(/\bnvt-\w+/g,'').trim()+' nvt-'+(T.theme||'default');
   const f=TAB_FONTS.find(x=>x[0]===T.font)||TAB_FONTS[0]; nav.style.fontFamily=f[2];
@@ -4165,7 +4257,7 @@ function editWelcome(){ let W={}; try{ W=JSON.parse(localStorage.getItem('mi_wel
     b.querySelector('#wlPv').onclick=()=>{ sv(); closeSheet(); setTimeout(()=>window.miWelcome&&miWelcome(),250); }; }); }
 function openTabCustom(){
   const T=S.tabs=S.tabs||{hide:{},theme:'default',font:'system'}, names=[['markets','Instruments'],['charts','Charts'],['community','Community']];
-  sheet('Tab customization','<div class="sx-sec"><div class="lb2">Extra tab <small style="font-weight:400">(pick one)</small></div><div class="tg1s">'+[['none','None'],['sim','Mi-Sim'],['journal','Journal'],['calc','Calculator'],['notes','Notepad']].map(x=>'<button class="tg1'+((T.extra||'none')===x[0]?' on':'')+'" data-x="'+x[0]+'">'+x[1]+'</button>').join('')+'</div></div>',b=>{
+  sheet('Tab customization','<div class="sx-sec"><div class="lb2">Extra tab <small style="font-weight:400">(pick one)</small></div><div class="tg1s">'+[['none','None'],['sim','Mi-Sim'],['journal','Mi-Journal'],['calc','Mi-Calc'],['notes','Mi-Notepad']].map(x=>'<button class="tg1'+((T.extra||'none')===x[0]?' on':'')+'" data-x="'+x[0]+'">'+x[1]+'</button>').join('')+'</div></div>',b=>{
     b.addEventListener('click',e=>{ const h=e.target.closest('[data-h]'), th=e.target.closest('[data-t]'), fo=e.target.closest('[data-f]'), sw=e.target.closest('[data-x]');
       if(sw){ T.extra=sw.dataset.x; b.querySelectorAll('[data-x]').forEach(z=>z.classList.toggle('on',z===sw)); }
       else if(h){ const k=h.dataset.h; const vis=['markets','charts','community'].filter(x=>!T.hide[x]); if(!T.hide[k]&&vis.length<=1){ toast('Keep at least one tab'); return; } T.hide[k]=!T.hide[k]; h.classList.toggle('on',!T.hide[k]); }
@@ -4644,8 +4736,8 @@ function bindDrum(el,listFn,curFn,pickFn,labelFn){
     while(pos<=-ROW/2&&g++<4){ if(!stepOnce(1)){ pos=-ROW/2+1; v=0; break; } pos+=ROW; }
     while(pos>=ROW/2&&g++<4){ if(!stepOnce(-1)){ pos=ROW/2-1; v=0; break; } pos-=ROW; } };
   const frame=now=>{ raf=0; if(tracking) return; const dt=Math.min(32,Math.max(1,now-last)); last=now;
-    if(Math.abs(v)>0.015){ pos+=v*dt; v*=Math.exp(-dt/150); }
-    else { v=0; pos*=Math.exp(-dt/60); if(Math.abs(pos)<0.25){ pos=0; apply(); return; } }
+    if(Math.abs(v)>0.015){ pos+=v*dt; v*=Math.exp(-dt/260); }
+    else { v=0; pos*=Math.exp(-dt/90); if(Math.abs(pos)<0.25){ pos=0; apply(); return; } }
     settle(); apply(); raf=requestAnimationFrame(frame); };
   const kick=()=>{ if(raf) cancelAnimationFrame(raf); last=performance.now(); raf=requestAnimationFrame(frame); };
   el.addEventListener('touchstart',e=>{ const t=e.touches[0]; st={y:t.clientY,x:t.clientX,t:performance.now()}; tracking=true; travel=0; v=0; if(raf){ cancelAnimationFrame(raf); raf=0; } },{passive:true});
@@ -4659,12 +4751,7 @@ function bindDrum(el,listFn,curFn,pickFn,labelFn){
 }
 bindDrum($('#tfs'),tfLadder,tf0,stepTF,x=>x);
 bindDrum($('#symBtn'),instListNow,sym0,stepInst,x=>dispName(x));
-$('#symBtn').onclick=()=>{
-  const all=[]; S.lists.forEach(l=>l.syms.forEach(s=>{ if(!all.includes(s)) all.push(s); })); 
-  sheet(t('chooseInst'), all.map(s=>{ const q=Q[s]||{}, pc=q.pct; return '<button class="li" data-s="'+esc(s)+'"><span class="ck">'+(s===sym0()?'✓':'')+'</span><b>'+esc(dispName(s))+'</b><span class="r">'+fmtP(s,q.price)+' <span class="'+(pc>0?'up':pc<0?'dn':'')+'">'+(pc==null||isNaN(pc)?'':(pc>0?'+':'')+pc.toFixed(2)+'%')+'</span></span></button>'; }).join(''), b=>{
-    b.addEventListener('click',e=>{ const li=e.target.closest('.li'); if(li){ closeSheet(); S.chart.sym=li.dataset.s; save(); loadChart(); } });
-  });
-};
+$('#symBtn').onclick=()=>openAdd();
 
 /* ---------- switch instruments from the header: tap = list, swipe = previous / next ---------- */
 /* header symbol: options list (no instrument switching from here) */
@@ -4674,17 +4761,25 @@ function openSymMenu(){
   const last=candles.length?candles[candles.length-1].c:NaN;
   const row=(k,label,sub,red)=>'<button class="li" data-so="'+k+'" style="'+(red?'color:var(--down)':'')+'"><b style="flex:1">'+label+'</b><span class="r">'+(sub||'')+'</span></button>';
   sheet(esc(dispName(sym))+' · '+esc(I.n||''),
+    row('wl',S.lists.some(l=>l.syms.includes(sym))?'Remove from watchlist':'Add to watchlist','')+
+    row('shot','Take screenshot','')+row('copy','Copy symbol','')+row('rv','Reset chart view','')+row('rep','Bar replay','')+row('sim','Trade in Mi-Sim','')+
     row('hidec',S.chart.hideC?'Show chart':'Hide chart','')+
     row('hide',allH?'Show drawings & indicators':'Hide drawings & indicators',DR.length+act.length?String(DR.length+act.length)+' items':'')+
     row('alert','Add alert at current price',isNaN(last)?'':fmtP(sym,last))+
     row('info','Symbol details','')+
-    row('rm','Remove from watchlist','',true),
+    '',
     b=>{ b.addEventListener('click',e=>{ const x=e.target.closest('[data-so]'); if(!x) return; const k=x.dataset.so;
+      if(k==='wl'){ const L0=curList(), on=L0.syms.includes(sym); if(on) L0.syms=L0.syms.filter(y=>y!==sym); else if(L0.syms.length<maxOf(L0)) L0.syms.push(sym); else { toast('Watchlist is full'); return; } save(); try{ renderMarkets(); }catch(_){} closeSheet(); toast(on?'Removed from watchlist':'Added to watchlist'); return; }
+      if(k==='shot'){ closeSheet(); setTimeout(shotChart,80); return; }
+      if(k==='copy'){ try{ navigator.clipboard.writeText(sym); toast('Copied '+sym); }catch(_){ toast(sym); } closeSheet(); return; }
+      if(k==='rv'){ closeSheet(); $('#refreshBtn').click(); return; }
+      if(k==='rep'){ closeSheet(); setTimeout(()=>{ const m=document.querySelector('#moreBtn'); m&&m.click(); setTimeout(()=>{ const t=document.querySelector('[data-act=replay]'); t&&t.click(); },200); },80); return; }
+      if(k==='sim'){ closeSheet(); setTimeout(()=>openSim(),80); return; }
       if(k==='hidec'){ S.chart.hideC=!S.chart.hideC; save(); requestDraw(); closeSheet(); toast(S.chart.hideC?'Chart hidden':'Chart shown'); return; }
       if(k==='hide'){ const nv=!allH; DR.forEach(d=>{ d.hidden=nv; }); if(nv) sel=null; S.chart.ic=S.chart.ic||{}; act.forEach(id=>{ S.chart.ic[id]=Object.assign({},S.chart.ic[id]||{},{hide:nv}); }); legSig=''; commit(); requestDraw(); closeSheet(); toast(nv?'Hidden':'Shown'); return; }
       if(k==='alert'){ if(isNaN(last)){ toast('No price yet'); return; } closeSheet(); addAlertAt(last); return; }
       if(k==='info'){ closeSheet(); setTimeout(openSymInfo,60); return; }
-      if(k==='rm'){ let n=0; S.lists.forEach(l=>{ const m=l.syms.length; l.syms=l.syms.filter(y=>y!==sym); n+=m-l.syms.length; }); save(); try{ renderMarkets(); renderFav(); }catch(_){} closeSheet(); toast(n?'Removed '+dispName(sym)+' from watchlist':dispName(sym)+' is not in your watchlist'); }
+      if(false){ let n=0; S.lists.forEach(l=>{ const m=l.syms.length; l.syms=l.syms.filter(y=>y!==sym); n+=m-l.syms.length; }); save(); try{ renderMarkets(); renderFav(); }catch(_){} closeSheet(); toast(n?'Removed '+dispName(sym)+' from watchlist':dispName(sym)+' is not in your watchlist'); }
     }); });
 }
 function openSymInfo(){
@@ -4823,7 +4918,7 @@ let VW=null, VWR=null;
 $('#refreshBtn').onclick=()=>{ VW={snap:{...view},hp,len:hist.length}; VWR=null; resetView(); requestDraw(); updBtns(); };
 $('#moreBtn').onclick=()=>{
   const tile=([id,l,ic],cls)=>'<button class="hub-t '+(cls||'')+'" data-act="'+id+'">'+ic+'<span>'+l+'</span></button>';
-  const T=[['indBtn','Indicators',IC.ind],['layout','Layout',IC.grid],['alerts','Alerts',IC.bell],['replay',repOf(BOUND).on?'Exit replay':'Bar replay',IC.replay],['mgrBtn','Object library',IC.list,'wide'],['snap','Save chart',IC.disk],['saved','Saved charts',IC.disk],['calc','Calculator',IC.calc],['notes','Notepad',IC.notes],['sim','Mi-Sim',IC.sim],['jrn','Mi-Journal',IC.journal]];
+  const T=[['indBtn','Indicators',IC.ind],['layout','Layout',IC.grid],['alerts','Alerts',IC.bell],['replay',repOf(BOUND).on?'Exit replay':'Bar replay',IC.replay],['mgrBtn','Object library',IC.list,'wide'],['snap','Save chart',IC.cloud],['saved','Saved charts',IC.cloudL],['calc','Mi-Calc',IC.calc],['notes','Mi-Notepad',IC.notes],['sim','Mi-Sim',IC.sim],['jrn','Mi-Journal',IC.journal]];
   sheet('Chart hub','<div class="hub"><div class="hub-g">'+T.map(x=>tile(x,x[3]||'')).join('')+'</div></div>', b=>{
     b.addEventListener('click',e=>{ const g=e.target.closest('[data-act]'); if(!g) return; const id=g.dataset.act; closeSheet(); if(id==='snap') snapChart(); else if(id==='calc') openCalc(); else if(id==='sim') openSim(); else if(id==='jrn') showTab('journal'); else if(id==='notes') openNotes(); else if(id==='saved') openSaved(); else if(id==='layout') openLayout(); else if(id==='replay'){ const R=repOf(BOUND); if(R.on) exitReplay(); else openReplayDates(); } else if(id==='alerts') openAlerts(); else $('#'+id).click(); });
   });
@@ -4843,17 +4938,18 @@ function openFavs(){
     b.onclick=e=>{ const x=e.target.closest('.li'); if(!x) return; if(x.dataset.tg) S.favBar=!S.favBar; else if(x.dataset.f){ const s=x.dataset.f; S.favs=S.favs.includes(s)?S.favs.filter(y=>y!==s):S.favs.concat([s]); } save(); fill(); renderFav(); buildToolbar(); }; });
 }
 
+const OB={eye:'<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',eyeX:'<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3l18 18"/><path d="M10.6 6.1A9.8 9.8 0 0 1 12 6c6.4 0 10 6 10 6a17 17 0 0 1-3.3 3.9M6.6 7.6A17 17 0 0 0 2 12s3.6 7 10 7c1.5 0 2.9-.3 4.1-.9"/></svg>',lock:'<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="1.5"/><path d="M8 11V8a4 4 0 0 1 7.5-2"/></svg>',lockC:'<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="9" rx="1.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>',trash:'<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/></svg>',chev:'<svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>'};
 $('#mgrBtn').onclick=()=>{
   const names=d=>(TOOLS.find(x=>x.id===d.type)||{}).en||d.type;
-  sheet('Object library · '+dispName(sym0()), '', b=>{
+  sheet('Object tree · '+dispName(sym0()), '', b=>{ b.classList.add('otree');
     let cfm=-1, cfi=null, cfAll=false;
     const yn=(yes,no)=>'<span class="r"><span style="color:var(--muted);margin-right:6px">Delete?</span><button class="sbtn" '+yes+' style="color:var(--down)">Yes</button> <button class="sbtn" '+no+'>No</button></span>';
     const draw=()=>{ const st=b.scrollTop, act=Object.keys(S.chart.inds).filter(id=>S.chart.inds[id]);
-      const ind=act.length?act.map(id=>{ const c=ic(id); return '<div class="li" data-ie="'+id+'"><span style="width:12px;height:12px;border-radius:50%;background:'+(id==='vol'?T.up:c.c)+';display:inline-block;flex:none"></span><b>'+esc(indLabel(id))+'</b>'+(cfi===id?yn('data-iyes="'+id+'"','data-ino="'+id+'"'):'<span class="r"><button class="sbtn" data-ihd="'+id+'">'+(c.hide?'Show':'Hide')+'</button> <button class="sbtn" data-ilk="'+id+'">'+(c.locked?'Unlock':'Lock')+'</button> <button class="sbtn" data-idel="'+id+'" style="color:var(--down)">Delete</button></span>')+'</div>'; }).join(''):'<div class="note">No indicators on this chart</div>';
-      const drw=DR.length?DR.map((d,i)=>'<div class="li" data-i="'+i+'">'+(IC.tool[d.type]||'')+'<b>'+esc(names(d))+'</b>'+(cfm===i?yn('data-yes="'+i+'"','data-no="'+i+'"'):'<span class="r"><button class="sbtn" data-hd="'+i+'">'+(d.hidden?'Show':'Hide')+'</button> <button class="sbtn" data-lk="'+i+'">'+(d.locked?'Unlock':'Lock')+'</button> <button class="sbtn" data-del="'+i+'" style="color:var(--down)">Delete</button></span>')+'</div>').join(''):'<div class="empty">No drawings on this instrument</div>';
+      const ind=act.length?act.map(id=>{ const c=ic(id); return '<div class="li" data-ie="'+id+'"><span style="width:12px;height:12px;border-radius:50%;background:'+(id==='vol'?T.up:c.c)+';display:inline-block;flex:none"></span><b>'+esc(indLabel(id))+'</b>'+(cfi===id?yn('data-iyes="'+id+'"','data-ino="'+id+'"'):'<span class="r"><button class="sbtn" data-ihd="'+id+'">'+(c.hide?OB.eyeX:OB.eye)+'</button> <button class="sbtn" data-ilk="'+id+'">'+(c.locked?OB.lockC:OB.lock)+'</button> <button class="sbtn" data-idel="'+id+'" style="color:var(--down)">'+OB.trash+'</button></span>')+'</div>'; }).join(''):'<div class="note">No indicators on this chart</div>';
+      const drw=DR.length?DR.map((d,i)=>'<div class="li" data-i="'+i+'">'+(IC.tool[d.type]||'')+'<b>'+esc(names(d))+'</b>'+(cfm===i?yn('data-yes="'+i+'"','data-no="'+i+'"'):'<span class="r"><button class="sbtn" data-hd="'+i+'">'+(d.hidden?OB.eyeX:OB.eye)+'</button> <button class="sbtn" data-lk="'+i+'">'+(d.locked?OB.lockC:OB.lock)+'</button> <button class="sbtn" data-del="'+i+'" style="color:var(--down)">'+OB.trash+'</button></span>')+'</div>').join(''):'<div class="empty">No drawings on this instrument</div>';
       const allH=(DR.length||act.length)&&DR.every(d=>d.hidden)&&act.every(id=>ic(id).hide);
       const bar='<div style="display:flex;gap:8px;margin:2px 0 6px">'+(cfAll?'<span style="flex:1;align-self:center;font-size:13px;color:var(--muted)">Delete all unlocked items?</span><button class="sbtn" data-dyes style="color:var(--down)">Yes</button><button class="sbtn" data-dno>No</button>':'<button class="sbtn" data-hall style="flex:1;padding:10px 6px">'+(allH?'Show all':'Hide all')+'</button><button class="sbtn" data-dall style="flex:1;padding:10px 6px;color:var(--down)">Delete all</button>')+'</div>';
-      b.innerHTML=bar+'<div class="lb2" style="margin-top:2px">Indicators</div>'+ind+'<div class="lb2">Drawings</div>'+drw; b.scrollTop=st; };
+      b.innerHTML=bar+'<div class="ot-g"><span>'+OB.chev+'Indicators</span><small>'+act.length+'</small></div>'+ind+'<div class="ot-g"><span>'+OB.chev+'Drawings</span><small>'+DR.length+'</small></div>'+drw; b.scrollTop=st; };
     draw();
     const updInd=()=>{ legSig=''; calcInd(); save(); requestDraw(); draw(); };
     b.onclick=e=>{ const q=x=>e.target.closest(x);
@@ -4956,7 +5052,7 @@ regCustom(S.chart.tf); if(!TFSEC[S.chart.tf]) S.chart.tf='1h'; if(TFSEC[S.chart.
 document.addEventListener('focusin',e=>{ const t=e.target; if(t&&t.tagName==='INPUT'&&/^(text|number|tel|email|url|search)$/i.test(t.type||'text')&&t.value&&!t.closest('[data-keep]')) setTimeout(()=>{ try{ t.select(); }catch(_){} },0); },true);
 (S.customTF||[]).forEach(regCustom); applyTheme(); applyLang(); renderToolFav(); edgeTick(); if(S.themeMode==='device') setThemeMode('device'); try{ matchMedia('(prefers-color-scheme: light)').addEventListener('change',()=>{ if(S.themeMode==='device') setThemeMode('device'); }); }catch(e){} $('#moreBtn').innerHTML=IC.more; (S.customTF||[]).forEach(regCustom);
 setInterval(schedTick,1500); setInterval(()=>{ if(document.hidden) return; if(curTab==='charts'){ const q=Q[sym0()]; if(TFSEC[tf0()]<60&&q&&q.price!=null) chartTick(q.price); requestDraw(); } },1000); setInterval(()=>{ updDot(); if(curTab==='markets') renderMarkets(); },30000);
-scheduleMarkets(); fbInit(); if(S.wake){ setWake(true,true); document.addEventListener('pointerdown',function f(){ if(S.wake&&!wl&&!nsV) setWake(true,true); document.removeEventListener('pointerdown',f); }); }
+S.wake=true; scheduleMarkets(); fbInit(); if(S.wake){ setWake(true,true); document.addEventListener('pointerdown',function f(){ if(S.wake&&!wl&&!nsV) setWake(true,true); document.removeEventListener('pointerdown',f); }); }
 loadChart(); if(PANELS.length>1&&S.layout.n===2) withPanel(PANELS[1],()=>loadChart());
 setTimeout(()=>autoLabelArea(curTab),1800);
 /* ---------------- journal ---------------- */
@@ -5112,7 +5208,7 @@ function openLegalMenu(){
     b.addEventListener('click',e=>{ const x=e.target.closest('[data-lm]'); if(!x) return; closeSheet(); if(x.dataset.lm==='fb') setTimeout(openSuggest,60); else miLegal(x.dataset.lm); }); });
 }
 function openSuggest(){
-  sheet('Feedback','<div class="note" style="margin:0 0 8px">Ideas, bugs, praise or privacy questions are all welcome.</div><textarea id="sgT" maxlength="1800" placeholder="Write your message..." style="width:100%;min-height:150px;padding:12px;border-radius:12px;border:1px solid var(--border);background:var(--surface);color:var(--text);font:inherit"></textarea><button class="pbtn" id="sgGo" style="margin-top:12px">Send</button>', b=>{
+  sheet('Help center · Feedback','<div class="note" style="margin:0 0 8px">Ideas, bugs, praise or privacy questions are all welcome. Your message goes straight to the Mi-Charts team.</div><textarea id="sgT" maxlength="1800" placeholder="Write your message..." style="width:100%;min-height:150px;padding:12px;border-radius:12px;border:1px solid var(--border);background:var(--surface);color:var(--text);font:inherit"></textarea><button class="pbtn" id="sgGo" style="margin-top:12px">Send</button>', b=>{
     b.querySelector('#sgGo').onclick=async()=>{ const m=b.querySelector('#sgT').value.trim(); if(m.length<3){ toast('Write a message first'); return; } const btn=b.querySelector('#sgGo'); btn.disabled=true;
       try{ await miAuth.rest('/rest/v1/feedback','POST',{message:m,email:miAuth.email()},{Prefer:'return=minimal'}); closeSheet(); toast('Thank you! Feedback sent'); }catch(e){ btn.disabled=false; toast('Could not send. Check your connection and try again'); } };
   });
@@ -5761,7 +5857,7 @@ function openMenu(){
 /* settings row */
 const _rs=renderSettings;
 renderSettings=function(){ _rs.apply(this,arguments); const g=q('#setGrid'); if(!g) return; const row=g.querySelector('.topRow'); if(!row||row.querySelector('[data-act="miai"]')) return; row.insertAdjacentHTML('afterbegin','<button class="tcard" data-act="miai" aria-label="Mi-Guy AI"><span class="tic">'+AIICON+'</span><span class="tt">MI-GUY</span><span class="ts">AI &middot; <b class="'+(A.on?'':'off')+'">'+(A.on?'ON':'OFF')+'</b> &middot; SETTINGS</span></button>'); };
-q('#setGrid').addEventListener('click',e=>{ if(e.target.closest('[data-act="miai"]')) openMenu(); });
+window.miGuyMenu=openMenu;
 renderSettings();
 
 
