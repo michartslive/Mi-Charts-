@@ -1162,7 +1162,17 @@ nav{background:var(--bg)!important;border-top:1px solid var(--border)!important}
 .gt.b .px,.gt.t .px{font-size:22px}
 .gt.fu .px{color:var(--up)}.gt.fd .px{color:var(--down)}
 .aqp.fu b{animation:fu .7s}.aqp.fd b{animation:fd .7s}
-</style></head>
+</style><style id="mi-v17">
+html{background:var(--bg)!important}
+.top{padding:calc(4px + env(safe-area-inset-top)) 12px 6px!important;position:relative}
+#wlMenu{position:absolute!important;top:calc(2px + env(safe-area-inset-top));right:6px;z-index:2}
+.wltabs{padding-right:40px}
+.wlt.add{font-size:20px!important;font-weight:800!important}
+#addWrap{padding:10px 14px 16px!important}
+#addWrap .addTxt{font-size:15px!important;font-weight:700!important;padding:11px 14px!important}
+#rows .row:after,#rows .mk-g:after{left:0!important}
+</style>
+</head>
 <body><div id="miSplash"><svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="1024" height="1024" fill="#0a0b0d"/><polygon points="240,760 240,290 332,290 440,478 548,290 640,290 640,760 548,760 548,452 440,640 332,452 332,760" fill="#fff"/><rect x="736" y="250" width="16" height="580" fill="#a3a9b3"/><rect x="704" y="450" width="80" height="292" fill="#fff"/><rect x="220" y="742" width="584" height="40" fill="#fff"/></svg><b>Mi-Charts</b><i></i></div>
 <script id="mi-legal">
 (function(){
@@ -1630,7 +1640,7 @@ const EDGE_FONTS=[{n:'Orbitron',css:"'Orbitron',sans-serif"},{n:'Rajdhani',css:"
 const edgeFontCss=n=>(EDGE_FONTS.find(f=>f.n===n)||EDGE_FONTS[0]).css;
 const DEF = {
   edge:{on:true,items:EDGE_DEF.slice(),theme:Object.assign({},EDGE_THEME_DEF)},
-  lists:[{id:'l1',name:'Watchlist',syms:['EURUSD','NAS100','BTCUSD']}], active:'l1',
+  lists:[{id:'l1',name:'Mi-Instruments',syms:['EURUSD','NAS100','BTCUSD']}], active:'l1',
   theme:{bg:'#ffffff',accent:'#2962ff',up:'#089981',down:'#f23645'}, themeMode:'white', lang:'en', wake:true, speed:{move:.5,draw:.5}, dd:{color:'auto',w:1,dash:'solid'}, favs:['EURUSD','NAS100','BTCUSD'], favBar:true,
   chart:{sym:'NAS100',tf:'1h',inds:{vol:true}}, draws:{}, user:null
 };
@@ -2209,7 +2219,7 @@ function floatMenu(x,y,items){
 }
 function labelMenu(gg,x,y){
   const nm=gg.dataset.g, cs=gg.dataset.cs;
-  if(nm){ floatMenu(x,y,[{ic:IC.eyeoff,l:'Hide',fn:()=>{ (S.grpHide=S.grpHide||{})[nm]=true; save(); renderMarkets(); toast('Label hidden. Show it again from the menu at the top right.'); }}]); return; }
+  if(nm){ floatMenu(x,y,[{ic:IC.trash,l:'Rid',fn:()=>{ (S.grpHide=S.grpHide||{})[nm]=true; save(); renderMarkets(); }}]); return; }
   const L=curList(), s=(L.secs||[]).find(z=>z.id===cs); if(!s) return;
   floatMenu(x,y,[{ic:IC.pencil,l:'Rename',fn:()=>askText('Section name',s.name).then(v=>{ if(v){ s.name=v.slice(0,24); save(); renderMarkets(); } })},{ic:IC.trash,l:'Delete',fn:()=>{ L.secs=(L.secs||[]).filter(z=>z.id!==cs); save(); renderMarkets(); }}]);
 }
@@ -2282,7 +2292,7 @@ function openAdd(){
   fsheet('',
     '<input type="search" id="addQ" class="addq" placeholder="Search instruments" autocomplete="off" autocapitalize="characters"><div id="addList">'+addRows('')+'</div>'+
     '', b=>{
-    const toggle=(s)=>{ const L=curList(); if(L.syms.includes(s)){ L.syms=L.syms.filter(x=>x!==s);} else { if(L.syms.length>=maxOf(L)){ toast(L.red?'Max 10 instruments in the Focus side list':t('maxList')); return false; } L.syms.push(s); } save(); renderMarkets(); return true; };
+    const toggle=(s)=>{ const L=curList(); if(L.syms.includes(s)){ L.syms=L.syms.filter(x=>x!==s);} else { if(L.syms.length>=maxOf(L)){ toast(L.red?'Max 10 instruments':t('maxList')); return false; } L.syms.push(s); } save(); renderMarkets(); return true; };
     const aq=b.querySelector('#addQ'); aq.addEventListener('input',()=>{ b.querySelector('#addList').innerHTML=addRows(aq.value); });
     let io=null; const ensure=()=>{ if(io) io.disconnect(); if(!('IntersectionObserver' in window)){ return; } const run=k=>{ if(Q[k]&&Q[k].price>0) return; Promise.resolve().then(()=>fetchQuote(k)).catch(()=>{}).then(()=>{ const el=b.querySelector('[data-q="'+k+'"]'); if(el&&Q[k]&&Q[k].price>0){ const pc=Q[k].pct; el.innerHTML='<b>'+fmtP(k,Q[k].price)+'</b><small class="'+(pc>0?'up':pc<0?'dn':'')+'">'+((typeof pc==='number'&&isFinite(pc))?(pc>0?'+':'')+pc.toFixed(2)+'%':'')+'</small>'; } }); }; const qd=[]; let busy=0; const pump=()=>{ while(busy<3&&qd.length){ const k=qd.shift(); busy++; Promise.resolve().then(()=>run(k)).then(()=>{ busy--; setTimeout(pump,80); }); } };
       io=new IntersectionObserver(es=>{ es.forEach(en=>{ if(en.isIntersecting){ io.unobserve(en.target); const k=en.target.dataset.q; if(k&&!(Q[k]&&Q[k].price>0)){ qd.push(k); } } }); pump(); },{rootMargin:'120px'}); b.querySelectorAll('#addList [data-q]').forEach(x=>io.observe(x)); };
@@ -2303,7 +2313,7 @@ function openListMenu(){
     {ic:IC.pencil,l:'Edit space',fn:()=>{ editSpace=true; S.gridV=false; save(); renderMarkets(); }},
     {ic:IC.grid,l:S.gridV?'Display as list':'Display in grid',fn:()=>{ S.gridV=!S.gridV; save(); renderMarkets(); }},
     {ic:IC.trash,l:'Clear list',fn:()=>clearListUndo()}];
-  if(hidN) items.push({ic:IC.eye,l:'Show hidden labels',fn:()=>{ S.grpHide={}; save(); renderMarkets(); }});
+  
   if(extra) items.push({ic:IC.trash,l:'Delete list',fn:()=>askYN('Delete "'+esc(L.name)+'"?',()=>{ const id=L.id; S.lists=S.lists.filter(x=>x.id!==id); S.active=S.lists[0].id; save(); renderMarkets(); toast('List deleted'); })});
   popMenu($('#wlMenu'),items);
 }
@@ -2350,7 +2360,7 @@ function popMenu(anchor,items){
 }
 $('#wlTabs').addEventListener('click',e=>{
   if(e.target.closest('[data-addlist]')){ const n=S.lists.filter(l=>!l.red).length; if(n>=3){ toast('Maximum 3 watchlists'); return; }
-    askText(t('listName'),'Watchlist '+(n+1)).then(v=>{ if(!v) return; const nl={id:'l'+Date.now().toString(36),name:v.slice(0,24),syms:[]}, ri=S.lists.findIndex(l=>l.red); if(ri>=0) S.lists.splice(ri,0,nl); else S.lists.push(nl); S.active=nl.id; editSpace=false; save(); renderMarkets(); }); return; }
+    askText(t('listName'),'Mi-Instruments '+(n+1)).then(v=>{ if(!v) return; const nl={id:'l'+Date.now().toString(36),name:v.slice(0,24),syms:[]}, ri=S.lists.findIndex(l=>l.red); if(ri>=0) S.lists.splice(ri,0,nl); else S.lists.push(nl); S.active=nl.id; editSpace=false; save(); renderMarkets(); }); return; }
   const b=e.target.closest('[data-lid]'); if(!b) return; const id=b.dataset.lid;
   if(id!==S.active){ S.active=id; editSpace=false; save(); renderMarkets(); return; }
   const Lc=curList(); if(Lc.red){ toast('The side list cannot be renamed'); return; }
@@ -2502,7 +2512,7 @@ function openMiFunctions(){
 const GUIDE=[
  {tab:'markets',sel:'#rows',name:'Watchlist',fn:'Shows the instruments you chose, with live price and % change.',how:'Tap an instrument to open its screen. Double-tap it to open its chart. Press and hold it for section, alert, trade and remove options.'},
  {tab:'markets',sel:'#wlMenu',name:'Watchlist menu',fn:'Edit space, grid view or clear the list.',how:'Tap the three lines at the right. Edit space shows a handle by each instrument so you can drag it up or down. Clear has a 3 second undo.'},
- {tab:'markets',sel:'#wlTabs',name:'Watchlists',fn:'Up to 3 watchlists plus a Focus side list.',how:'Tap a name to switch. Tap the open one again to rename it. Add list makes a new one.'},
+ {tab:'markets',sel:'#wlTabs',name:'Watchlists',fn:'Up to 3 lists.',how:'Tap a name to switch. Tap the open one again to rename it. Add list makes a new one.'},
  {tab:'charts',sel:'#symBtn',name:'Instrument',fn:'Shows the instrument on this chart.',how:'Tap to switch to another instrument.'},
  {tab:'charts',sel:'#tfs',name:'Timeframe',fn:'Sets the candle size.',how:'Tap to pick a timeframe, or Custom for your own.'},
  {tab:'charts',sel:'#drawBtn',name:'Drawing tools',fn:'Places trend lines, Fibonacci, positions and more.',how:'Tap a tool, then tap the chart. Pin favourites with the star.'},
@@ -2714,8 +2724,8 @@ document.addEventListener('visibilitychange',()=>{ if(document.hidden){ try{ sav
 let fb=null;
 S.lists.forEach(l=>{ l.syms=l.syms.filter(x=>x!=='WTI'); }); S.favs=(S.favs||[]).filter(x=>x!=='WTI'); if(S.chart.sym==='WTI') S.chart.sym='NAS100'; if(!S.defSymV3){ S.chart.sym='NAS100'; S.defSymV3=true; }
 S.edge.theme=Object.assign({},EDGE_THEME_DEF,S.edge.theme||{});
-if(!S.lists||!S.lists.length) S.lists=[{id:'l1',name:'Watchlist',syms:['EURUSD','NAS100','BTCUSD']}];
-function normLists(){ const nm=S.lists.filter(l=>!l.red).slice(0,3); if(!nm.length) nm.push({id:'l1',name:'Watchlist',syms:[]}); const red=S.lists.find(l=>l.red)||{id:'red',name:'Focus side',syms:[],red:true}; nm.forEach(l=>{ l.syms=(l.syms||[]).slice(0,5); }); red.syms=(red.syms||[]).slice(0,10); red.name='Focus side'; if(!S.wlNameV1){ S.wlNameV1=1; nm[0].name='Watchlist'; } S.lists=nm.concat([red]); if(!S.lists.some(l=>l.id===S.active)) S.active=S.lists[0].id; }
+if(!S.lists||!S.lists.length) S.lists=[{id:'l1',name:'Mi-Instruments',syms:['EURUSD','NAS100','BTCUSD']}];
+function normLists(){ const nm=S.lists.filter(l=>!l.red).slice(0,3); if(!nm.length) nm.push({id:'l1',name:'Mi-Instruments',syms:[]}); const red=S.lists.find(l=>l.red)||{id:'red',name:'Focus side',syms:[],red:true}; nm.forEach(l=>{ l.syms=(l.syms||[]).slice(0,5); }); red.syms=(red.syms||[]).slice(0,10); red.name='Focus side'; if(!S.wlNameV2){ S.wlNameV2=1; nm.forEach(l=>{ if(l.name==='Watchlist'||l.name==='Watchlist 1') l.name='Mi-Instruments'; }); } S.lists=nm; if(!S.lists.some(l=>l.id===S.active)) S.active=S.lists[0].id; }
 normLists();
 if(!S.lists.some(l=>l.id===S.active)) S.active=S.lists[0].id;
 const SNAP_KEYS=['edge','font','lists','active','theme','lang','speed','dd','favs','favBar','chart','draws','saved','customTF','tileShape','favT','ps','posF','grid','alerts','bold'];
@@ -3093,7 +3103,7 @@ function drawPanel(){
   L.panes.slice(1).forEach(pn=>drawSub(pn,L,i0,i1));
   /* axis background */
   ctx.fillStyle=T.bg; ctx.fillRect(L.plotW,0,AXW,H); ctx.fillRect(0,L.timeY,W,TIMEH);
-  ctx.strokeStyle=T.border; ctx.lineWidth=1; ctx.beginPath(); ctx.moveTo(L.plotW+.5,0); ctx.lineTo(L.plotW+.5,L.timeY); ctx.moveTo(0,L.timeY+.5); ctx.lineTo(W,L.timeY+.5); ctx.stroke();
+  ctx.strokeStyle=T.border; ctx.globalAlpha=.5; ctx.lineWidth=.5; ctx.beginPath(); ctx.moveTo(L.plotW+.5,0); ctx.lineTo(L.plotW+.5,L.timeY); ctx.moveTo(0,L.timeY+.5); ctx.lineTo(W,L.timeY+.5); ctx.stroke(); ctx.globalAlpha=1; ctx.lineWidth=1;
   /* price labels */
   ctx.fillStyle=T.muted; ctx.textAlign='left';
   for(let p=Math.ceil(SC.lo/step)*step, gk=0; step>0 && p<=SC.hi && gk++<120; p+=step){ const y=SC.y(p); if(y<30||y>L.main.y1-6) continue; ctx.fillText(fmtP(sym,p),L.plotW+6,y); }
