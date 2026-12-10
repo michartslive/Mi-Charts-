@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
-<meta name="theme-color" content="#a9b0bb">
+<meta name="theme-color" content="#0a0b0d">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icon-192.png">
@@ -2771,7 +2771,8 @@ function mainScale(L){
   if(!isFinite(lo)){ lo=0; hi=1; } if(hi===lo){ hi+=1; lo-=1; }
   const rg=(hi-lo)*view.yz, mid=(hi+lo)/2+(view.yo||0)*rg; lo=mid-rg/2; hi=mid+rg/2;
   const top=46, botPad=on('vol')?L.main.y1*0.18:16, h=L.main.y1-top-botPad-4, span=hi-lo;
-  const y=p=>top+(hi-p)/span*h, p=yy=>hi-(yy-top)/h*span;
+  const inv=!!(S.chart&&S.chart.inv);
+  const y=inv?(p=>top+(p-lo)/span*h):(p=>top+(hi-p)/span*h), p=inv?(yy=>lo+(yy-top)/h*span):(yy=>hi-(yy-top)/h*span);
   return {lo,hi,y,p};
 }
 /* time <-> index for drawings */
@@ -4814,7 +4815,7 @@ function openSymMenu(){
     row('hidec',S.chart.hideC?'Show chart':'Hide chart','')+
     row('hide',allH?'Show drawings & indicators':'Hide drawings & indicators',DR.length+act.length?String(DR.length+act.length)+' items':'')+
     row('alert','Add alert at current price',isNaN(last)?'':fmtP(sym,last))+
-    row('info','Symbol details','')+
+    row('cmp','Compare or add symbol…','')+row('wl2','Add to another watchlist','')+row('inv',S.chart.inv?'Normal price scale':'Invert price scale','')+row('info','Symbol details','')+
     '',
     b=>{ b.addEventListener('click',e=>{ const x=e.target.closest('[data-so]'); if(!x) return; const k=x.dataset.so;
       if(k==='wl'){ const L0=curList(), on=L0.syms.includes(sym); if(on) L0.syms=L0.syms.filter(y=>y!==sym); else if(L0.syms.length<maxOf(L0)) L0.syms.push(sym); else { toast('Watchlist is full'); return; } save(); try{ renderMarkets(); }catch(_){} closeSheet(); toast(on?'Removed from watchlist':'Added to watchlist'); return; }
@@ -4827,6 +4828,9 @@ function openSymMenu(){
       if(k==='hide'){ const nv=!allH; DR.forEach(d=>{ d.hidden=nv; }); if(nv) sel=null; S.chart.ic=S.chart.ic||{}; act.forEach(id=>{ S.chart.ic[id]=Object.assign({},S.chart.ic[id]||{},{hide:nv}); }); legSig=''; commit(); requestDraw(); closeSheet(); toast(nv?'Hidden':'Shown'); return; }
       if(k==='alert'){ if(isNaN(last)){ toast('No price yet'); return; } closeSheet(); addAlertAt(last); return; }
       if(k==='info'){ closeSheet(); setTimeout(openSymInfo,60); return; }
+      if(k==='cmp'){ closeSheet(); setTimeout(openCompare,60); return; }
+      if(k==='inv'){ S.chart.inv=!S.chart.inv; save(); requestDraw(); closeSheet(); toast(S.chart.inv?'Price scale inverted':'Price scale normal'); return; }
+      if(k==='wl2'){ closeSheet(); setTimeout(()=>{ sheet('Add to watchlist', S.lists.map((l,i)=>'<button class="li" data-wl="'+i+'"><b style="flex:1">'+esc(l.name)+'</b><span class="r">'+(l.syms.includes(sym)?'Added':l.syms.length)+'</span></button>').join(''), b2=>{ b2.addEventListener('click',e2=>{ const q=e2.target.closest('[data-wl]'); if(!q) return; const l=S.lists[+q.dataset.wl]; if(l.syms.includes(sym)){ toast('Already in '+l.name); return; } if(l.syms.length>=maxOf(l)){ toast('Watchlist is full'); return; } l.syms.push(sym); save(); try{ renderMarkets(); }catch(_){} closeSheet(); toast('Added to '+l.name); }); }); },60); return; }
       if(false){ let n=0; S.lists.forEach(l=>{ const m=l.syms.length; l.syms=l.syms.filter(y=>y!==sym); n+=m-l.syms.length; }); save(); try{ renderMarkets(); renderFav(); }catch(_){} closeSheet(); toast(n?'Removed '+dispName(sym)+' from watchlist':dispName(sym)+' is not in your watchlist'); }
     }); });
 }
