@@ -1162,15 +1162,27 @@ nav{background:var(--bg)!important;border-top:1px solid var(--border)!important}
 .gt.b .px,.gt.t .px{font-size:22px}
 .gt.fu .px{color:var(--up)}.gt.fd .px{color:var(--down)}
 .aqp.fu b{animation:fu .7s}.aqp.fd b{animation:fd .7s}
-</style><style id="mi-v17">
+</style><style id="mi-v18">
 html{background:var(--bg)!important}
-.top{padding:calc(4px + env(safe-area-inset-top)) 12px 6px!important;position:relative}
-#wlMenu{position:absolute!important;top:calc(2px + env(safe-area-inset-top));right:6px;z-index:2}
-.wltabs{padding-right:40px}
-.wlt.add{font-size:20px!important;font-weight:800!important}
-#addWrap{padding:10px 14px 16px!important}
-#addWrap .addTxt{font-size:15px!important;font-weight:700!important;padding:11px 14px!important}
-#rows .row:after,#rows .mk-g:after{left:0!important}
+.top{padding:calc(env(safe-area-inset-top) + 8px) 12px 8px 12px!important;position:relative;align-items:center!important;gap:0!important;background:var(--bg)}
+#wlMenu{order:-1;position:relative!important;top:auto!important;right:auto!important;flex:none;width:28px;height:28px;margin:0 12px 0 4px!important;padding:0;background:none!important;border:0;display:flex;align-items:center;justify-content:center;color:var(--text)}
+#wlMenu svg{width:22px!important;height:22px!important}
+#wlMenu:after{content:"";position:absolute;right:-12px;top:50%;width:1px;height:22px;background:var(--border);transform:translateY(-50%)}
+#wlTabs{order:0}
+.wltabs{padding:0!important;gap:8px!important;flex:1;min-width:0}
+.wlt{height:36px;display:flex;align-items:center;flex:none;padding:0 16px!important;border:0!important;border-radius:10px!important;background:var(--surface)!important;font-size:16px!important;font-weight:500!important;letter-spacing:.4px;color:var(--muted)!important;white-space:nowrap}
+.wlt.on{color:var(--text)!important;font-size:16px!important;font-weight:600!important}
+.wlt.add{color:var(--text)!important;clip-path:polygon(0 0,100% 0,94% 100%,0 100%);margin-left:4px}
+#rows .row{min-height:46px!important;padding:6px 14px!important;gap:10px!important;border:0!important}
+#rows .row:after{left:54px!important;right:0!important;bottom:0!important}
+#rows .row .sicon,#rows .row>svg,#rows .row>img,#rows .row .sico{width:30px!important;height:30px!important;flex:none}
+#rows .row .rl b{font-size:15px!important;font-weight:500!important;letter-spacing:.2px}
+#rows .row .rl small{font-size:12.5px!important;margin-top:1px}
+#rows .row .sd{display:none!important}
+#rows .row .rr .px{font-size:15px!important;font-weight:500!important}
+#rows .row .rr .pct{font-size:12.5px!important;font-weight:500!important}
+#addWrap{display:flex;justify-content:center;padding:18px 0 22px!important}
+#addWrap .addTxt{width:auto!important;border:0!important;border-bottom:0!important;border-radius:10px!important;background:var(--surface)!important;color:var(--text)!important;padding:11px 24px!important;font-size:15px!important;font-weight:600!important;letter-spacing:.2px}
 </style>
 </head>
 <body><div id="miSplash"><svg viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="1024" height="1024" fill="#0a0b0d"/><polygon points="240,760 240,290 332,290 440,478 548,290 640,290 640,760 548,760 548,452 440,640 332,452 332,760" fill="#fff"/><rect x="736" y="250" width="16" height="580" fill="#a3a9b3"/><rect x="704" y="450" width="80" height="292" fill="#fff"/><rect x="220" y="742" width="584" height="40" fill="#fff"/></svg><b>Mi-Charts</b><i></i></div>
