@@ -1306,19 +1306,38 @@ html,body{background:var(--bg)!important}
 .wlt.on{color:var(--text)!important;font-weight:800!important;background:color-mix(in srgb,var(--text) 13%,var(--bg))!important}
 .mc-n{white-space:pre-line}
 </style>
+<style id="mi-v25">
+html,body,button,input,textarea,select{font-family:system-ui,-apple-system,Roboto,"Segoe UI","Noto Sans SC",sans-serif!important}
+#rows .row .sicon{width:8.47vw!important;height:8.47vw!important;transform:none!important;margin:0!important;flex:none}
+#rows .row .sicon .sbadge{left:0!important;top:0!important;width:100%!important;height:100%!important;font-size:2.6vw!important}
+#rows .row .sicon .sf{width:62%!important;height:62%!important;transform:none!important;line-height:5.2vw!important;font-size:3.6vw!important}
+#rows .row .sicon .sf svg{width:100%;height:100%;display:block}
+#miFHead{padding:calc(env(safe-area-inset-top) + 3.2vw) 4vw 3vw 3.75vw;font-size:5.4vw;font-weight:800;color:var(--text);line-height:1.1}
+#tab-functions{overflow-y:auto}
+#mfGrid{display:grid;grid-template-columns:1fr 1fr;gap:3vw;padding:1vw 3.75vw 24vw}
+.mfT{position:relative;display:flex;flex-direction:column;align-items:flex-start;gap:1vw;text-align:left;border:0;border-radius:3vw;background:var(--surface);color:var(--text);padding:4vw;min-height:32vw}
+.mfT .mfI svg{width:7vw;height:7vw}
+.mfT b{font-size:3.9vw;font-weight:700;margin-top:1.5vw}
+.mfT small{font-size:3vw;color:var(--muted);line-height:1.3;font-weight:400}
+.mfG{position:absolute;right:3vw;top:3vw;font-size:2.6vw;font-weight:800;color:var(--muted)}.mfG.on{color:#089981}
+nav button{min-width:0}
+nav button span:last-child{font-size:min(2.6vw,10px)}
+</style>
 </head>
-<body><div id="miOff" style="display:none"><div class="mo-c"><svg viewBox="0 0 120 120" width="120" height="120" aria-hidden="true"><rect x="6" y="6" width="96" height="96" rx="22" fill="#14161a" stroke="#2a2d33" stroke-width="2"/><g transform="translate(6 6) scale(.0938)"><polygon points="240,760 240,290 332,290 440,478 548,290 640,290 640,760 548,760 548,452 440,640 332,452 332,760" fill="#fff"/><rect x="736" y="250" width="16" height="580" fill="#a3a9b3"/><rect x="704" y="450" width="80" height="292" fill="#fff"/><rect x="220" y="742" width="584" height="40" fill="#fff"/></g><circle cx="94" cy="94" r="22" fill="#0a0b0d" stroke="#2a2d33" stroke-width="2"/><g fill="none" stroke="#e8eaee" stroke-width="3" stroke-linecap="round"><path d="M82 90a17 17 0 0 1 24 0"/><path d="M86.500 96a10 10 0 0 1 15 0"/><path d="M82 82l24 24" stroke="#ef5350"/></g><circle cx="94" cy="101" r="2" fill="#e8eaee"/></svg><h1>Sorry, the connection&#39;s not right</h1><button id="miOffBtn" type="button">Reload</button><p id="miOffMsg"></p></div><div class="mo-b">No internet connection</div></div>
-<style>#miOff{position:fixed;inset:0;z-index:2147483647;background:#0a0b0d;color:#e8eaee;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;flex-direction:column;align-items:center;justify-content:center}#miOff .mo-c{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center}#miOff svg{width:128px!important;height:128px!important;display:block}#miOff h1{font-size:21px;font-weight:600;margin:26px 0 22px;letter-spacing:.2px}#miOff button{border:0;border-radius:8px;background:#fff;color:#0a0b0d;font-size:16px;font-weight:700;padding:13px 44px}#miOff button:active{opacity:.8}#miOff p{color:#8b909a;font-size:13px;margin:14px 0 0;min-height:16px}#miOff .mo-b{align-self:stretch;text-align:center;padding:15px 12px calc(15px + env(safe-area-inset-bottom));background:#16181c;border-top:1px solid #23262b;color:#c9ccd3;font-size:14px}</style>
+<body><div id="miOff" style="display:none"><div class="mo-c"><svg viewBox="0 0 120 120" width="120" height="120" aria-hidden="true"><rect x="6" y="6" width="96" height="96" rx="22" fill="#14161a" stroke="#2a2d33" stroke-width="2"/><g transform="translate(6 6) scale(.0938)"><polygon points="240,760 240,290 332,290 440,478 548,290 640,290 640,760 548,760 548,452 440,640 332,452 332,760" fill="#fff"/><rect x="736" y="250" width="16" height="580" fill="#a3a9b3"/><rect x="704" y="450" width="80" height="292" fill="#fff"/><rect x="220" y="742" width="584" height="40" fill="#fff"/></g><circle cx="94" cy="94" r="22" fill="#0a0b0d" stroke="#2a2d33" stroke-width="2"/><g fill="none" stroke="#e8eaee" stroke-width="3" stroke-linecap="round"><path d="M82 90a17 17 0 0 1 24 0"/><path d="M86.500 96a10 10 0 0 1 15 0"/><path d="M82 82l24 24" stroke="#ef5350"/></g><circle cx="94" cy="101" r="2" fill="#e8eaee"/></svg><h1>Sorry, the connection&#39;s not right</h1><button id="miOffBtn" type="button">Reload</button><button id="miOffGo" type="button">Open saved charts</button><p id="miOffMsg"></p></div><div class="mo-b">No internet connection</div></div>
+<style>#miOff{position:fixed;inset:0;z-index:2147483647;background:#0a0b0d;color:#e8eaee;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;flex-direction:column;align-items:center;justify-content:center}#miOff .mo-c{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:24px;text-align:center}#miOff svg{width:128px!important;height:128px!important;display:block}#miOff h1{font-size:21px;font-weight:600;margin:26px 0 22px;letter-spacing:.2px}#miOff button{border:0;border-radius:8px;background:#fff;color:#0a0b0d;font-size:16px;font-weight:700;padding:13px 44px}#miOff button:active{opacity:.8}#miOff #miOffGo{background:none;color:#c9ccd3;border:1px solid #2a2d33;margin-top:12px;padding:12px 30px;font-size:15px;font-weight:600}#miOff p{color:#8b909a;font-size:13px;margin:14px 0 0;min-height:16px}#miOff .mo-b{align-self:stretch;text-align:center;padding:15px 12px calc(15px + env(safe-area-inset-bottom));background:#16181c;border-top:1px solid #23262b;color:#c9ccd3;font-size:14px}</style>
 <script id="mi-offline">
 /* OFFLINE SCREEN: kept for later. Set MI_OFFLINE_SCREEN to true to turn it back on. */
-var MI_OFFLINE_SCREEN=false;
+var MI_OFFLINE_SCREEN=true;
 (function(){ if(!MI_OFFLINE_SCREEN) return; var o=document.getElementById("miOff"), msg=document.getElementById("miOffMsg"), btn=document.getElementById("miOffBtn"), shown=false;
   function show(){ if(shown) return; shown=true; o.style.display="flex"; var sp=document.getElementById("miSplash"); if(sp&&sp.parentNode) sp.parentNode.removeChild(sp); }
   function hide(){ shown=false; o.style.display="none"; }
   function probe(){ return new Promise(function(res){ if(navigator.onLine===false){ res(false); return; } var done=false, t=setTimeout(function(){ if(!done){ done=true; res(false); } },5000);
     fetch("manifest.webmanifest?p="+Date.now(),{cache:"no-store"}).then(function(r){ if(done) return; done=true; clearTimeout(t); res(!!r&&r.ok); }).catch(function(){ if(done) return; done=true; clearTimeout(t); res(false); }); }); }
   btn.onclick=function(){ msg.textContent="Checking…"; probe().then(function(ok){ if(ok) location.reload(); else msg.textContent="Still no connection."; }); };
-  window.addEventListener("offline",show); window.addEventListener("online",function(){ if(shown) location.reload(); });
+  var skip=false; document.getElementById("miOffGo").onclick=function(){ skip=true; hide(); try{ var t=document.getElementById("toast"); if(t){ t.textContent="Offline - showing saved data"; t.className="on"; setTimeout(function(){ t.className=""; },2500); } }catch(e){} };
+  var _show=show; show=function(){ if(skip) return; _show(); };
+  window.addEventListener("offline",function(){ show(); }); window.addEventListener("online",function(){ if(shown||skip) location.reload(); });
   if(navigator.onLine===false) show(); else probe().then(function(ok){ if(!ok) show(); });
 })();
 </script>
@@ -1542,6 +1561,7 @@ window.miAuth={email:function(){ return (ld()||{}).email||''; }, id:function(){ 
 
   <!-- TAB 3: SETTINGS -->
   <section class="tab" id="tab-community"></section>
+  <section class="tab" id="tab-functions"></section>
   <section class="tab" id="tab-settings">
     <div id="setGrid"></div>
   </section>
@@ -1552,6 +1572,7 @@ window.miAuth={email:function(){ return (ld()||{}).email||''; }, id:function(){ 
     <button data-tab="charts"><span class="ic"></span><span data-i18n="charts">Charts</span></button>
     <button data-tab="community"><span class="ic"></span><span>Mi-Space</span></button>
     <button data-tab="journal"><span class="ic"></span><span>Mi-Journal</span></button>
+    <button data-tab="functions"><span class="ic"></span><span>Mi-Functions</span></button>
     <button data-tab="settings"><span class="ic"></span><span data-i18n="settings">SETUP</span></button>
   </nav>
 </div>
@@ -2085,7 +2106,17 @@ async function repairHoles(sym,tf,arr){
   }
   return any;
 }
-async function fetchCandles(sym, tf, endT, lim){ const r=await fetchCandlesRaw(sym,tf,endT,lim); if(r&&r.c) r.c=wkStrip(sym,tf,r.c);
+const CCK='mi_cc';
+function ccLoad(){ try{ return JSON.parse(localStorage.getItem(CCK)||'{}'); }catch(e){ return {}; } }
+function ccSave(sym,tf,r){ try{ const o=ccLoad(), k=sym+'|'+tf; o[k]={at:Date.now(),src:r.src,sv:r.sv,c:r.c.slice(-400)}; const ks=Object.keys(o).sort((a,b)=>o[b].at-o[a].at); ks.slice(14).forEach(x=>delete o[x]); localStorage.setItem(CCK,JSON.stringify(o)); }catch(e){} }
+async function fetchCandles(sym, tf, endT, lim){
+  const k=sym+'|'+tf;
+  if(!endT&&navigator.onLine===false){ const v=ccLoad()[k]; if(v&&v.c&&v.c.length) return {c:v.c,src:v.src||'saved',sv:v.sv}; }
+  let r=null, err=null; try{ r=await fetchCandles0(sym,tf,endT,lim); }catch(e){ err=e; }
+  if(!endT){ if(r&&r.c&&r.c.length>5&&r.src!=='demo') ccSave(sym,tf,r); else { const v=ccLoad()[k]; if(v&&v.c&&v.c.length) return {c:v.c,src:v.src||'saved',sv:v.sv}; } }
+  if(err) throw err; return r;
+}
+async function fetchCandles0(sym, tf, endT, lim){ const r=await fetchCandlesRaw(sym,tf,endT,lim); if(r&&r.c) r.c=wkStrip(sym,tf,r.c);
   if(r&&r.c&&r.src!=='demo'){ r.c=cleanCandles(sym,tf,r.c); applyRepaired(sym,tf,r.c);
     if(r.c.some(x=>x.s)){ let ok=false; try{ ok=await Promise.race([repairHoles(sym,tf,r.c),new Promise(res=>setTimeout(()=>res(false),2500))]); }catch(e){} if(ok) applyRepaired(sym,tf,r.c); } }
   return r; }
@@ -2326,7 +2357,7 @@ function renderMarkets(){
     const pre=secs.filter(s=>s.sym===sym&&s.side==='above').map(secH).join(''), post=secs.filter(s=>s.sym===sym&&s.side==='below').map(secH).join('');
     const hd=editSpace?'<span class="dh" aria-label="Drag to reorder">'+IC_MENU+'</span>':'';
     return gh+pre+'<div class="row'+fl+hid+'" data-sym="'+esc(sym)+'">'+hd+
-      '<span class="lbd">'+esc((dispName(sym)||'?').charAt(0).toUpperCase())+'</span><div class="rl"><b>'+esc(dispName(sym))+'<span class="sd '+(st===true?'o':st===false?'c':'')+'"></span></b><small>'+esc(ins(sym).n)+'</small></div>'+
+      symIcon(sym)+'<div class="rl"><b>'+esc(dispName(sym))+'<span class="sd '+(st===true?'o':st===false?'c':'')+'"></span></b><small>'+esc(ins(sym).n)+'</small></div>'+
       '<div class="rr"><div class="px">'+fmtP(sym,q.price)+'</div><div class="pct '+cls+'">'+pcTxt+'</div></div></div>'+post;
   }).join('');
 }
@@ -2650,7 +2681,6 @@ function renderSettings(){
   const standalone=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone;
   $('#setGrid').innerHTML=
 
-    sec('Mi-Functions')+row('mifn',IC.grid,'Mi-Functions','Calc · Sim · Journal · Notepad · Edge')+
     sec(L('Preferences','偏好'))+
     row('lang',IC.globe,t('lang'),LN[S.lang]||'English')+
     row('themes',IC.palette,L('App theme','应用主题'),themeLabel())+
@@ -2662,6 +2692,19 @@ function renderSettings(){
     (standalone?'':row('install',IC.bulb,L('Install app','安装应用'),null))+
     (window.ISADMIN?row('refresh',IC.replay,L('Refresh app (get latest update)','刷新应用（获取最新版本）'),null)+row('audience',IC.ind,L('Audience','受众'),null):'')+
     '<div class="sgOut"><button class="so" data-act="signout"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h4"/><path d="M16 8l4 4-4 4M20 12H9"/></svg><span class="sl">'+L('Sign out','退出登录')+'</span></button></div>';
+}
+function renderFunctions(){
+  const el=$('#tab-functions'); if(!el) return; const edgeOn=!!(S.edge&&S.edge.on);
+  const tl=(a,ic,n,d,tag)=>'<button class="mfT" data-mf="'+a+'"><span class="mfI">'+ic+'</span><b>'+n+'</b><small>'+d+'</small>'+(tag?'<span class="mfG'+(tag==='ON'?' on':'')+'">'+tag+'</span>':'')+'</button>';
+  el.innerHTML='<div id="miFHead">Mi-Functions</div><div id="mfGrid">'+
+    tl('calc',IC.calc,'Mi-Calc','Position size, P/L, risk:reward, margin')+tl('sim',IC.sim,'Mi-Sim','Paper trading account')+
+    tl('journal',IC.journal,'Mi-Journal','Log and review trades')+tl('notes',IC.notes,'Mi-Notepad','Notes linked to charts')+
+    tl('edgeTog',IC.bulb,'Mi-Edge','Market context cards',edgeOn?'ON':'OFF')+tl('edgeNew',IC.bulb,'Mi-Edge insight','Generate a fresh insight')+
+    tl('edgeTheme',IC.palette,'Mi-Edge theme','Card colours and style')+tl('space',IC.ind,'Mi-Space','Ideas, traders, communities')+'</div>';
+  if(!el._b){ el._b=1; el.addEventListener('click',e=>{ const x=e.target.closest('[data-mf]'); if(!x) return; const a=x.dataset.mf;
+    const fwd=n=>{ const t=document.createElement('button'); t.dataset.act=n; $('#setGrid').appendChild(t); t.click(); t.remove(); };
+    if(a==='edgeTog'||a==='edgeNew'||a==='edgeTheme'){ fwd(a); setTimeout(()=>renderFunctions(),80); return; }
+    if(a==='calc') openCalc(); else if(a==='sim') openSim(); else if(a==='journal') showTab('journal'); else if(a==='notes') openNotes(); else if(a==='space') showTab('community'); }); }
 }
 function openMiFunctions(){
   const it=(a,ic,n,d,tail)=>'<button class="srow mf" data-mf="'+a+'"><span class="sic">'+ic+'</span><span class="sl">'+n+'<small>'+d+'</small></span>'+(tail||'<span class="chev">'+IC.chev+'</span>')+'</button>';
@@ -5463,9 +5506,11 @@ function showTab(name){
   if(name==='markets') renderMarkets();
   try{ simPanel(); }catch(e){}
   if(name==='journal') renderJournal();
+  if(name==='functions') renderFunctions();
   if(name==='community'){ renderCommunity(); cmSync(); }
   if(name!=='charts' && document.body.classList.contains('fs')) toggleFS();
 }
+IC.functions=IC.functions||IC.grid;
 document.querySelectorAll('nav button').forEach(b=>{ b.querySelector('.ic').innerHTML=IC[b.dataset.tab]; b.onclick=()=>showTab(b.dataset.tab); });
 function applyNavLabels(){ document.body.classList.toggle('nolbl',S.navLabels!==true); }
 applyNavLabels();
